@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T02:18:28.380228+00:00",
+ "actualizado": "2026-12-09T02:19:46.367279+00:00",
  "tabla": [
   {
    "n": "Arsenal",
@@ -284,40 +284,40 @@
     "xg_pp": 1.68,
     "xga_pp": 1.62
    },
-   "pH": 0.302,
-   "pD": 0.271,
-   "pA": 0.427,
+   "pH": 0.256,
+   "pD": 0.272,
+   "pA": 0.472,
    "modelo": [
-    0.302,
-    0.271,
-    0.427
+    0.256,
+    0.272,
+    0.472
    ],
    "mercado": null,
-   "over": 0.493,
-   "btts": 0.533,
+   "over": 0.464,
+   "btts": 0.505,
    "xg": [
-    1.12,
-    1.52
+    1.02,
+    1.51
    ],
    "marcadores": [
     [
      1,
      1,
-     0.127
+     0.129
     ],
     [
      0,
      1,
-     0.102
+     0.114
     ],
     [
      1,
      2,
-     0.092
+     0.093
     ]
    ],
-   "confianza": "baja",
-   "cautela": 0.18,
+   "confianza": "media",
+   "cautela": 0.03,
    "claves": [
     "Brentford viene rindiendo por encima de lo esperado en sus últimos 3 partidos.",
     "Fulham no tendría a titulares habituales: Bobb, Bassey.",
@@ -418,50 +418,56 @@
    ],
    "combinadas": {
     "media": {
-     "p": 0.452,
-     "cuota": 2.21,
+     "p": 0.456,
+     "cuota": 2.19,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.733
+       "p": 0.729
       },
       {
-       "tipo": "corners",
-       "cod": "+8.5",
-       "txt": "Más de 8,5 corners",
-       "p": 0.617
+       "tipo": "goles",
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.725
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.844
       }
      ]
     },
     "arriesgada": {
-     "p": 0.25,
-     "cuota": 3.99,
+     "p": 0.253,
+     "cuota": 3.95,
      "patas": [
       {
        "tipo": "res",
-       "cod": "X2",
-       "txt": "Brentford gana o empata",
-       "p": 0.726
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.729
       },
       {
        "tipo": "goles",
-       "cod": "-3.5",
-       "txt": "Menos de 3,5 goles",
-       "p": 0.726
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.725
       },
       {
        "tipo": "corners",
        "cod": "-11.5",
        "txt": "Menos de 11,5 corners",
-       "p": 0.703
+       "p": 0.71
       },
       {
        "tipo": "tarjetas",
-       "cod": "-4.5",
-       "txt": "Menos de 4,5 tarjetas",
-       "p": 0.68
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.66
       }
      ]
     }
@@ -469,17 +475,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.57,
+      0.52,
       0.64
      ],
-     "gol": 0.703,
-     "mas15": 0.342,
-     "local_marca": 0.434,
-     "visita_marca": 0.475,
+     "gol": 0.686,
+     "mas15": 0.322,
+     "local_marca": 0.405,
+     "visita_marca": 0.472,
      "resultado": [
-      0.268,
-      0.417,
-      0.315
+      0.248,
+      0.427,
+      0.324
      ],
      "marcador": [
       0,
@@ -501,7 +507,7 @@
       "por_partido": 3.4,
       "vallas": 5,
       "chance": 100,
-      "esperadas": 4.1
+      "esperadas": 4.2
      }
     ],
     "jugadores_l": [
@@ -510,7 +516,7 @@
       "pos": "Delantero",
       "remates": 3.2,
       "al_arco": 1.1,
-      "marca": 0.208,
+      "marca": 0.192,
       "goles": 1,
       "xg": 4.0,
       "chance": 100,
@@ -521,7 +527,7 @@
       "pos": "Delantero",
       "remates": 1.9,
       "al_arco": 0.6,
-      "marca": 0.132,
+      "marca": 0.121,
       "goles": 4,
       "xg": 2.5,
       "chance": 100,
@@ -532,7 +538,7 @@
       "pos": "Volante",
       "remates": 1.4,
       "al_arco": 0.5,
-      "marca": 0.098,
+      "marca": 0.09,
       "goles": 2,
       "xg": 2.4,
       "chance": 75,
@@ -543,7 +549,7 @@
       "pos": "Volante",
       "remates": 1.3,
       "al_arco": 0.4,
-      "marca": 0.093,
+      "marca": 0.085,
       "goles": 1,
       "xg": 1.7,
       "chance": 100,
@@ -554,7 +560,7 @@
       "pos": "Volante",
       "remates": 0.8,
       "al_arco": 0.3,
-      "marca": 0.059,
+      "marca": 0.054,
       "goles": 1,
       "xg": 1.1,
       "chance": 100,
@@ -567,7 +573,7 @@
       "pos": "Delantero",
       "remates": 2.8,
       "al_arco": 0.7,
-      "marca": 0.294,
+      "marca": 0.292,
       "goles": 3,
       "xg": 5.4,
       "chance": 100,
@@ -578,7 +584,7 @@
       "pos": "Volante",
       "remates": 1.9,
       "al_arco": 0.5,
-      "marca": 0.214,
+      "marca": 0.212,
       "goles": 4,
       "xg": 3.7,
       "chance": 100,
@@ -589,7 +595,7 @@
       "pos": "Volante",
       "remates": 1.3,
       "al_arco": 0.4,
-      "marca": 0.156,
+      "marca": 0.155,
       "goles": 4,
       "xg": 2.6,
       "chance": 100,
@@ -600,7 +606,7 @@
       "pos": "Volante",
       "remates": 1.2,
       "al_arco": 0.3,
-      "marca": 0.138,
+      "marca": 0.136,
       "goles": 1,
       "xg": 2.3,
       "chance": 100,
@@ -611,7 +617,7 @@
       "pos": "Volante",
       "remates": 1.1,
       "al_arco": 0.3,
-      "marca": 0.13,
+      "marca": 0.129,
       "goles": 2,
       "xg": 2.1,
       "chance": 100,
@@ -674,20 +680,20 @@
       ]
      }
     ],
-    "mas15": 0.747,
-    "mas35": 0.274,
-    "valla_l": 0.218,
-    "valla_v": 0.326,
+    "mas15": 0.725,
+    "mas35": 0.249,
+    "valla_l": 0.221,
+    "valla_v": 0.36,
     "corners": {
      "l": 5.8,
      "v": 4.0,
      "total": 9.8,
      "lineas": {
-      "7.5": 0.725,
-      "8.5": 0.616,
-      "9.5": 0.502,
-      "10.5": 0.393,
-      "11.5": 0.295
+      "7.5": 0.741,
+      "8.5": 0.628,
+      "9.5": 0.508,
+      "10.5": 0.392,
+      "11.5": 0.288
      }
     },
     "remates": {
@@ -699,15 +705,15 @@
      "v": 3.2
     },
     "tarjetas": {
-     "l": 1.7,
-     "v": 2.0,
-     "total": 3.7,
+     "l": 1.6,
+     "v": 1.9,
+     "total": 3.5,
      "roja": 0.208,
      "lineas": {
-      "2.5": 0.662,
-      "3.5": 0.477,
-      "4.5": 0.316,
-      "5.5": 0.194
+      "2.5": 0.665,
+      "3.5": 0.461,
+      "4.5": 0.285,
+      "5.5": 0.159
      }
     },
     "faltas": {
@@ -781,40 +787,40 @@
     "xg_pp": 1.25,
     "xga_pp": 1.6
    },
-   "pH": 0.383,
-   "pD": 0.268,
-   "pA": 0.349,
+   "pH": 0.369,
+   "pD": 0.261,
+   "pA": 0.369,
    "modelo": [
-    0.383,
-    0.268,
-    0.349
+    0.369,
+    0.261,
+    0.369
    ],
    "mercado": null,
-   "over": 0.532,
-   "btts": 0.575,
+   "over": 0.547,
+   "btts": 0.586,
    "xg": [
-    1.42,
-    1.39
+    1.43,
+    1.44
    ],
    "marcadores": [
     [
      1,
      1,
-     0.125
+     0.123
+    ],
+    [
+     1,
+     2,
+     0.084
     ],
     [
      2,
      1,
      0.084
-    ],
-    [
-     1,
-     2,
-     0.083
     ]
    ],
    "confianza": "baja",
-   "cautela": 0.16,
+   "cautela": 0.01,
    "claves": [
     "Ipswich Town no tendría a titulares habituales: Palacios.",
     "Newcastle no tendría a titulares habituales: Dedić."
@@ -884,80 +890,80 @@
    ],
    "combinadas": {
     "segura": {
-     "p": 0.681,
-     "cuota": 1.47,
+     "p": 0.652,
+     "cuota": 1.53,
      "patas": [
       {
-       "tipo": "goles",
-       "cod": "+1.5",
-       "txt": "Más de 1,5 goles",
-       "p": 0.776
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.739
       },
       {
        "tipo": "tarjetas",
        "cod": "+2.5",
        "txt": "Más de 2,5 tarjetas",
-       "p": 0.878
+       "p": 0.882
       }
      ]
     },
     "media": {
-     "p": 0.463,
-     "cuota": 2.16,
+     "p": 0.479,
+     "cuota": 2.09,
      "patas": [
       {
        "tipo": "goles",
        "cod": "+1.5",
        "txt": "Más de 1,5 goles",
-       "p": 0.776
+       "p": 0.786
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.575
+       "p": 0.586
       },
       {
        "tipo": "corners",
        "cod": "-11.5",
        "txt": "Menos de 11,5 corners",
-       "p": 0.805
+       "p": 0.817
       }
      ]
     },
     "arriesgada": {
-     "p": 0.271,
-     "cuota": 3.69,
+     "p": 0.253,
+     "cuota": 3.96,
      "patas": [
       {
        "tipo": "res",
-       "cod": "X2",
-       "txt": "Newcastle gana o empata",
-       "p": 0.626
+       "cod": "1X",
+       "txt": "Ipswich Town gana o empata",
+       "p": 0.63
       },
       {
        "tipo": "goles",
        "cod": "+1.5",
        "txt": "Más de 1,5 goles",
-       "p": 0.776
+       "p": 0.786
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.575
+       "p": 0.586
       },
       {
        "tipo": "corners",
-       "cod": "-11.5",
-       "txt": "Menos de 11,5 corners",
-       "p": 0.805
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.731
       },
       {
        "tipo": "tarjetas",
        "cod": "+2.5",
        "txt": "Más de 2,5 tarjetas",
-       "p": 0.878
+       "p": 0.882
       }
      ]
     }
@@ -965,17 +971,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.63,
-      0.5
+      0.64,
+      0.52
      ],
-     "gol": 0.678,
-     "mas15": 0.313,
-     "local_marca": 0.469,
-     "visita_marca": 0.394,
+     "gol": 0.685,
+     "mas15": 0.322,
+     "local_marca": 0.473,
+     "visita_marca": 0.404,
      "resultado": [
-      0.327,
-      0.432,
-      0.241
+      0.326,
+      0.427,
+      0.247
      ],
      "marcador": [
       0,
@@ -1006,7 +1012,7 @@
       "pos": "Delantero",
       "remates": 3.1,
       "al_arco": 1.0,
-      "marca": 0.26,
+      "marca": 0.262,
       "goles": 3,
       "xg": 3.5,
       "chance": 100,
@@ -1017,7 +1023,7 @@
       "pos": "Volante",
       "remates": 2.4,
       "al_arco": 0.8,
-      "marca": 0.207,
+      "marca": 0.21,
       "goles": 2,
       "xg": 2.7,
       "chance": 100,
@@ -1028,7 +1034,7 @@
       "pos": "Delantero",
       "remates": 1.7,
       "al_arco": 0.6,
-      "marca": 0.153,
+      "marca": 0.155,
       "goles": 2,
       "xg": 1.9,
       "chance": 100,
@@ -1039,7 +1045,7 @@
       "pos": "Defensa",
       "remates": 1.6,
       "al_arco": 0.5,
-      "marca": 0.147,
+      "marca": 0.148,
       "goles": 3,
       "xg": 1.8,
       "chance": 100,
@@ -1050,7 +1056,7 @@
       "pos": "Volante",
       "remates": 1.2,
       "al_arco": 0.4,
-      "marca": 0.107,
+      "marca": 0.108,
       "goles": 2,
       "xg": 1.3,
       "chance": 100,
@@ -1063,7 +1069,7 @@
       "pos": "Volante",
       "remates": 3.4,
       "al_arco": 1.0,
-      "marca": 0.313,
+      "marca": 0.321,
       "goles": 6,
       "xg": 4.7,
       "chance": 100,
@@ -1074,7 +1080,7 @@
       "pos": "Delantero",
       "remates": 2.5,
       "al_arco": 0.8,
-      "marca": 0.242,
+      "marca": 0.249,
       "goles": 1,
       "xg": 3.5,
       "chance": 100,
@@ -1085,7 +1091,7 @@
       "pos": "Volante",
       "remates": 1.9,
       "al_arco": 0.6,
-      "marca": 0.187,
+      "marca": 0.193,
       "goles": 2,
       "xg": 2.6,
       "chance": 100,
@@ -1096,7 +1102,7 @@
       "pos": "Volante",
       "remates": 0.9,
       "al_arco": 0.3,
-      "marca": 0.092,
+      "marca": 0.095,
       "goles": 2,
       "xg": 1.2,
       "chance": 100,
@@ -1107,7 +1113,7 @@
       "pos": "Delantero",
       "remates": 0.6,
       "al_arco": 0.2,
-      "marca": 0.065,
+      "marca": 0.067,
       "goles": 1,
       "xg": 0.8,
       "chance": 100,
@@ -1134,20 +1140,20 @@
       ]
      }
     ],
-    "mas15": 0.776,
-    "mas35": 0.31,
-    "valla_l": 0.249,
-    "valla_v": 0.242,
+    "mas15": 0.786,
+    "mas35": 0.324,
+    "valla_l": 0.238,
+    "valla_v": 0.239,
     "corners": {
      "l": 3.9,
      "v": 4.8,
      "total": 8.7,
      "lineas": {
-      "7.5": 0.614,
-      "8.5": 0.494,
-      "9.5": 0.379,
-      "10.5": 0.278,
-      "11.5": 0.196
+      "7.5": 0.627,
+      "8.5": 0.499,
+      "9.5": 0.377,
+      "10.5": 0.27,
+      "11.5": 0.184
      }
     },
     "remates": {
@@ -1159,15 +1165,15 @@
      "v": 3.8
     },
     "tarjetas": {
-     "l": 1.8,
-     "v": 3.8,
-     "total": 5.6,
+     "l": 1.7,
+     "v": 3.6,
+     "total": 5.3,
      "roja": 0.135,
      "lineas": {
-      "2.5": 0.874,
-      "3.5": 0.755,
-      "4.5": 0.611,
-      "5.5": 0.464
+      "2.5": 0.884,
+      "3.5": 0.758,
+      "4.5": 0.6,
+      "5.5": 0.437
      }
     },
     "faltas": {
@@ -1241,40 +1247,40 @@
     "xg_pp": 1.47,
     "xga_pp": 1.09
    },
-   "pH": 0.37,
-   "pD": 0.297,
-   "pA": 0.333,
+   "pH": 0.356,
+   "pD": 0.313,
+   "pA": 0.331,
    "modelo": [
-    0.37,
-    0.297,
-    0.333
+    0.356,
+    0.313,
+    0.331
    ],
    "mercado": null,
-   "over": 0.397,
-   "btts": 0.468,
+   "over": 0.347,
+   "btts": 0.426,
    "xg": [
-    1.15,
-    1.12
+    1.06,
+    1.02
    ],
    "marcadores": [
     [
      1,
      1,
-     0.14
+     0.142
+    ],
+    [
+     0,
+     0,
+     0.131
     ],
     [
      1,
      0,
-     0.112
-    ],
-    [
-     0,
-     0,
-     0.11
+     0.125
     ]
    ],
    "confianza": "baja",
-   "cautela": 0.18,
+   "cautela": 0.03,
    "claves": [
     "Liverpool viene rindiendo por debajo de lo esperado en sus últimos 3 partidos.",
     "Liverpool no tendría a titulares habituales: Barcola, Mac Allister.",
@@ -1380,45 +1386,69 @@
     }
    ],
    "combinadas": {
-    "media": {
-     "p": 0.452,
-     "cuota": 2.21,
+    "segura": {
+     "p": 0.652,
+     "cuota": 1.53,
      "patas": [
       {
        "tipo": "goles",
        "cod": "-3.5",
        "txt": "Menos de 3,5 goles",
-       "p": 0.805
+       "p": 0.841
       },
       {
-       "tipo": "corners",
-       "cod": "+8.5",
-       "txt": "Más de 8,5 corners",
-       "p": 0.562
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.775
+      }
+     ]
+    },
+    "media": {
+     "p": 0.511,
+     "cuota": 1.96,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "-2.5",
+       "txt": "Menos de 2,5 goles",
+       "p": 0.653
+      },
+      {
+       "tipo": "btts",
+       "cod": "NOBTTS",
+       "txt": "No marcan los dos",
+       "p": 0.574
       }
      ]
     },
     "arriesgada": {
      "p": 0.253,
-     "cuota": 3.95,
+     "cuota": 3.96,
      "patas": [
       {
        "tipo": "res",
-       "cod": "X2",
-       "txt": "Leeds United gana o empata",
-       "p": 0.642
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.686
       },
       {
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.603
+       "p": 0.653
       },
       {
-       "tipo": "tarjetas",
-       "cod": "-4.5",
-       "txt": "Menos de 4,5 tarjetas",
-       "p": 0.598
+       "tipo": "btts",
+       "cod": "NOBTTS",
+       "txt": "No marcan los dos",
+       "p": 0.574
+      },
+      {
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.664
       }
      ]
     }
@@ -1426,17 +1456,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.5,
-      0.48
+      0.46,
+      0.44
      ],
-     "gol": 0.622,
-     "mas15": 0.255,
-     "local_marca": 0.391,
-     "visita_marca": 0.38,
+     "gol": 0.591,
+     "mas15": 0.226,
+     "local_marca": 0.368,
+     "visita_marca": 0.353,
      "resultado": [
-      0.27,
-      0.473,
-      0.258
+      0.261,
+      0.495,
+      0.245
      ],
      "marcador": [
       0,
@@ -1450,7 +1480,7 @@
       "por_partido": 2.9,
       "vallas": 5,
       "chance": 100,
-      "esperadas": 2.2
+      "esperadas": 2.3
      },
      {
       "n": "Trafford",
@@ -1458,7 +1488,7 @@
       "por_partido": 3.1,
       "vallas": 5,
       "chance": 100,
-      "esperadas": 3.5
+      "esperadas": 3.6
      }
     ],
     "jugadores_l": [
@@ -1467,7 +1497,7 @@
       "pos": "Delantero",
       "remates": 4.7,
       "al_arco": 1.4,
-      "marca": 0.29,
+      "marca": 0.272,
       "goles": 7,
       "xg": 7.5,
       "chance": 100,
@@ -1478,7 +1508,7 @@
       "pos": "Volante",
       "remates": 1.8,
       "al_arco": 0.5,
-      "marca": 0.121,
+      "marca": 0.113,
       "goles": 3,
       "xg": 2.8,
       "chance": 100,
@@ -1489,7 +1519,7 @@
       "pos": "Volante",
       "remates": 1.5,
       "al_arco": 0.4,
-      "marca": 0.106,
+      "marca": 0.098,
       "goles": 3,
       "xg": 2.4,
       "chance": 100,
@@ -1500,7 +1530,7 @@
       "pos": "Volante",
       "remates": 1.1,
       "al_arco": 0.3,
-      "marca": 0.075,
+      "marca": 0.07,
       "goles": 3,
       "xg": 1.7,
       "chance": 100,
@@ -1511,7 +1541,7 @@
       "pos": "Defensa",
       "remates": 0.7,
       "al_arco": 0.2,
-      "marca": 0.052,
+      "marca": 0.048,
       "goles": 0,
       "xg": 1.2,
       "chance": 100,
@@ -1524,7 +1554,7 @@
       "pos": "Delantero",
       "remates": 3.9,
       "al_arco": 1.1,
-      "marca": 0.318,
+      "marca": 0.295,
       "goles": 7,
       "xg": 7.0,
       "chance": 100,
@@ -1535,7 +1565,7 @@
       "pos": "Defensa",
       "remates": 1.3,
       "al_arco": 0.4,
-      "marca": 0.124,
+      "marca": 0.114,
       "goles": 2,
       "xg": 2.4,
       "chance": 100,
@@ -1546,7 +1576,7 @@
       "pos": "Volante",
       "remates": 1.0,
       "al_arco": 0.3,
-      "marca": 0.097,
+      "marca": 0.089,
       "goles": 0,
       "xg": 1.9,
       "chance": 100,
@@ -1557,7 +1587,7 @@
       "pos": "Volante",
       "remates": 0.9,
       "al_arco": 0.2,
-      "marca": 0.08,
+      "marca": 0.074,
       "goles": 1,
       "xg": 1.5,
       "chance": 100,
@@ -1568,7 +1598,7 @@
       "pos": "Volante",
       "remates": 0.6,
       "al_arco": 0.2,
-      "marca": 0.057,
+      "marca": 0.052,
       "goles": 2,
       "xg": 1.1,
       "chance": 100,
@@ -1595,20 +1625,20 @@
       ]
      }
     ],
-    "mas15": 0.669,
-    "mas35": 0.195,
-    "valla_l": 0.326,
-    "valla_v": 0.316,
+    "mas15": 0.624,
+    "mas35": 0.159,
+    "valla_l": 0.359,
+    "valla_v": 0.345,
     "corners": {
      "l": 5.6,
      "v": 3.7,
      "total": 9.3,
      "lineas": {
-      "7.5": 0.681,
-      "8.5": 0.566,
-      "9.5": 0.451,
-      "10.5": 0.344,
-      "11.5": 0.252
+      "7.5": 0.696,
+      "8.5": 0.576,
+      "9.5": 0.454,
+      "10.5": 0.34,
+      "11.5": 0.242
      }
     },
     "remates": {
@@ -1620,15 +1650,15 @@
      "v": 3.2
     },
     "tarjetas": {
-     "l": 2.0,
-     "v": 2.2,
-     "total": 4.2,
+     "l": 1.9,
+     "v": 2.1,
+     "total": 4.0,
      "roja": 0.081,
      "lineas": {
-      "2.5": 0.739,
-      "3.5": 0.568,
-      "4.5": 0.403,
-      "5.5": 0.266
+      "2.5": 0.746,
+      "3.5": 0.559,
+      "4.5": 0.377,
+      "5.5": 0.23
      }
     },
     "faltas": {
@@ -1702,19 +1732,19 @@
     "xg_pp": 1.48,
     "xga_pp": 1.5
    },
-   "pH": 0.586,
-   "pD": 0.219,
-   "pA": 0.194,
+   "pH": 0.62,
+   "pD": 0.204,
+   "pA": 0.176,
    "modelo": [
-    0.586,
-    0.219,
-    0.194
+    0.62,
+    0.204,
+    0.176
    ],
    "mercado": null,
-   "over": 0.643,
-   "btts": 0.602,
+   "over": 0.65,
+   "btts": 0.605,
    "xg": [
-    2.2,
+    2.23,
     1.12
    ],
    "marcadores": [
@@ -1726,7 +1756,7 @@
     [
      1,
      1,
-     0.094
+     0.092
     ],
     [
      2,
@@ -1734,11 +1764,10 @@
      0.088
     ]
    ],
-   "confianza": "media",
-   "cautela": 0.15,
+   "confianza": "alta",
+   "cautela": 0.0,
    "claves": [
     "Manchester City viene rindiendo por encima de lo esperado en sus últimos 3 partidos.",
-    "Chelsea viene rindiendo por encima de lo esperado en sus últimos 3 partidos.",
     "Chelsea no tendría a titulares habituales: Lacroix."
    ],
    "bajas_l": [],
@@ -1822,74 +1851,68 @@
    ],
    "combinadas": {
     "segura": {
-     "p": 0.657,
-     "cuota": 1.52,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "1X",
-       "txt": "Manchester City gana o empata",
-       "p": 0.822
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.799
-      }
-     ]
-    },
-    "media": {
-     "p": 0.508,
-     "cuota": 1.97,
+     "p": 0.662,
+     "cuota": 1.51,
      "patas": [
       {
        "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.643
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.602
-      }
-     ]
-    },
-    "arriesgada": {
-     "p": 0.265,
-     "cuota": 3.77,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.793
-      },
-      {
-       "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.643
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.602
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.851
       },
       {
        "tipo": "corners",
        "cod": "+7.5",
        "txt": "Más de 7,5 corners",
-       "p": 0.761
+       "p": 0.778
+      }
+     ]
+    },
+    "media": {
+     "p": 0.513,
+     "cuota": 1.95,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.65
       },
       {
-       "tipo": "tarjetas",
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.605
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.259,
+     "cuota": 3.86,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "1",
+       "txt": "Gana Manchester City",
+       "p": 0.621
+      },
+      {
+       "tipo": "goles",
        "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.799
+       "txt": "Más de 2,5 goles",
+       "p": 0.65
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.605
+      },
+      {
+       "tipo": "corners",
+       "cod": "+7.5",
+       "txt": "Más de 7,5 corners",
+       "p": 0.778
       }
      ]
     }
@@ -1897,17 +1920,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.91,
+      0.92,
       0.46
      ],
-     "gol": 0.745,
-     "mas15": 0.397,
-     "local_marca": 0.597,
-     "visita_marca": 0.367,
+     "gol": 0.749,
+     "mas15": 0.402,
+     "local_marca": 0.602,
+     "visita_marca": 0.368,
      "resultado": [
-      0.449,
-      0.372,
-      0.178
+      0.454,
+      0.369,
+      0.177
      ],
      "marcador": [
       0,
@@ -1938,7 +1961,7 @@
       "pos": "Delantero",
       "remates": 5.5,
       "al_arco": 2.3,
-      "marca": 0.555,
+      "marca": 0.56,
       "goles": 12,
       "xg": 9.8,
       "chance": 100,
@@ -1949,7 +1972,7 @@
       "pos": "Volante",
       "remates": 1.4,
       "al_arco": 0.6,
-      "marca": 0.188,
+      "marca": 0.19,
       "goles": 1,
       "xg": 2.5,
       "chance": 100,
@@ -1960,7 +1983,7 @@
       "pos": "Volante",
       "remates": 1.4,
       "al_arco": 0.6,
-      "marca": 0.185,
+      "marca": 0.188,
       "goles": 3,
       "xg": 2.5,
       "chance": 100,
@@ -1971,7 +1994,7 @@
       "pos": "Volante",
       "remates": 1.2,
       "al_arco": 0.5,
-      "marca": 0.157,
+      "marca": 0.159,
       "goles": 0,
       "xg": 2.1,
       "chance": 100,
@@ -1982,7 +2005,7 @@
       "pos": "Volante",
       "remates": 1.1,
       "al_arco": 0.5,
-      "marca": 0.155,
+      "marca": 0.157,
       "goles": 5,
       "xg": 2.0,
       "chance": 100,
@@ -2102,20 +2125,20 @@
       ]
      }
     ],
-    "mas15": 0.848,
-    "mas35": 0.423,
-    "valla_l": 0.328,
-    "valla_v": 0.111,
+    "mas15": 0.851,
+    "mas35": 0.43,
+    "valla_l": 0.327,
+    "valla_v": 0.108,
     "corners": {
      "l": 5.7,
      "v": 4.5,
      "total": 10.2,
      "lineas": {
-      "7.5": 0.76,
-      "8.5": 0.658,
-      "9.5": 0.547,
-      "10.5": 0.437,
-      "11.5": 0.336
+      "7.5": 0.777,
+      "8.5": 0.672,
+      "9.5": 0.556,
+      "10.5": 0.439,
+      "11.5": 0.331
      }
     },
     "remates": {
@@ -2127,15 +2150,15 @@
      "v": 4.1
     },
     "tarjetas": {
-     "l": 2.2,
-     "v": 2.5,
-     "total": 4.7,
+     "l": 2.1,
+     "v": 2.4,
+     "total": 4.5,
      "roja": 0.152,
      "lineas": {
-      "2.5": 0.802,
-      "3.5": 0.65,
-      "4.5": 0.489,
-      "5.5": 0.342
+      "2.5": 0.811,
+      "3.5": 0.647,
+      "4.5": 0.469,
+      "5.5": 0.309
      }
     },
     "faltas": {
@@ -2209,40 +2232,40 @@
     "xg_pp": 1.84,
     "xga_pp": 1.21
    },
-   "pH": 0.466,
-   "pD": 0.28,
-   "pA": 0.255,
+   "pH": 0.484,
+   "pD": 0.282,
+   "pA": 0.234,
    "modelo": [
-    0.466,
-    0.28,
-    0.255
+    0.484,
+    0.282,
+    0.234
    ],
    "mercado": null,
-   "over": 0.436,
-   "btts": 0.483,
+   "over": 0.411,
+   "btts": 0.458,
    "xg": [
-    1.44,
-    0.98
+    1.42,
+    0.91
    ],
    "marcadores": [
+    [
+     1,
+     0,
+     0.132
+    ],
     [
      1,
      1,
      0.132
     ],
     [
-     1,
-     0,
-     0.122
-    ],
-    [
      0,
      0,
-     0.095
+     0.104
     ]
    ],
    "confianza": "media",
-   "cautela": 0.15,
+   "cautela": 0.0,
    "claves": [],
    "bajas_l": [
     {
@@ -2284,68 +2307,68 @@
    ],
    "combinadas": {
     "segura": {
-     "p": 0.668,
-     "cuota": 1.5,
-     "patas": [
-      {
-       "tipo": "goles",
-       "cod": "-3.5",
-       "txt": "Menos de 3,5 goles",
-       "p": 0.774
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.863
-      }
-     ]
-    },
-    "media": {
-     "p": 0.451,
-     "cuota": 2.22,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.722
-      },
-      {
-       "tipo": "corners",
-       "cod": "-10.5",
-       "txt": "Menos de 10,5 corners",
-       "p": 0.723
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.863
-      }
-     ]
-    },
-    "arriesgada": {
-     "p": 0.26,
-     "cuota": 3.85,
+     "p": 0.67,
+     "cuota": 1.49,
      "patas": [
       {
        "tipo": "res",
        "cod": "1X",
        "txt": "Arsenal gana o empata",
-       "p": 0.751
+       "p": 0.766
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.874
+      }
+     ]
+    },
+    "media": {
+     "p": 0.467,
+     "cuota": 2.14,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "1X",
+       "txt": "Arsenal gana o empata",
+       "p": 0.766
       },
       {
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.564
+       "p": 0.589
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.253,
+     "cuota": 3.95,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "1X",
+       "txt": "Arsenal gana o empata",
+       "p": 0.766
+      },
+      {
+       "tipo": "goles",
+       "cod": "-2.5",
+       "txt": "Menos de 2,5 goles",
+       "p": 0.589
+      },
+      {
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.731
       },
       {
        "tipo": "tarjetas",
-       "cod": "+4.5",
-       "txt": "Más de 4,5 tarjetas",
-       "p": 0.59
+       "cod": "+3.5",
+       "txt": "Más de 3,5 tarjetas",
+       "p": 0.742
       }
      ]
     }
@@ -2353,17 +2376,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.58,
-      0.58
+      0.57,
+      0.54
      ],
-     "gol": 0.685,
-     "mas15": 0.321,
-     "local_marca": 0.438,
-     "visita_marca": 0.439,
+     "gol": 0.668,
+     "mas15": 0.302,
+     "local_marca": 0.432,
+     "visita_marca": 0.415,
      "resultado": [
-      0.284,
-      0.429,
-      0.286
+      0.289,
+      0.441,
+      0.27
      ],
      "marcador": [
       0,
@@ -2377,7 +2400,7 @@
       "por_partido": 2.2,
       "vallas": 7,
       "chance": 100,
-      "esperadas": 2.4
+      "esperadas": 2.5
      },
      {
       "n": "Petrović",
@@ -2394,7 +2417,7 @@
       "pos": "Delantero",
       "remates": 1.8,
       "al_arco": 0.6,
-      "marca": 0.191,
+      "marca": 0.188,
       "goles": 4,
       "xg": 3.5,
       "chance": 100,
@@ -2405,7 +2428,7 @@
       "pos": "Volante",
       "remates": 1.4,
       "al_arco": 0.5,
-      "marca": 0.15,
+      "marca": 0.148,
       "goles": 3,
       "xg": 2.6,
       "chance": 100,
@@ -2416,7 +2439,7 @@
       "pos": "Defensa",
       "remates": 1.1,
       "al_arco": 0.4,
-      "marca": 0.119,
+      "marca": 0.118,
       "goles": 2,
       "xg": 2.1,
       "chance": 100,
@@ -2427,7 +2450,7 @@
       "pos": "Volante",
       "remates": 0.9,
       "al_arco": 0.3,
-      "marca": 0.096,
+      "marca": 0.094,
       "goles": 2,
       "xg": 1.6,
       "chance": 100,
@@ -2438,7 +2461,7 @@
       "pos": "Volante",
       "remates": 0.8,
       "al_arco": 0.3,
-      "marca": 0.089,
+      "marca": 0.088,
       "goles": 2,
       "xg": 1.5,
       "chance": 100,
@@ -2451,7 +2474,7 @@
       "pos": "Delantero",
       "remates": 2.6,
       "al_arco": 0.8,
-      "marca": 0.202,
+      "marca": 0.189,
       "goles": 6,
       "xg": 6.0,
       "chance": 100,
@@ -2462,7 +2485,7 @@
       "pos": "Volante",
       "remates": 2.1,
       "al_arco": 0.6,
-      "marca": 0.167,
+      "marca": 0.156,
       "goles": 6,
       "xg": 4.8,
       "chance": 100,
@@ -2473,7 +2496,7 @@
       "pos": "Volante",
       "remates": 1.5,
       "al_arco": 0.4,
-      "marca": 0.123,
+      "marca": 0.114,
       "goles": 1,
       "xg": 3.4,
       "chance": 100,
@@ -2484,7 +2507,7 @@
       "pos": "Volante",
       "remates": 1.3,
       "al_arco": 0.4,
-      "marca": 0.103,
+      "marca": 0.095,
       "goles": 3,
       "xg": 2.9,
       "chance": 100,
@@ -2495,7 +2518,7 @@
       "pos": "Defensa",
       "remates": 0.8,
       "al_arco": 0.2,
-      "marca": 0.068,
+      "marca": 0.063,
       "goles": 0,
       "xg": 1.9,
       "chance": 100,
@@ -2558,20 +2581,20 @@
       ]
      }
     ],
-    "mas15": 0.703,
-    "mas35": 0.226,
-    "valla_l": 0.376,
-    "valla_v": 0.236,
+    "mas15": 0.682,
+    "mas35": 0.206,
+    "valla_l": 0.404,
+    "valla_v": 0.241,
     "corners": {
      "l": 4.8,
      "v": 3.8,
      "total": 8.7,
      "lineas": {
-      "7.5": 0.608,
-      "8.5": 0.487,
-      "9.5": 0.373,
-      "10.5": 0.273,
-      "11.5": 0.191
+      "7.5": 0.621,
+      "8.5": 0.493,
+      "9.5": 0.371,
+      "10.5": 0.265,
+      "11.5": 0.18
      }
     },
     "remates": {
@@ -2583,15 +2606,15 @@
      "v": 3.3
     },
     "tarjetas": {
-     "l": 1.6,
-     "v": 3.8,
-     "total": 5.4,
+     "l": 1.5,
+     "v": 3.7,
+     "total": 5.2,
      "roja": 0.089,
      "lineas": {
-      "2.5": 0.863,
-      "3.5": 0.737,
-      "4.5": 0.588,
-      "5.5": 0.44
+      "2.5": 0.872,
+      "3.5": 0.739,
+      "4.5": 0.576,
+      "5.5": 0.413
      }
     },
     "faltas": {
@@ -2665,41 +2688,42 @@
     "xg_pp": 1.38,
     "xga_pp": 1.55
    },
-   "pH": 0.547,
-   "pD": 0.253,
-   "pA": 0.2,
+   "pH": 0.591,
+   "pD": 0.242,
+   "pA": 0.167,
    "modelo": [
-    0.547,
-    0.253,
-    0.2
+    0.591,
+    0.242,
+    0.167
    ],
    "mercado": null,
-   "over": 0.49,
-   "btts": 0.493,
+   "over": 0.481,
+   "btts": 0.473,
    "xg": [
-    1.74,
-    0.89
+    1.77,
+    0.83
    ],
    "marcadores": [
     [
      1,
      0,
-     0.119
-    ],
-    [
-     1,
-     1,
-     0.117
+     0.126
     ],
     [
      2,
      0,
-     0.109
+     0.116
+    ],
+    [
+     1,
+     1,
+     0.115
     ]
    ],
    "confianza": "media",
-   "cautela": 0.15,
+   "cautela": 0.0,
    "claves": [
+    "Brighton viene rindiendo por debajo de lo esperado en sus últimos 3 partidos.",
     "Brighton no tendría a titulares habituales: Andrés, Dunk."
    ],
    "bajas_l": [
@@ -2756,74 +2780,68 @@
    ],
    "combinadas": {
     "segura": {
-     "p": 0.652,
-     "cuota": 1.53,
+     "p": 0.668,
+     "cuota": 1.5,
      "patas": [
-      {
-       "tipo": "res",
-       "cod": "1X",
-       "txt": "Brighton gana o empata",
-       "p": 0.815
-      },
       {
        "tipo": "corners",
        "cod": "+7.5",
        "txt": "Más de 7,5 corners",
-       "p": 0.8
+       "p": 0.817
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.818
       }
      ]
     },
     "media": {
-     "p": 0.461,
-     "cuota": 2.17,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.754
-      },
-      {
-       "tipo": "goles",
-       "cod": "+1.5",
-       "txt": "Más de 1,5 goles",
-       "p": 0.745
-      },
-      {
-       "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.8
-      }
-     ]
-    },
-    "arriesgada": {
-     "p": 0.25,
-     "cuota": 4.0,
+     "p": 0.465,
+     "cuota": 2.15,
      "patas": [
       {
        "tipo": "res",
        "cod": "1",
        "txt": "Gana Brighton",
-       "p": 0.568
+       "p": 0.591
       },
       {
        "tipo": "goles",
        "cod": "+1.5",
        "txt": "Más de 1,5 goles",
-       "p": 0.745
+       "p": 0.738
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.26,
+     "cuota": 3.85,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "1",
+       "txt": "Gana Brighton",
+       "p": 0.591
+      },
+      {
+       "tipo": "goles",
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.738
       },
       {
        "tipo": "corners",
        "cod": "+7.5",
        "txt": "Más de 7,5 corners",
-       "p": 0.8
+       "p": 0.817
       },
       {
        "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.697
+       "cod": "-4.5",
+       "txt": "Menos de 4,5 tarjetas",
+       "p": 0.684
       }
      ]
     }
@@ -2831,17 +2849,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.91,
-      0.31
+      0.92,
+      0.29
      ],
-     "gol": 0.705,
-     "mas15": 0.345,
-     "local_marca": 0.597,
-     "visita_marca": 0.269,
+     "gol": 0.703,
+     "mas15": 0.342,
+     "local_marca": 0.602,
+     "visita_marca": 0.253,
      "resultado": [
-      0.491,
-      0.385,
-      0.124
+      0.504,
+      0.382,
+      0.114
      ],
      "marcador": [
       0,
@@ -2855,7 +2873,7 @@
       "por_partido": 2.6,
       "vallas": 9,
       "chance": 100,
-      "esperadas": 2.4
+      "esperadas": 2.5
      },
      {
       "n": "Pickford",
@@ -2872,7 +2890,7 @@
       "pos": "Volante",
       "remates": 2.7,
       "al_arco": 0.8,
-      "marca": 0.216,
+      "marca": 0.219,
       "goles": 4,
       "xg": 3.7,
       "chance": 100,
@@ -2883,7 +2901,7 @@
       "pos": "Delantero",
       "remates": 2.5,
       "al_arco": 0.7,
-      "marca": 0.197,
+      "marca": 0.2,
       "goles": 3,
       "xg": 3.3,
       "chance": 100,
@@ -2894,7 +2912,7 @@
       "pos": "Defensa",
       "remates": 2.4,
       "al_arco": 0.7,
-      "marca": 0.193,
+      "marca": 0.196,
       "goles": 2,
       "xg": 3.3,
       "chance": 100,
@@ -2905,7 +2923,7 @@
       "pos": "Volante",
       "remates": 2.1,
       "al_arco": 0.6,
-      "marca": 0.172,
+      "marca": 0.175,
       "goles": 3,
       "xg": 2.9,
       "chance": 100,
@@ -2916,7 +2934,7 @@
       "pos": "Volante",
       "remates": 2.1,
       "al_arco": 0.6,
-      "marca": 0.167,
+      "marca": 0.17,
       "goles": 2,
       "xg": 2.8,
       "chance": 100,
@@ -2929,7 +2947,7 @@
       "pos": "Delantero",
       "remates": 5.0,
       "al_arco": 1.5,
-      "marca": 0.348,
+      "marca": 0.328,
       "goles": 7,
       "xg": 9.2,
       "chance": 100,
@@ -2940,7 +2958,7 @@
       "pos": "Volante",
       "remates": 1.7,
       "al_arco": 0.5,
-      "marca": 0.136,
+      "marca": 0.127,
       "goles": 4,
       "xg": 3.1,
       "chance": 100,
@@ -2951,7 +2969,7 @@
       "pos": "Defensa",
       "remates": 0.6,
       "al_arco": 0.2,
-      "marca": 0.053,
+      "marca": 0.05,
       "goles": 0,
       "xg": 1.2,
       "chance": 100,
@@ -2962,7 +2980,7 @@
       "pos": "Volante",
       "remates": 0.6,
       "al_arco": 0.2,
-      "marca": 0.052,
+      "marca": 0.049,
       "goles": 0,
       "xg": 1.2,
       "chance": 100,
@@ -2973,7 +2991,7 @@
       "pos": "Volante",
       "remates": 0.5,
       "al_arco": 0.2,
-      "marca": 0.045,
+      "marca": 0.042,
       "goles": 0,
       "xg": 1.0,
       "chance": 100,
@@ -3036,20 +3054,20 @@
       ]
      }
     ],
-    "mas15": 0.745,
-    "mas35": 0.271,
-    "valla_l": 0.409,
-    "valla_v": 0.176,
+    "mas15": 0.738,
+    "mas35": 0.264,
+    "valla_l": 0.436,
+    "valla_v": 0.171,
     "corners": {
      "l": 6.4,
      "v": 4.2,
      "total": 10.7,
      "lineas": {
-      "7.5": 0.798,
-      "8.5": 0.703,
-      "9.5": 0.598,
-      "10.5": 0.489,
-      "11.5": 0.385
+      "7.5": 0.815,
+      "8.5": 0.719,
+      "9.5": 0.609,
+      "10.5": 0.494,
+      "11.5": 0.384
      }
     },
     "remates": {
@@ -3062,14 +3080,14 @@
     },
     "tarjetas": {
      "l": 2.0,
-     "v": 1.8,
-     "total": 3.9,
+     "v": 1.7,
+     "total": 3.7,
      "roja": 0.28,
      "lineas": {
-      "2.5": 0.69,
-      "3.5": 0.509,
-      "4.5": 0.345,
-      "5.5": 0.218
+      "2.5": 0.695,
+      "3.5": 0.496,
+      "4.5": 0.317,
+      "5.5": 0.182
      }
     },
     "faltas": {
@@ -3143,40 +3161,40 @@
     "xg_pp": 1.58,
     "xga_pp": 1.33
    },
-   "pH": 0.325,
-   "pD": 0.304,
-   "pA": 0.371,
+   "pH": 0.303,
+   "pD": 0.317,
+   "pA": 0.381,
    "modelo": [
-    0.325,
-    0.304,
-    0.371
+    0.303,
+    0.317,
+    0.381
    ],
    "mercado": null,
-   "over": 0.365,
-   "btts": 0.439,
+   "over": 0.334,
+   "btts": 0.413,
    "xg": [
-    0.99,
-    1.16
+    0.94,
+    1.1
    ],
    "marcadores": [
     [
      1,
      1,
-     0.14
+     0.141
+    ],
+    [
+     0,
+     0,
+     0.137
     ],
     [
      0,
      1,
-     0.128
-    ],
-    [
-     0,
-     0,
-     0.123
+     0.136
     ]
    ],
    "confianza": "baja",
-   "cautela": 0.17,
+   "cautela": 0.02,
    "claves": [
     "Sunderland no tendría a titulares habituales: Xhaka, Meunier.",
     "Dudas en Sunderland: Brobbey (50%).",
@@ -3283,68 +3301,80 @@
    ],
    "combinadas": {
     "segura": {
-     "p": 0.662,
-     "cuota": 1.51,
+     "p": 0.674,
+     "cuota": 1.48,
      "patas": [
       {
-       "tipo": "corners",
-       "cod": "-11.5",
-       "txt": "Menos de 11,5 corners",
-       "p": 0.853
+       "tipo": "goles",
+       "cod": "-3.5",
+       "txt": "Menos de 3,5 goles",
+       "p": 0.85
       },
       {
-       "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.776
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.793
       }
      ]
     },
     "media": {
-     "p": 0.495,
-     "cuota": 2.02,
+     "p": 0.454,
+     "cuota": 2.2,
      "patas": [
       {
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.635
+       "p": 0.666
       },
       {
        "tipo": "btts",
        "cod": "NOBTTS",
        "txt": "No marcan los dos",
-       "p": 0.561
+       "p": 0.587
+      },
+      {
+       "tipo": "corners",
+       "cod": "-11.5",
+       "txt": "Menos de 11,5 corners",
+       "p": 0.866
       }
      ]
     },
     "arriesgada": {
-     "p": 0.257,
-     "cuota": 3.89,
+     "p": 0.252,
+     "cuota": 3.97,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.693
+       "p": 0.683
       },
       {
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.635
+       "p": 0.666
       },
       {
        "tipo": "btts",
        "cod": "NOBTTS",
        "txt": "No marcan los dos",
-       "p": 0.561
+       "p": 0.587
       },
       {
        "tipo": "corners",
-       "cod": "-9.5",
-       "txt": "Menos de 9,5 corners",
-       "p": 0.691
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.793
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.818
       }
      ]
     }
@@ -3352,17 +3382,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.54,
-      0.58
+      0.51,
+      0.55
      ],
-     "gol": 0.674,
-     "mas15": 0.308,
-     "local_marca": 0.415,
-     "visita_marca": 0.443,
+     "gol": 0.654,
+     "mas15": 0.286,
+     "local_marca": 0.397,
+     "visita_marca": 0.425,
      "resultado": [
-      0.266,
-      0.437,
-      0.297
+      0.259,
+      0.451,
+      0.29
      ],
      "marcador": [
       0,
@@ -3393,7 +3423,7 @@
       "pos": "Volante",
       "remates": 2.3,
       "al_arco": 0.7,
-      "marca": 0.194,
+      "marca": 0.184,
       "goles": 3,
       "xg": 4.0,
       "chance": 100,
@@ -3404,7 +3434,7 @@
       "pos": "Delantero",
       "remates": 1.6,
       "al_arco": 0.5,
-      "marca": 0.141,
+      "marca": 0.134,
       "goles": 2,
       "xg": 2.8,
       "chance": 100,
@@ -3415,7 +3445,7 @@
       "pos": "Delantero",
       "remates": 1.2,
       "al_arco": 0.3,
-      "marca": 0.108,
+      "marca": 0.102,
       "goles": 3,
       "xg": 4.2,
       "chance": 50,
@@ -3426,7 +3456,7 @@
       "pos": "Defensa",
       "remates": 0.8,
       "al_arco": 0.2,
-      "marca": 0.073,
+      "marca": 0.069,
       "goles": 1,
       "xg": 1.4,
       "chance": 100,
@@ -3437,7 +3467,7 @@
       "pos": "Defensa",
       "remates": 0.6,
       "al_arco": 0.2,
-      "marca": 0.051,
+      "marca": 0.048,
       "goles": 0,
       "xg": 1.0,
       "chance": 100,
@@ -3450,7 +3480,7 @@
       "pos": "Volante",
       "remates": 3.0,
       "al_arco": 0.7,
-      "marca": 0.224,
+      "marca": 0.214,
       "goles": 3,
       "xg": 4.8,
       "chance": 100,
@@ -3461,7 +3491,7 @@
       "pos": "Delantero",
       "remates": 2.0,
       "al_arco": 0.4,
-      "marca": 0.153,
+      "marca": 0.146,
       "goles": 3,
       "xg": 3.2,
       "chance": 100,
@@ -3472,7 +3502,7 @@
       "pos": "Volante",
       "remates": 1.7,
       "al_arco": 0.4,
-      "marca": 0.131,
+      "marca": 0.125,
       "goles": 2,
       "xg": 2.7,
       "chance": 100,
@@ -3483,7 +3513,7 @@
       "pos": "Delantero",
       "remates": 1.3,
       "al_arco": 0.3,
-      "marca": 0.106,
+      "marca": 0.101,
       "goles": 2,
       "xg": 2.1,
       "chance": 100,
@@ -3494,7 +3524,7 @@
       "pos": "Delantero",
       "remates": 1.0,
       "al_arco": 0.2,
-      "marca": 0.083,
+      "marca": 0.079,
       "goles": 0,
       "xg": 1.6,
       "chance": 100,
@@ -3521,20 +3551,20 @@
       ]
      }
     ],
-    "mas15": 0.641,
-    "mas35": 0.172,
-    "valla_l": 0.314,
-    "valla_v": 0.37,
+    "mas15": 0.611,
+    "mas35": 0.15,
+    "valla_l": 0.333,
+    "valla_v": 0.39,
     "corners": {
      "l": 3.9,
      "v": 4.2,
      "total": 8.1,
      "lineas": {
-      "7.5": 0.543,
-      "8.5": 0.421,
-      "9.5": 0.311,
-      "10.5": 0.219,
-      "11.5": 0.148
+      "7.5": 0.553,
+      "8.5": 0.422,
+      "9.5": 0.305,
+      "10.5": 0.209,
+      "11.5": 0.135
      }
     },
     "remates": {
@@ -3546,15 +3576,15 @@
      "v": 3.1
     },
     "tarjetas": {
-     "l": 1.7,
-     "v": 2.2,
-     "total": 3.9,
+     "l": 1.6,
+     "v": 2.1,
+     "total": 3.7,
      "roja": 0.087,
      "lineas": {
-      "2.5": 0.692,
-      "3.5": 0.511,
-      "4.5": 0.347,
-      "5.5": 0.22
+      "2.5": 0.696,
+      "3.5": 0.498,
+      "4.5": 0.319,
+      "5.5": 0.184
      }
     },
     "faltas": {
@@ -3628,40 +3658,40 @@
     "xg_pp": 1.48,
     "xga_pp": 1.6
    },
-   "pH": 0.351,
-   "pD": 0.26,
-   "pA": 0.389,
+   "pH": 0.326,
+   "pD": 0.262,
+   "pA": 0.411,
    "modelo": [
-    0.351,
-    0.26,
-    0.389
+    0.326,
+    0.262,
+    0.411
    ],
    "mercado": null,
-   "over": 0.57,
-   "btts": 0.602,
+   "over": 0.536,
+   "btts": 0.576,
    "xg": [
-    1.4,
-    1.57
+    1.31,
+    1.51
    ],
    "marcadores": [
     [
      1,
      1,
-     0.118
+     0.124
     ],
     [
      1,
      2,
-     0.088
+     0.089
     ],
     [
-     2,
+     0,
      1,
-     0.079
+     0.084
     ]
    ],
    "confianza": "baja",
-   "cautela": 0.16,
+   "cautela": 0.01,
    "claves": [
     "Dudas en Coventry City: Yirenkyi (75%)."
    ],
@@ -3729,68 +3759,74 @@
    ],
    "combinadas": {
     "segura": {
-     "p": 0.654,
-     "cuota": 1.53,
+     "p": 0.658,
+     "cuota": 1.52,
      "patas": [
       {
        "tipo": "goles",
        "cod": "+1.5",
        "txt": "Más de 1,5 goles",
-       "p": 0.802
+       "p": 0.779
       },
       {
        "tipo": "tarjetas",
        "cod": "-5.5",
        "txt": "Menos de 5,5 tarjetas",
-       "p": 0.815
+       "p": 0.844
       }
      ]
     },
     "media": {
-     "p": 0.484,
-     "cuota": 2.07,
+     "p": 0.465,
+     "cuota": 2.15,
      "patas": [
       {
        "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.57
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.779
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.602
+       "p": 0.576
+      },
+      {
+       "tipo": "corners",
+       "cod": "-11.5",
+       "txt": "Menos de 11,5 corners",
+       "p": 0.808
       }
      ]
     },
     "arriesgada": {
-     "p": 0.252,
-     "cuota": 3.96,
+     "p": 0.263,
+     "cuota": 3.8,
      "patas": [
       {
        "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.745
+       "cod": "1X",
+       "txt": "Coventry City gana o empata",
+       "p": 0.587
       },
       {
        "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.57
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.779
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.602
+       "p": 0.576
       },
       {
-       "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.624
+       "tipo": "tarjetas",
+       "cod": "-4.5",
+       "txt": "Menos de 4,5 tarjetas",
+       "p": 0.719
       }
      ]
     }
@@ -3798,17 +3834,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.55,
-      0.67
+      0.52,
+      0.65
      ],
-     "gol": 0.706,
-     "mas15": 0.346,
-     "local_marca": 0.424,
-     "visita_marca": 0.489,
+     "gol": 0.688,
+     "mas15": 0.324,
+     "local_marca": 0.404,
+     "visita_marca": 0.476,
      "resultado": [
-      0.256,
-      0.414,
-      0.33
+      0.246,
+      0.426,
+      0.328
      ],
      "marcador": [
       0,
@@ -3830,7 +3866,7 @@
       "por_partido": 3.2,
       "vallas": 3,
       "chance": 100,
-      "esperadas": 3.5
+      "esperadas": 3.6
      }
     ],
     "jugadores_l": [
@@ -3839,7 +3875,7 @@
       "pos": "Volante",
       "remates": 2.9,
       "al_arco": 1.0,
-      "marca": 0.26,
+      "marca": 0.246,
       "goles": 4,
       "xg": 3.3,
       "chance": 100,
@@ -3850,7 +3886,7 @@
       "pos": "Delantero",
       "remates": 2.6,
       "al_arco": 0.9,
-      "marca": 0.231,
+      "marca": 0.218,
       "goles": 2,
       "xg": 2.9,
       "chance": 100,
@@ -3861,7 +3897,7 @@
       "pos": "Volante",
       "remates": 0.7,
       "al_arco": 0.2,
-      "marca": 0.07,
+      "marca": 0.066,
       "goles": 2,
       "xg": 0.8,
       "chance": 100,
@@ -3872,7 +3908,7 @@
       "pos": "Defensa",
       "remates": 0.6,
       "al_arco": 0.2,
-      "marca": 0.055,
+      "marca": 0.052,
       "goles": 0,
       "xg": 0.6,
       "chance": 100,
@@ -3883,7 +3919,7 @@
       "pos": "Defensa",
       "remates": 0.5,
       "al_arco": 0.2,
-      "marca": 0.054,
+      "marca": 0.05,
       "goles": 1,
       "xg": 0.6,
       "chance": 100,
@@ -3896,7 +3932,7 @@
       "pos": "Delantero",
       "remates": 2.9,
       "al_arco": 0.8,
-      "marca": 0.273,
+      "marca": 0.264,
       "goles": 6,
       "xg": 4.2,
       "chance": 100,
@@ -3907,7 +3943,7 @@
       "pos": "Volante",
       "remates": 2.4,
       "al_arco": 0.7,
-      "marca": 0.23,
+      "marca": 0.223,
       "goles": 2,
       "xg": 3.5,
       "chance": 100,
@@ -3918,7 +3954,7 @@
       "pos": "Volante",
       "remates": 1.7,
       "al_arco": 0.5,
-      "marca": 0.166,
+      "marca": 0.16,
       "goles": 2,
       "xg": 2.4,
       "chance": 100,
@@ -3929,7 +3965,7 @@
       "pos": "Volante",
       "remates": 1.5,
       "al_arco": 0.4,
-      "marca": 0.15,
+      "marca": 0.145,
       "goles": 1,
       "xg": 2.1,
       "chance": 100,
@@ -3940,7 +3976,7 @@
       "pos": "Defensa",
       "remates": 0.8,
       "al_arco": 0.2,
-      "marca": 0.087,
+      "marca": 0.084,
       "goles": 0,
       "xg": 1.2,
       "chance": 100,
@@ -3948,20 +3984,20 @@
      }
     ],
     "h2h": [],
-    "mas15": 0.802,
-    "mas35": 0.346,
-    "valla_l": 0.208,
-    "valla_v": 0.246,
+    "mas15": 0.779,
+    "mas35": 0.313,
+    "valla_l": 0.221,
+    "valla_v": 0.269,
     "corners": {
      "l": 4.3,
      "v": 4.5,
      "total": 8.8,
      "lineas": {
-      "7.5": 0.624,
-      "8.5": 0.504,
-      "9.5": 0.389,
-      "10.5": 0.287,
-      "11.5": 0.203
+      "7.5": 0.637,
+      "8.5": 0.511,
+      "9.5": 0.388,
+      "10.5": 0.28,
+      "11.5": 0.192
      }
     },
     "remates": {
@@ -3973,15 +4009,15 @@
      "v": 4.0
     },
     "tarjetas": {
-     "l": 1.6,
-     "v": 2.1,
-     "total": 3.6,
+     "l": 1.5,
+     "v": 2.0,
+     "total": 3.5,
      "roja": 0.088,
      "lineas": {
-      "2.5": 0.655,
-      "3.5": 0.469,
-      "4.5": 0.309,
-      "5.5": 0.189
+      "2.5": 0.657,
+      "3.5": 0.453,
+      "4.5": 0.278,
+      "5.5": 0.154
      }
     },
     "faltas": {
@@ -4055,31 +4091,31 @@
     "xg_pp": 1.76,
     "xga_pp": 1.99
    },
-   "pH": 0.476,
-   "pD": 0.227,
-   "pA": 0.297,
+   "pH": 0.463,
+   "pD": 0.223,
+   "pA": 0.314,
    "modelo": [
-    0.476,
-    0.227,
-    0.297
+    0.463,
+    0.223,
+    0.314
    ],
    "mercado": null,
-   "over": 0.746,
-   "btts": 0.731,
+   "over": 0.721,
+   "btts": 0.714,
    "xg": [
-    2.19,
-    1.71
+    2.06,
+    1.68
    ],
    "marcadores": [
     [
-     2,
      1,
-     0.083
+     1,
+     0.086
     ],
     [
+     2,
      1,
-     1,
-     0.08
+     0.085
     ],
     [
      2,
@@ -4088,7 +4124,7 @@
     ]
    ],
    "confianza": "media",
-   "cautela": 0.2,
+   "cautela": 0.05,
    "claves": [
     "Manchester United viene rindiendo por debajo de lo esperado en sus últimos 3 partidos.",
     "Dudas en Crystal Palace: Mitchell (75%).",
@@ -4227,80 +4263,80 @@
    ],
    "combinadas": {
     "segura": {
-     "p": 0.651,
-     "cuota": 1.54,
+     "p": 0.714,
+     "cuota": 1.4,
      "patas": [
       {
        "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.746
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.891
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.731
+       "p": 0.714
       }
      ]
     },
     "media": {
-     "p": 0.466,
-     "cuota": 2.15,
+     "p": 0.456,
+     "cuota": 2.19,
      "patas": [
       {
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.746
+       "p": 0.721
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.731
+       "p": 0.714
       },
       {
-       "tipo": "corners",
-       "cod": "+8.5",
-       "txt": "Más de 8,5 corners",
-       "p": 0.715
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.726
       }
      ]
     },
     "arriesgada": {
-     "p": 0.269,
-     "cuota": 3.72,
+     "p": 0.257,
+     "cuota": 3.89,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.788
+       "p": 0.78
       },
       {
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.746
+       "p": 0.721
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.731
+       "p": 0.714
       },
       {
        "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.808
+       "cod": "+9.5",
+       "txt": "Más de 9,5 corners",
+       "p": 0.623
       },
       {
        "tipo": "tarjetas",
-       "cod": "-4.5",
-       "txt": "Menos de 4,5 tarjetas",
-       "p": 0.614
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.789
       }
      ]
     }
@@ -4308,17 +4344,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      1.07,
-      0.69
+      1.0,
+      0.68
      ],
-     "gol": 0.827,
-     "mas15": 0.523,
-     "local_marca": 0.656,
-     "visita_marca": 0.497,
+     "gol": 0.813,
+     "mas15": 0.5,
+     "local_marca": 0.633,
+     "visita_marca": 0.492,
      "resultado": [
-      0.441,
-      0.325,
-      0.233
+      0.422,
+      0.336,
+      0.241
      ],
      "marcador": [
       1,
@@ -4332,7 +4368,7 @@
       "por_partido": 4.7,
       "vallas": 0,
       "chance": 100,
-      "esperadas": 4.5
+      "esperadas": 4.6
      },
      {
       "n": "Lammens",
@@ -4340,7 +4376,7 @@
       "por_partido": 3.4,
       "vallas": 0,
       "chance": 100,
-      "esperadas": 3.3
+      "esperadas": 3.5
      }
     ],
     "jugadores_l": [
@@ -4349,7 +4385,7 @@
       "pos": "Delantero",
       "remates": 2.1,
       "al_arco": 0.9,
-      "marca": 0.314,
+      "marca": 0.298,
       "goles": 3,
       "xg": 3.2,
       "chance": 100,
@@ -4360,7 +4396,7 @@
       "pos": "Delantero",
       "remates": 1.7,
       "al_arco": 0.7,
-      "marca": 0.265,
+      "marca": 0.251,
       "goles": 3,
       "xg": 2.6,
       "chance": 100,
@@ -4371,7 +4407,7 @@
       "pos": "Volante",
       "remates": 1.4,
       "al_arco": 0.6,
-      "marca": 0.231,
+      "marca": 0.219,
       "goles": 3,
       "xg": 2.2,
       "chance": 100,
@@ -4382,7 +4418,7 @@
       "pos": "Delantero",
       "remates": 1.4,
       "al_arco": 0.6,
-      "marca": 0.225,
+      "marca": 0.213,
       "goles": 1,
       "xg": 2.1,
       "chance": 100,
@@ -4393,7 +4429,7 @@
       "pos": "Volante",
       "remates": 0.9,
       "al_arco": 0.4,
-      "marca": 0.152,
+      "marca": 0.143,
       "goles": 1,
       "xg": 1.4,
       "chance": 100,
@@ -4406,7 +4442,7 @@
       "pos": "Volante",
       "remates": 4.2,
       "al_arco": 1.4,
-      "marca": 0.316,
+      "marca": 0.312,
       "goles": 4,
       "xg": 5.5,
       "chance": 100,
@@ -4417,7 +4453,7 @@
       "pos": "Volante",
       "remates": 3.8,
       "al_arco": 1.2,
-      "marca": 0.289,
+      "marca": 0.285,
       "goles": 5,
       "xg": 4.9,
       "chance": 100,
@@ -4428,7 +4464,7 @@
       "pos": "Volante",
       "remates": 1.9,
       "al_arco": 0.6,
-      "marca": 0.156,
+      "marca": 0.154,
       "goles": 3,
       "xg": 2.5,
       "chance": 100,
@@ -4439,7 +4475,7 @@
       "pos": "Volante",
       "remates": 1.4,
       "al_arco": 0.4,
-      "marca": 0.117,
+      "marca": 0.115,
       "goles": 1,
       "xg": 1.8,
       "chance": 100,
@@ -4450,7 +4486,7 @@
       "pos": "Volante",
       "remates": 1.1,
       "al_arco": 0.4,
-      "marca": 0.097,
+      "marca": 0.096,
       "goles": 0,
       "xg": 1.5,
       "chance": 100,
@@ -4513,20 +4549,20 @@
       ]
      }
     ],
-    "mas15": 0.904,
-    "mas35": 0.546,
-    "valla_l": 0.182,
-    "valla_v": 0.112,
+    "mas15": 0.891,
+    "mas35": 0.514,
+    "valla_l": 0.186,
+    "valla_v": 0.128,
     "corners": {
      "l": 4.1,
      "v": 6.7,
      "total": 10.8,
      "lineas": {
-      "7.5": 0.805,
-      "8.5": 0.712,
-      "9.5": 0.607,
-      "10.5": 0.499,
-      "11.5": 0.395
+      "7.5": 0.822,
+      "8.5": 0.728,
+      "9.5": 0.619,
+      "10.5": 0.505,
+      "11.5": 0.394
      }
     },
     "remates": {
@@ -4538,15 +4574,15 @@
      "v": 6.1
     },
     "tarjetas": {
-     "l": 1.8,
-     "v": 2.3,
-     "total": 4.1,
+     "l": 1.7,
+     "v": 2.2,
+     "total": 3.9,
      "roja": 0.174,
      "lineas": {
-      "2.5": 0.723,
-      "3.5": 0.548,
-      "4.5": 0.383,
-      "5.5": 0.249
+      "2.5": 0.729,
+      "3.5": 0.538,
+      "4.5": 0.356,
+      "5.5": 0.213
      }
     },
     "faltas": {
@@ -4620,40 +4656,40 @@
     "xg_pp": 1.32,
     "xga_pp": 1.06
    },
-   "pH": 0.389,
-   "pD": 0.314,
-   "pA": 0.298,
+   "pH": 0.385,
+   "pD": 0.332,
+   "pA": 0.283,
    "modelo": [
-    0.389,
-    0.314,
-    0.298
+    0.385,
+    0.332,
+    0.283
    ],
    "mercado": null,
-   "over": 0.33,
-   "btts": 0.41,
+   "over": 0.288,
+   "btts": 0.372,
    "xg": [
-    1.09,
-    0.94
+    1.03,
+    0.84
    ],
    "marcadores": [
     [
-     1,
-     1,
-     0.141
-    ],
-    [
      0,
      0,
-     0.139
+     0.161
     ],
     [
      1,
      0,
-     0.137
+     0.152
+    ],
+    [
+     1,
+     1,
+     0.14
     ]
    ],
    "confianza": "baja",
-   "cautela": 0.16,
+   "cautela": 0.01,
    "claves": [
     "Hull City viene rindiendo por encima de lo esperado en sus últimos 3 partidos.",
     "Dudas en Hull City: Stroud (25%)."
@@ -4730,68 +4766,74 @@
    ],
    "combinadas": {
     "segura": {
-     "p": 0.673,
-     "cuota": 1.49,
+     "p": 0.674,
+     "cuota": 1.48,
      "patas": [
       {
-       "tipo": "goles",
-       "cod": "-3.5",
-       "txt": "Menos de 3,5 goles",
-       "p": 0.852
+       "tipo": "corners",
+       "cod": "+7.5",
+       "txt": "Más de 7,5 corners",
+       "p": 0.825
       },
       {
        "tipo": "tarjetas",
        "cod": "-5.5",
        "txt": "Menos de 5,5 tarjetas",
-       "p": 0.789
+       "p": 0.818
       }
      ]
     },
     "media": {
-     "p": 0.528,
-     "cuota": 1.89,
+     "p": 0.467,
+     "cuota": 2.14,
      "patas": [
       {
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.67
+       "p": 0.712
       },
       {
        "tipo": "btts",
        "cod": "NOBTTS",
        "txt": "No marcan los dos",
-       "p": 0.59
+       "p": 0.628
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.818
       }
      ]
     },
     "arriesgada": {
-     "p": 0.259,
-     "cuota": 3.86,
+     "p": 0.256,
+     "cuota": 3.9,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.682
+       "p": 0.667
       },
       {
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.67
+       "p": 0.712
       },
       {
        "tipo": "btts",
        "cod": "NOBTTS",
        "txt": "No marcan los dos",
-       "p": 0.59
+       "p": 0.628
       },
       {
-       "tipo": "tarjetas",
-       "cod": "-4.5",
-       "txt": "Menos de 4,5 tarjetas",
-       "p": 0.664
+       "tipo": "corners",
+       "cod": "+9.5",
+       "txt": "Más de 9,5 corners",
+       "p": 0.623
       }
      ]
     }
@@ -4799,17 +4841,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.46,
-      0.33
+      0.44,
+      0.29
      ],
-     "gol": 0.546,
-     "mas15": 0.187,
-     "local_marca": 0.371,
-     "visita_marca": 0.278,
+     "gol": 0.519,
+     "mas15": 0.167,
+     "local_marca": 0.355,
+     "visita_marca": 0.254,
      "resultado": [
-      0.287,
-      0.525,
-      0.187
+      0.281,
+      0.545,
+      0.174
      ],
      "marcador": [
       0,
@@ -4823,7 +4865,7 @@
       "por_partido": 4.4,
       "vallas": 5,
       "chance": 100,
-      "esperadas": 3.6
+      "esperadas": 3.7
      },
      {
       "n": "Kinsky",
@@ -4840,7 +4882,7 @@
       "pos": "Delantero",
       "remates": 3.2,
       "al_arco": 1.0,
-      "marca": 0.269,
+      "marca": 0.256,
       "goles": 6,
       "xg": 4.3,
       "chance": 100,
@@ -4851,7 +4893,7 @@
       "pos": "Volante",
       "remates": 2.3,
       "al_arco": 0.7,
-      "marca": 0.201,
+      "marca": 0.191,
       "goles": 4,
       "xg": 3.0,
       "chance": 100,
@@ -4862,7 +4904,7 @@
       "pos": "Volante",
       "remates": 0.9,
       "al_arco": 0.3,
-      "marca": 0.087,
+      "marca": 0.083,
       "goles": 1,
       "xg": 1.2,
       "chance": 100,
@@ -4873,7 +4915,7 @@
       "pos": "Defensa",
       "remates": 0.8,
       "al_arco": 0.3,
-      "marca": 0.078,
+      "marca": 0.074,
       "goles": 1,
       "xg": 1.1,
       "chance": 100,
@@ -4884,7 +4926,7 @@
       "pos": "Volante",
       "remates": 0.8,
       "al_arco": 0.3,
-      "marca": 0.078,
+      "marca": 0.074,
       "goles": 1,
       "xg": 1.1,
       "chance": 100,
@@ -4897,7 +4939,7 @@
       "pos": "Delantero",
       "remates": 2.5,
       "al_arco": 0.8,
-      "marca": 0.158,
+      "marca": 0.143,
       "goles": 2,
       "xg": 3.3,
       "chance": 100,
@@ -4908,7 +4950,7 @@
       "pos": "Defensa",
       "remates": 1.3,
       "al_arco": 0.4,
-      "marca": 0.089,
+      "marca": 0.081,
       "goles": 2,
       "xg": 1.8,
       "chance": 100,
@@ -4919,7 +4961,7 @@
       "pos": "Volante",
       "remates": 1.1,
       "al_arco": 0.4,
-      "marca": 0.076,
+      "marca": 0.069,
       "goles": 1,
       "xg": 1.5,
       "chance": 100,
@@ -4930,7 +4972,7 @@
       "pos": "Volante",
       "remates": 1.1,
       "al_arco": 0.4,
-      "marca": 0.072,
+      "marca": 0.065,
       "goles": 3,
       "xg": 1.4,
       "chance": 100,
@@ -4941,7 +4983,7 @@
       "pos": "Volante",
       "remates": 1.1,
       "al_arco": 0.3,
-      "marca": 0.071,
+      "marca": 0.064,
       "goles": 1,
       "xg": 1.4,
       "chance": 100,
@@ -4949,20 +4991,20 @@
      }
     ],
     "h2h": [],
-    "mas15": 0.608,
-    "mas35": 0.148,
-    "valla_l": 0.392,
-    "valla_v": 0.336,
+    "mas15": 0.564,
+    "mas35": 0.12,
+    "valla_l": 0.431,
+    "valla_v": 0.357,
     "corners": {
      "l": 4.1,
      "v": 6.7,
      "total": 10.8,
      "lineas": {
-      "7.5": 0.806,
-      "8.5": 0.713,
-      "9.5": 0.609,
-      "10.5": 0.501,
-      "11.5": 0.396
+      "7.5": 0.823,
+      "8.5": 0.729,
+      "9.5": 0.621,
+      "10.5": 0.506,
+      "11.5": 0.395
      }
     },
     "remates": {
@@ -4974,15 +5016,15 @@
      "v": 4.4
     },
     "tarjetas": {
-     "l": 2.2,
-     "v": 1.7,
-     "total": 3.8,
+     "l": 2.1,
+     "v": 1.6,
+     "total": 3.7,
      "roja": 0.153,
      "lineas": {
-      "2.5": 0.688,
-      "3.5": 0.506,
-      "4.5": 0.343,
-      "5.5": 0.216
+      "2.5": 0.692,
+      "3.5": 0.493,
+      "4.5": 0.314,
+      "5.5": 0.18
      }
     },
     "faltas": {
@@ -5021,16 +5063,16 @@
   "n": 80,
   "modelo": 36,
   "mercado": 38,
-  "combinado": 38,
+  "combinado": 39,
   "n_mercado": 80,
-  "brier_modelo": 0.632,
-  "brier_combinado": 0.621
+  "brier_modelo": 0.639,
+  "brier_combinado": 0.622
  },
  "combinada_dia": {
   "2026-12-12": {
    "segura": {
-    "p": 0.745,
-    "cuota": 1.34,
+    "p": 0.633,
+    "cuota": 1.58,
     "patas": [
      {
       "partido": "Ipswich Town - Newcastle",
@@ -5038,7 +5080,7 @@
       "tipo": "tarjetas",
       "cod": "+2.5",
       "txt": "Más de 2,5 tarjetas",
-      "p": 0.878
+      "p": 0.882
      },
      {
       "partido": "Manchester City - Chelsea",
@@ -5046,37 +5088,7 @@
       "tipo": "goles",
       "cod": "+1.5",
       "txt": "Más de 1,5 goles",
-      "p": 0.848
-     }
-    ]
-   },
-   "arriesgada": {
-    "p": 0.481,
-    "cuota": 2.08,
-    "patas": [
-     {
-      "partido": "Ipswich Town - Newcastle",
-      "id": 147,
-      "tipo": "tarjetas",
-      "cod": "+2.5",
-      "txt": "Más de 2,5 tarjetas",
-      "p": 0.878
-     },
-     {
-      "partido": "Manchester City - Chelsea",
-      "id": 149,
-      "tipo": "goles",
-      "cod": "+1.5",
-      "txt": "Más de 1,5 goles",
-      "p": 0.848
-     },
-     {
-      "partido": "Liverpool - Leeds United",
-      "id": 148,
-      "tipo": "goles",
-      "cod": "-3.5",
-      "txt": "Menos de 3,5 goles",
-      "p": 0.805
+      "p": 0.851
      },
      {
       "partido": "Fulham - Brentford",
@@ -5084,23 +5096,69 @@
       "tipo": "tarjetas",
       "cod": "-5.5",
       "txt": "Menos de 5,5 tarjetas",
-      "p": 0.802
+      "p": 0.844
+     }
+    ]
+   },
+   "arriesgada": {
+    "p": 0.533,
+    "cuota": 1.88,
+    "patas": [
+     {
+      "partido": "Ipswich Town - Newcastle",
+      "id": 147,
+      "tipo": "tarjetas",
+      "cod": "+2.5",
+      "txt": "Más de 2,5 tarjetas",
+      "p": 0.882
+     },
+     {
+      "partido": "Manchester City - Chelsea",
+      "id": 149,
+      "tipo": "goles",
+      "cod": "+1.5",
+      "txt": "Más de 1,5 goles",
+      "p": 0.851
+     },
+     {
+      "partido": "Fulham - Brentford",
+      "id": 145,
+      "tipo": "tarjetas",
+      "cod": "-5.5",
+      "txt": "Menos de 5,5 tarjetas",
+      "p": 0.844
+     },
+     {
+      "partido": "Liverpool - Leeds United",
+      "id": 148,
+      "tipo": "goles",
+      "cod": "-3.5",
+      "txt": "Menos de 3,5 goles",
+      "p": 0.841
      }
     ]
    }
   },
   "2026-12-13": {
    "segura": {
-    "p": 0.736,
-    "cuota": 1.36,
+    "p": 0.674,
+    "cuota": 1.48,
     "patas": [
+     {
+      "partido": "Crystal Palace - Manchester United",
+      "id": 144,
+      "tipo": "goles",
+      "cod": "+1.5",
+      "txt": "Más de 1,5 goles",
+      "p": 0.891
+     },
      {
       "partido": "Arsenal - Bournemouth",
       "id": 141,
       "tipo": "tarjetas",
       "cod": "+2.5",
       "txt": "Más de 2,5 tarjetas",
-      "p": 0.863
+      "p": 0.874
      },
      {
       "partido": "Sunderland - Nottingham Forest",
@@ -5108,21 +5166,29 @@
       "tipo": "corners",
       "cod": "-11.5",
       "txt": "Menos de 11,5 corners",
-      "p": 0.853
+      "p": 0.866
      }
     ]
    },
    "arriesgada": {
-    "p": 0.395,
-    "cuota": 2.53,
+    "p": 0.474,
+    "cuota": 2.11,
     "patas": [
+     {
+      "partido": "Crystal Palace - Manchester United",
+      "id": 144,
+      "tipo": "goles",
+      "cod": "+1.5",
+      "txt": "Más de 1,5 goles",
+      "p": 0.891
+     },
      {
       "partido": "Arsenal - Bournemouth",
       "id": 141,
       "tipo": "tarjetas",
       "cod": "+2.5",
       "txt": "Más de 2,5 tarjetas",
-      "p": 0.863
+      "p": 0.874
      },
      {
       "partido": "Sunderland - Nottingham Forest",
@@ -5130,15 +5196,7 @@
       "tipo": "corners",
       "cod": "-11.5",
       "txt": "Menos de 11,5 corners",
-      "p": 0.853
-     },
-     {
-      "partido": "Brighton - Everton",
-      "id": 142,
-      "tipo": "res",
-      "cod": "1X",
-      "txt": "Brighton gana o empata",
-      "p": 0.815
+      "p": 0.866
      },
      {
       "partido": "Coventry City - Aston Villa",
@@ -5146,21 +5204,84 @@
       "tipo": "tarjetas",
       "cod": "-5.5",
       "txt": "Menos de 5,5 tarjetas",
-      "p": 0.815
+      "p": 0.844
      },
      {
-      "partido": "Crystal Palace - Manchester United",
-      "id": 144,
-      "tipo": "corners",
-      "cod": "+7.5",
-      "txt": "Más de 7,5 corners",
-      "p": 0.808
+      "partido": "Brighton - Everton",
+      "id": 142,
+      "tipo": "res",
+      "cod": "1X",
+      "txt": "Brighton gana o empata",
+      "p": 0.833
      }
     ]
    }
   }
  },
- "entrenamiento": null,
+ "entrenamiento": {
+  "entrenado": "2026-12-09T02:19:27.747571+00:00",
+  "partidos": 1280,
+  "prueba_n": 354,
+  "metricas": {
+   "antes": {
+    "logloss": 1.0476,
+    "brier": 0.6309,
+    "aciertos": 0.458
+   },
+   "ahora": {
+    "logloss": 1.0453,
+    "brier": 0.6307,
+    "aciertos": 0.466
+   },
+   "mercado": {
+    "logloss": 1.0468,
+    "brier": 0.632,
+    "aciertos": 0.463
+   },
+   "over25": {
+    "dice": 0.514,
+    "paso": 0.517
+   }
+  },
+  "confiabilidad": [
+   {
+    "rango": "10-20%",
+    "n": 123,
+    "dice": 0.164,
+    "paso": 0.187
+   },
+   {
+    "rango": "20-30%",
+    "n": 473,
+    "dice": 0.253,
+    "paso": 0.3
+   },
+   {
+    "rango": "30-40%",
+    "n": 151,
+    "dice": 0.348,
+    "paso": 0.318
+   },
+   {
+    "rango": "40-50%",
+    "n": 134,
+    "dice": 0.449,
+    "paso": 0.343
+   },
+   {
+    "rango": "50-60%",
+    "n": 101,
+    "dice": 0.55,
+    "paso": 0.525
+   },
+   {
+    "rango": "60-70%",
+    "n": 48,
+    "dice": 0.64,
+    "paso": 0.604
+   }
+  ]
+ },
  "liga": {
   "prom_local": 1.56,
   "prom_visita": 1.19,

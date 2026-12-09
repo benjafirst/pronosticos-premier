@@ -1,0 +1,83 @@
+{
+ "version": "fecefad3c76c",
+ "entrenado": "2026-12-09T02:19:27.747571+00:00",
+ "partidos": 1280,
+ "evaluados": 1180,
+ "prueba_n": 354,
+ "half_life": 400,
+ "prior_games": 4,
+ "rho": -0.05,
+ "goal_scale": 0.96,
+ "shrink_min": 0.0,
+ "market_weight": 0.8,
+ "corners": {
+  "escala": 1.0,
+  "dispersion": 1.15,
+  "n": 1180
+ },
+ "tarjetas": {
+  "escala": 0.96,
+  "dispersion": 1.15,
+  "n": 1180
+ },
+ "metricas": {
+  "antes": {
+   "logloss": 1.0476,
+   "brier": 0.6309,
+   "aciertos": 0.458
+  },
+  "ahora": {
+   "logloss": 1.0453,
+   "brier": 0.6307,
+   "aciertos": 0.466
+  },
+  "mercado": {
+   "logloss": 1.0468,
+   "brier": 0.632,
+   "aciertos": 0.463
+  },
+  "over25": {
+   "dice": 0.514,
+   "paso": 0.517
+  }
+ },
+ "confiabilidad": [
+  {
+   "rango": "10-20%",
+   "n": 123,
+   "dice": 0.164,
+   "paso": 0.187
+  },
+  {
+   "rango": "20-30%",
+   "n": 473,
+   "dice": 0.253,
+   "paso": 0.3
+  },
+  {
+   "rango": "30-40%",
+   "n": 151,
+   "dice": 0.348,
+   "paso": 0.318
+  },
+  {
+   "rango": "40-50%",
+   "n": 134,
+   "dice": 0.449,
+   "paso": 0.343
+  },
+  {
+   "rango": "50-60%",
+   "n": 101,
+   "dice": 0.55,
+   "paso": 0.525
+  },
+  {
+   "rango": "60-70%",
+   "n": 48,
+   "dice": 0.64,
+   "paso": 0.604
+  }
+ ],
+ "segundos": 19
+}
