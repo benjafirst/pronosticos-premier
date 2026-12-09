@@ -74,6 +74,17 @@ th{color:var(--mut);font-weight:600;font-size:13px}
 .info summary{cursor:pointer;font-weight:600;min-height:28px}
 .small{font-size:13px;color:var(--mut)}
 .ok{color:var(--home);font-weight:700}.no{color:var(--away);font-weight:700}
+details.full{margin-top:12px;border:1px solid var(--line);border-radius:10px;padding:0 12px}
+details.full>summary{cursor:pointer;font-weight:700;min-height:46px;display:flex;align-items:center;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;padding-bottom:12px}
+.box{border-top:1px solid var(--line);padding-top:8px;font-size:14px}
+.box h4{margin:0 0 6px;font:700 17px "Barlow Condensed",sans-serif}
+.kv{display:flex;justify-content:space-between;gap:8px;padding:2px 0}
+.kv span:first-child{color:var(--mut)}
+.kv b{white-space:nowrap}
+.mini{width:100%;font-size:13px}.mini th,.mini td{padding:4px 4px;text-align:right}.mini th:first-child,.mini td:first-child{text-align:left;white-space:normal}
+.cmp{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:2px 10px;font-size:14px;align-items:center}
+.cmp span:nth-child(4n+1){color:var(--mut)}
 </style>
 </head>
 <body>
@@ -96,6 +107,10 @@ th{color:var(--mut);font-weight:600;font-size:13px}
     <p><b>Momento.</b> Se compara lo que hizo en sus últimos 3 partidos contra lo que se esperaba (hasta ±5%), y se descuenta si jugó hace menos de 3 días en liga.</p>
     <p><b>Bajas.</b> Lesionados, suspendidos y dudas del día (con su % de probabilidad de jugar). Un jugador pesa según cuánto aporta en goles y asistencias esperadas y cuántos minutos juega; un titular de la defensa o el arquero sube los goles que recibe su equipo.</p>
     <p><b>Resultado.</b> Con los goles esperados de cada lado, un modelo de Poisson calcula cada marcador posible. Después se aplica <b>cautela</b>: el resultado se mezcla con los porcentajes normales de la liga (18–30%, más cuando hay dudas o pocas fechas jugadas), para no prometer certezas que el fútbol no da.</p>
+    <p><b>Calidad de ocasiones (xG).</b> La mitad de la fuerza de cada equipo sale de sus goles esperados a favor y en contra, que predicen mejor que los goles reales porque no dependen de la suerte.</p>
+    <p><b>Mercado.</b> Cuando hay cuotas publicadas, el resultado final mezcla mitad modelo y mitad probabilidades del mercado (sin el margen de las casas). El mercado reúne mucha información, como alineaciones y noticias, y combinarlo reduce los errores.</p>
+    <p><b>Información completa.</b> Corners, remates, tarjetas, faltas y goles del primer tiempo salen de las estadísticas de cada partido de la temporada (lo que hace cada equipo y lo que le hacen sus rivales, de local o de visita). Los remates y la probabilidad de marcar de cada jugador se reparten según su xG; las atajadas esperadas son los remates al arco del rival menos los goles esperados.</p>
+    <p><b>Prueba.</b> Arriba ves en qué % de los partidos de esta temporada el modelo habría acertado el resultado (local, empate o visita) usando solo los datos previos a cada partido.</p>
     <p><b>Confianza.</b> Alta: un resultado pasa del 60% y hay pocas dudas. Media: pasa del 45%. Baja: partido parejo o con mucha incertidumbre.</p>
     <p class="small">El pronóstico se congela cuando empieza el partido y después se compara con el resultado real; así ves arriba qué tan certero viene siendo. Se actualiza cada hora con datos del Fantasy oficial de la Premier League y noticias de BBC Sport. No incluye alineaciones confirmadas ni partidos de copas. Es un análisis, no una apuesta segura.</p>
   </details>
@@ -133,6 +148,27 @@ function bajas(n,l){
   return`<div><h4>${esc(n)}</h4><ul>${l.map(p=>`<li><b>${esc(p.n)}</b> · ${esc(p.pos)}${p.titular?' titular':''} · ${p.chance===0?'no juega':p.chance+'% de jugar'}${p.goles||p.asist?` · ${p.goles} G, ${p.asist} A`:''}${p.news?`<br>${esc(p.news)}${p.hace_h!=null?' · '+ago(p.hace_h):''}`:''}</li>`).join('')}</ul></div>`;
 }
 
+const kv=(k,v)=>`<div class="kv"><span>${k}</span><b>${v}</b></div>`;
+const P=x=>x==null?'–':pct(x)+'%';
+function full(m){
+  const c=m.completo;if(!c)return'';const h=esc(m.l.n),a=esc(m.v.n);const B=[];
+  B.push(`<div class="box"><h4>Probabilidades</h4><div class="cmp"><span></span><b>Local</b><b>Empate</b><b>Visita</b><span>Modelo</span><span>${P(m.modelo[0])}</span><span>${P(m.modelo[1])}</span><span>${P(m.modelo[2])}</span>${m.mercado?`<span>Mercado</span><span>${P(m.mercado[0])}</span><span>${P(m.mercado[1])}</span><span>${P(m.mercado[2])}</span>`:''}<span>Final</span><b>${P(m.pH)}</b><b>${P(m.pD)}</b><b>${P(m.pA)}</b></div>${m.mercado?'':'<p class="small">Sin cuotas del mercado todavía para este partido.</p>'}</div>`);
+  B.push(`<div class="box"><h4>Goles</h4>${kv('Más de 1,5 goles',P(c.mas15))}${kv('Más de 2,5 goles',P(m.over))}${kv('Más de 3,5 goles',P(c.mas35))}${kv('Ambos marcan',P(m.btts))}${kv(`Valla invicta ${h}`,P(c.valla_l))}${kv(`Valla invicta ${a}`,P(c.valla_v))}</div>`);
+  const t=c.primer_tiempo;
+  B.push(`<div class="box"><h4>Primer tiempo</h4>${kv('Goles esperados',`${t.xg[0].toFixed(1)} – ${t.xg[1].toFixed(1)}`)}${kv('Hay gol en el 1er tiempo',P(t.gol))}${kv('Más de 1,5 goles en el 1T',P(t.mas15))}${kv(`${h} marca en el 1T`,P(t.local_marca))}${kv(`${a} marca en el 1T`,P(t.visita_marca))}${kv('Al descanso: local / empate / visita',`${P(t.resultado[0])} · ${P(t.resultado[1])} · ${P(t.resultado[2])}`)}${kv('Marcador más probable al descanso',`${t.marcador[0]}-${t.marcador[1]}`)}</div>`);
+  if(c.corners)B.push(`<div class="box"><h4>Corners</h4>${kv(`Esperados ${h}`,c.corners.l)}${kv(`Esperados ${a}`,c.corners.v)}${kv('Total esperado',c.corners.total)}${Object.entries(c.corners.lineas).map(([L,p])=>kv(`Más de ${String(L).replace('.',',')}`,P(p))).join('')}</div>`);
+  if(c.remates)B.push(`<div class="box"><h4>Remates</h4>${kv(`Remates ${h}`,c.remates.l)}${kv(`Remates ${a}`,c.remates.v)}${c.al_arco?kv(`Al arco ${h}`,c.al_arco.l)+kv(`Al arco ${a}`,c.al_arco.v):''}${c.faltas?kv(`Faltas ${h}`,c.faltas.l)+kv(`Faltas ${a}`,c.faltas.v):''}</div>`);
+  if(c.tarjetas)B.push(`<div class="box"><h4>Tarjetas</h4>${kv(`Esperadas ${h}`,c.tarjetas.l)}${kv(`Esperadas ${a}`,c.tarjetas.v)}${kv('Total esperado',c.tarjetas.total)}${Object.entries(c.tarjetas.lineas).map(([L,p])=>kv(`Más de ${String(L).replace('.',',')}`,P(p))).join('')}${kv('Alguna roja',P(c.tarjetas.roja))}</div>`);
+  const gk=(k,team)=>k?`${kv(`${esc(k.n)} (${team})`,k.esperadas!=null?k.esperadas+' atajadas':'')}<p class="small">Temporada: ${k.atajadas} atajadas (${k.por_partido} por partido), ${k.vallas} vallas invictas${k.chance<100?` · ${k.chance}% de jugar`:''}</p>`:'';
+  if(c.arqueros&&(c.arqueros[0]||c.arqueros[1]))B.push(`<div class="box"><h4>Arqueros: atajadas esperadas</h4>${gk(c.arqueros[0],h)}${gk(c.arqueros[1],a)}</div>`);
+  const pl=(l,team)=>l&&l.length?`<p class="small" style="margin:6px 0 2px"><b>${team}</b></p><table class="mini"><thead><tr><th>Jugador</th><th>Rem.</th><th>Arco</th><th>Marca</th><th>G</th></tr></thead><tbody>${l.map(p=>`<tr><td>${esc(p.n)}${p.chance<100?` <span class="small">(${p.chance}%)</span>`:''}</td><td>${p.remates??'–'}</td><td>${p.al_arco??'–'}</td><td>${P(p.marca)}</td><td>${p.goles}</td></tr>`).join('')}</tbody></table>`:'';
+  B.push(`<div class="box" style="grid-column:1/-1"><h4>Jugadores: remates esperados y probabilidad de marcar</h4><div class="grid" style="padding:0">${'<div>'+pl(c.jugadores_l,h)+'</div><div>'+pl(c.jugadores_v,a)+'</div>'}</div><p class="small">Remates estimados según la parte del xG del equipo que genera cada jugador. G: goles en la temporada.</p></div>`);
+  const L=m.l,V=m.v;
+  if(L.xg_pp!=null)B.push(`<div class="box"><h4>Temporada por partido</h4><div class="cmp" style="grid-template-columns:auto 1fr 1fr"><span></span><b>${h}</b><b>${a}</b><span>Goles a favor</span><span>${L.gf_pp}</span><span>${V.gf_pp}</span><span>xG a favor</span><span>${L.xg_pp}</span><span>${V.xg_pp}</span><span>Goles en contra</span><span>${L.gc_pp}</span><span>${V.gc_pp}</span><span>xG en contra</span><span>${L.xga_pp}</span><span>${V.xga_pp}</span></div><p class="small">xG = goles esperados según la calidad de las ocasiones.</p></div>`);
+  if(c.h2h&&c.h2h.length)B.push(`<div class="box"><h4>Últimos enfrentamientos</h4>${c.h2h.map(g=>kv(`${new Date(g.fecha+'T12:00:00').toLocaleDateString('es-CL',{day:'numeric',month:'short',year:'numeric'})} · ${esc(g.l)} - ${esc(g.v)}`,`${g.g[0]}-${g.g[1]}`)).join('')}</div>`);
+  return`<details class="full"><summary>Información completa</summary><div class="grid">${B.join('')}</div></details>`;
+}
+
 function card(m){
   const h=m.l,a=m.v,hr=new Date(m.f).toLocaleTimeString('es-CL',{hour:'2-digit',minute:'2-digit'});
   const w=[pct(m.pH),pct(m.pD),pct(m.pA)];
@@ -154,6 +190,7 @@ function card(m){
     ${hot}
     ${m.claves.length?`<ul class="keys">${m.claves.map(k=>`<li>${esc(k)}</li>`).join('')}</ul>`:''}
     <div class="how">${team(h,true)}${team(a,false)}</div>
+    ${full(m)}
     <details class="ab"><summary>Lesionados, suspendidos y dudas</summary><div class="abl">${bajas(h.n,m.bajas_l)}${bajas(a.n,m.bajas_v)}</div></details>
     ${nw}
   </article>`;
@@ -174,7 +211,8 @@ fetch('data.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(
   const up=new Date(d.actualizado);
   $('#stamp').textContent='Actualizado el '+up.toLocaleDateString('es-CL',{weekday:'long',day:'numeric',month:'long'})+', '+up.toLocaleTimeString('es-CL',{hour:'2-digit',minute:'2-digit'})+' · horarios en tu hora local';
   const r=d.rendimiento;
-  $('#perf').innerHTML=r.n?`<span><b>${pct(r.aciertos/r.n)}%</b>aciertos (${r.aciertos} de ${r.n})</span><span><b>${r.exactos}</b>marcadores exactos</span>`:'<span>El porcentaje de aciertos aparecerá cuando terminen los primeros partidos pronosticados.</span>';
+  const bt=d.prueba||{};
+  $('#perf').innerHTML=(r.n?`<span><b>${pct(r.aciertos/r.n)}%</b>aciertos en vivo (${r.aciertos} de ${r.n})</span><span><b>${r.exactos}</b>marcadores exactos</span>`:'<span>Aciertos en vivo: aparecerán cuando terminen los primeros partidos pronosticados.</span>')+(bt.n?`<span><b>${pct(bt.combinado/bt.n)}%</b>en la prueba con ${bt.n} partidos de esta temporada</span>`:'');
   $('#tabla tbody').innerHTML=d.tabla.map((t,i)=>{const dg=t.gf-t.gc;return`<tr><td>${i+1}</td><td>${esc(t.n)}</td><td>${t.pj}</td><td>${t.g}</td><td>${t.e}</td><td>${t.p}</td><td>${dg>0?'+':''}${dg}</td><td><b>${t.pts}</b></td><td>${fm(t.forma)}</td></tr>`}).join('');
   if(r.ultimos.length)$('#hist').innerHTML=`<h2>Últimos pronósticos</h2><div class="scroll"><table><thead><tr><th>Fecha</th><th>Partido</th><th>Pronóstico</th><th>Resultado</th><th></th></tr></thead><tbody>${r.ultimos.map(v=>{const p=[v.pH,v.pD,v.pA],i=p.indexOf(Math.max(...p)),o=v.res[0]>v.res[1]?0:v.res[0]===v.res[1]?1:2;return`<tr><td>${new Date(v.f).toLocaleDateString('es-CL',{day:'numeric',month:'short'})}</td><td>${esc(v.l)} - ${esc(v.v)}</td><td>${['Local','Empate','Visita'][i]} ${pct(p[i])}%</td><td>${v.res[0]}-${v.res[1]}</td><td>${i===o?'<span class="ok">✓</span>':'<span class="no">✗</span>'}</td></tr>`}).join('')}</tbody></table></div>`;
   const today=dk(new Date());
