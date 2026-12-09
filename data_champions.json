@@ -4,7 +4,7 @@
   "nombre": "Champions League",
   "corto": "Champions"
  },
- "actualizado": "2026-12-09T01:57:45.598509+00:00",
+ "actualizado": "2026-12-09T02:02:01.230591+00:00",
  "tabla_titulo": "Tabla de la fase liga",
  "tabla": [
   {
@@ -916,1064 +916,6 @@
    ]
   },
   {
-   "id": "401915289",
-   "f": "2026-12-08T20:00:00+00:00",
-   "fecha": null,
-   "ronda": "Jornada 6",
-   "estado": "final",
-   "l": {
-    "n": "AEK Athens",
-    "c": "AEK",
-    "col": "#ffff00",
-    "forma": "LLLLD",
-    "forma_todas": false,
-    "loc": [
-     1,
-     1,
-     1
-    ],
-    "vis": [
-     0,
-     0,
-     3
-    ],
-    "ultimo": null,
-    "descanso": 14,
-    "gf_pp": 1.33,
-    "gc_pp": 2.5,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "v": {
-    "n": "Galatasaray",
-    "c": "GAL",
-    "col": "#aa0031",
-    "forma": "LWWWD",
-    "forma_todas": false,
-    "loc": [
-     2,
-     0,
-     1
-    ],
-    "vis": [
-     1,
-     1,
-     1
-    ],
-    "ultimo": null,
-    "descanso": 14,
-    "gf_pp": 2.0,
-    "gc_pp": 2.0,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "pH": 0.393,
-   "pD": 0.211,
-   "pA": 0.397,
-   "modelo": [
-    0.393,
-    0.211,
-    0.397
-   ],
-   "mercado": null,
-   "over": 0.753,
-   "btts": 0.744,
-   "xg": [
-    1.92,
-    2.02
-   ],
-   "marcadores": [
-    [
-     1,
-     1,
-     0.079
-    ],
-    [
-     1,
-     2,
-     0.076
-    ],
-    [
-     2,
-     2,
-     0.073
-    ]
-   ],
-   "confianza": "baja",
-   "cautela": 0.15,
-   "claves": [],
-   "bajas_l": null,
-   "bajas_v": null,
-   "ultima_hora": [],
-   "noticias": [],
-   "combinadas": {
-    "segura": {
-     "p": 0.664,
-     "cuota": 1.51,
-     "patas": [
-      {
-       "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.753
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.744
-      }
-     ]
-    },
-    "media": {
-     "p": 0.46,
-     "cuota": 2.18,
-     "patas": [
-      {
-       "tipo": "goles",
-       "cod": "+3.5",
-       "txt": "Más de 3,5 goles",
-       "p": 0.554
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.744
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.891
-      }
-     ]
-    },
-    "arriesgada": {
-     "p": 0.254,
-     "cuota": 3.94,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "X2",
-       "txt": "Galatasaray gana o empata",
-       "p": 0.627
-      },
-      {
-       "tipo": "goles",
-       "cod": "+3.5",
-       "txt": "Más de 3,5 goles",
-       "p": 0.554
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.744
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "+3.5",
-       "txt": "Más de 3,5 tarjetas",
-       "p": 0.781
-      }
-     ]
-    }
-   },
-   "completo": {
-    "primer_tiempo": {
-     "xg": [
-      0.88,
-      1.06
-     ],
-     "gol": 0.855,
-     "mas15": 0.576,
-     "local_marca": 0.584,
-     "visita_marca": 0.652,
-     "resultado": [
-      0.296,
-      0.313,
-      0.391
-     ],
-     "marcador": [
-      0,
-      1
-     ]
-    },
-    "h2h": [
-     {
-      "fecha": "2026-12-08",
-      "l": "AEK Athens",
-      "v": "Galatasaray",
-      "g": [
-       3,
-       3
-      ]
-     }
-    ],
-    "mas15": 0.908,
-    "mas35": 0.554,
-    "valla_l": 0.133,
-    "valla_v": 0.147,
-    "corners": {
-     "l": 3.0,
-     "v": 4.1,
-     "total": 7.2,
-     "lineas": {
-      "7.5": 0.424,
-      "8.5": 0.307,
-      "9.5": 0.212,
-      "10.5": 0.139,
-      "11.5": 0.088
-     }
-    },
-    "remates": {
-     "l": 12.7,
-     "v": 13.1
-    },
-    "al_arco": {
-     "l": 4.6,
-     "v": 3.8
-    },
-    "tarjetas": {
-     "l": 2.9,
-     "v": 2.9,
-     "total": 5.8,
-     "roja": null,
-     "lineas": {
-      "2.5": 0.894,
-      "3.5": 0.786,
-      "4.5": 0.65,
-      "5.5": 0.506
-     }
-    },
-    "faltas": {
-     "l": 11.3,
-     "v": 14.0
-    }
-   },
-   "score": [
-    3,
-    3
-   ]
-  },
-  {
-   "id": "401915288",
-   "f": "2026-12-08T20:00:00+00:00",
-   "fecha": null,
-   "ronda": "Jornada 6",
-   "estado": "final",
-   "l": {
-    "n": "AS Roma",
-    "c": "ROMA",
-    "col": "#990a2c",
-    "forma": "LWLDD",
-    "forma_todas": false,
-    "loc": [
-     1,
-     1,
-     1
-    ],
-    "vis": [
-     0,
-     2,
-     1
-    ],
-    "ultimo": null,
-    "descanso": 13,
-    "gf_pp": 2.0,
-    "gc_pp": 1.67,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "v": {
-    "n": "Sporting",
-    "c": "SCP",
-    "col": "#008127",
-    "forma": "WLWDD",
-    "forma_todas": false,
-    "loc": [
-     1,
-     1,
-     1
-    ],
-    "vis": [
-     2,
-     1,
-     0
-    ],
-    "ultimo": null,
-    "descanso": 13,
-    "gf_pp": 1.67,
-    "gc_pp": 1.0,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "pH": 0.463,
-   "pD": 0.243,
-   "pA": 0.294,
-   "modelo": [
-    0.463,
-    0.243,
-    0.294
-   ],
-   "mercado": null,
-   "over": 0.557,
-   "btts": 0.586,
-   "xg": [
-    1.64,
-    1.27
-   ],
-   "marcadores": [
-    [
-     1,
-     1,
-     0.119
-    ],
-    [
-     2,
-     1,
-     0.093
-    ],
-    [
-     1,
-     0,
-     0.084
-    ]
-   ],
-   "confianza": "media",
-   "cautela": 0.15,
-   "claves": [],
-   "bajas_l": null,
-   "bajas_v": null,
-   "ultima_hora": [],
-   "noticias": [],
-   "combinadas": {
-    "segura": {
-     "p": 0.665,
-     "cuota": 1.5,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.746
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.891
-      }
-     ]
-    },
-    "media": {
-     "p": 0.467,
-     "cuota": 2.14,
-     "patas": [
-      {
-       "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.557
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.586
-      }
-     ]
-    },
-    "arriesgada": {
-     "p": 0.253,
-     "cuota": 3.96,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.746
-      },
-      {
-       "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.557
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.586
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "+4.5",
-       "txt": "Más de 4,5 tarjetas",
-       "p": 0.644
-      }
-     ]
-    }
-   },
-   "completo": {
-    "primer_tiempo": {
-     "xg": [
-      0.86,
-      0.51
-     ],
-     "gol": 0.745,
-     "mas15": 0.397,
-     "local_marca": 0.577,
-     "visita_marca": 0.397,
-     "resultado": [
-      0.417,
-      0.379,
-      0.204
-     ],
-     "marcador": [
-      0,
-      0
-     ]
-    },
-    "h2h": [
-     {
-      "fecha": "2026-12-08",
-      "l": "AS Roma",
-      "v": "Sporting",
-      "g": [
-       0,
-       0
-      ]
-     }
-    ],
-    "mas15": 0.793,
-    "mas35": 0.334,
-    "valla_l": 0.281,
-    "valla_v": 0.193,
-    "corners": {
-     "l": 4.9,
-     "v": 3.0,
-     "total": 7.9,
-     "lineas": {
-      "7.5": 0.512,
-      "8.5": 0.39,
-      "9.5": 0.283,
-      "10.5": 0.196,
-      "11.5": 0.13
-     }
-    },
-    "remates": {
-     "l": 13.7,
-     "v": 10.1
-    },
-    "al_arco": {
-     "l": 4.9,
-     "v": 3.7
-    },
-    "tarjetas": {
-     "l": 2.8,
-     "v": 3.1,
-     "total": 5.8,
-     "roja": null,
-     "lineas": {
-      "2.5": 0.893,
-      "3.5": 0.785,
-      "4.5": 0.649,
-      "5.5": 0.504
-     }
-    },
-    "faltas": {
-     "l": 16.6,
-     "v": 12.8
-    }
-   },
-   "score": [
-    0,
-    0
-   ]
-  },
-  {
-   "id": "401915286",
-   "f": "2026-12-08T20:00:00+00:00",
-   "fecha": null,
-   "ronda": "Jornada 6",
-   "estado": "final",
-   "l": {
-    "n": "Aston Villa",
-    "c": "AVL",
-    "col": "#660e36",
-    "forma": "WWLLD",
-    "forma_todas": false,
-    "loc": [
-     2,
-     1,
-     0
-    ],
-    "vis": [
-     1,
-     0,
-     2
-    ],
-    "ultimo": null,
-    "descanso": 14,
-    "gf_pp": 2.17,
-    "gc_pp": 1.33,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "v": {
-    "n": "PSG",
-    "c": "PSG",
-    "col": "#011F68",
-    "forma": "WWWDD",
-    "forma_todas": false,
-    "loc": [
-     2,
-     1,
-     0
-    ],
-    "vis": [
-     2,
-     1,
-     0
-    ],
-    "ultimo": null,
-    "descanso": 13,
-    "gf_pp": 3.83,
-    "gc_pp": 1.33,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "pH": 0.382,
-   "pD": 0.219,
-   "pA": 0.4,
-   "modelo": [
-    0.382,
-    0.219,
-    0.4
-   ],
-   "mercado": null,
-   "over": 0.708,
-   "btts": 0.709,
-   "xg": [
-    1.76,
-    1.9
-   ],
-   "marcadores": [
-    [
-     1,
-     1,
-     0.09
-    ],
-    [
-     1,
-     2,
-     0.082
-    ],
-    [
-     2,
-     1,
-     0.076
-    ]
-   ],
-   "confianza": "baja",
-   "cautela": 0.15,
-   "claves": [],
-   "bajas_l": null,
-   "bajas_v": null,
-   "ultima_hora": [],
-   "noticias": [
-    {
-     "titulo": "Unai Emery 'confused' by Aston Villa's form after matching European champs PSG",
-     "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league",
-     "hace_h": 2
-    },
-    {
-     "titulo": "PSG stun Aston Villa with late Pacho goal to rescue draw",
-     "url": "",
-     "hace_h": 4
-    },
-    {
-     "titulo": "Luis Enrique ahead of Aston Villa Champions League clash: 'Pity' to lose Ibrahim Mbaye",
-     "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
-     "hace_h": 32
-    },
-    {
-     "titulo": "Unai Emery 'confused' by Aston Villa's form after matching European champs PSG",
-     "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league",
-     "hace_h": 2
-    },
-    {
-     "titulo": "PSG stun Aston Villa with late Pacho goal to rescue draw",
-     "url": "",
-     "hace_h": 4
-    },
-    {
-     "titulo": "Drawbacks for every Champions League favorite: From Arsenal to Barcelona and PSG",
-     "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern",
-     "hace_h": 17
-    }
-   ],
-   "combinadas": {
-    "segura": {
-     "p": 0.709,
-     "cuota": 1.41,
-     "patas": [
-      {
-       "tipo": "goles",
-       "cod": "+1.5",
-       "txt": "Más de 1,5 goles",
-       "p": 0.885
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.709
-      }
-     ]
-    },
-    "media": {
-     "p": 0.459,
-     "cuota": 2.18,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.775
-      },
-      {
-       "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.708
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.709
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.894
-      }
-     ]
-    },
-    "arriesgada": {
-     "p": 0.254,
-     "cuota": 3.93,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.775
-      },
-      {
-       "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.708
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.709
-      },
-      {
-       "tipo": "corners",
-       "cod": "+8.5",
-       "txt": "Más de 8,5 corners",
-       "p": 0.741
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "-3.5",
-       "txt": "Menos de 3,5 tarjetas",
-       "p": 0.668
-      }
-     ]
-    }
-   },
-   "completo": {
-    "primer_tiempo": {
-     "xg": [
-      1.06,
-      0.94
-     ],
-     "gol": 0.865,
-     "mas15": 0.595,
-     "local_marca": 0.653,
-     "visita_marca": 0.611,
-     "resultado": [
-      0.376,
-      0.308,
-      0.316
-     ],
-     "marcador": [
-      1,
-      0
-     ]
-    },
-    "h2h": [
-     {
-      "fecha": "2026-12-08",
-      "l": "Aston Villa",
-      "v": "PSG",
-      "g": [
-       1,
-       1
-      ]
-     }
-    ],
-    "mas15": 0.885,
-    "mas35": 0.498,
-    "valla_l": 0.15,
-    "valla_v": 0.171,
-    "corners": {
-     "l": 6.5,
-     "v": 4.6,
-     "total": 11.1,
-     "lineas": {
-      "7.5": 0.827,
-      "8.5": 0.739,
-      "9.5": 0.639,
-      "10.5": 0.533,
-      "11.5": 0.428
-     }
-    },
-    "remates": {
-     "l": 18.4,
-     "v": 15.4
-    },
-    "al_arco": {
-     "l": 6.4,
-     "v": 6.1
-    },
-    "tarjetas": {
-     "l": 1.8,
-     "v": 1.1,
-     "total": 2.9,
-     "roja": null,
-     "lineas": {
-      "2.5": 0.516,
-      "3.5": 0.329,
-      "4.5": 0.192,
-      "5.5": 0.105
-     }
-    },
-    "faltas": {
-     "l": 11.2,
-     "v": 10.1
-    }
-   },
-   "score": [
-    1,
-    1
-   ]
-  },
-  {
-   "id": "401915285",
-   "f": "2026-12-08T20:00:00+00:00",
-   "fecha": null,
-   "ronda": "Jornada 6",
-   "estado": "final",
-   "l": {
-    "n": "Barcelona",
-    "c": "BAR",
-    "col": "#990000",
-    "forma": "WLWWW",
-    "forma_todas": false,
-    "loc": [
-     3,
-     0,
-     0
-    ],
-    "vis": [
-     2,
-     0,
-     1
-    ],
-    "ultimo": null,
-    "descanso": 13,
-    "gf_pp": 3.33,
-    "gc_pp": 1.33,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "v": {
-    "n": "Man City",
-    "c": "MNC",
-    "col": "#99c5ea",
-    "forma": "LWWDL",
-    "forma_todas": false,
-    "loc": [
-     1,
-     1,
-     1
-    ],
-    "vis": [
-     2,
-     0,
-     1
-    ],
-    "ultimo": null,
-    "descanso": 14,
-    "gf_pp": 2.5,
-    "gc_pp": 1.83,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "pH": 0.625,
-   "pD": 0.172,
-   "pA": 0.203,
-   "modelo": [
-    0.625,
-    0.172,
-    0.203
-   ],
-   "mercado": null,
-   "over": 0.813,
-   "btts": 0.742,
-   "xg": [
-    2.85,
-    1.53
-   ],
-   "marcadores": [
-    [
-     2,
-     1,
-     0.078
-    ],
-    [
-     3,
-     1,
-     0.074
-    ],
-    [
-     2,
-     2,
-     0.06
-    ]
-   ],
-   "confianza": "alta",
-   "cautela": 0.15,
-   "claves": [],
-   "bajas_l": null,
-   "bajas_v": null,
-   "ultima_hora": [],
-   "noticias": [
-    {
-     "titulo": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
-     "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
-     "hace_h": 2
-    },
-    {
-     "titulo": "Enzo Maresca: Elliot Anderson's early sub vs. Barcelona due to red card fears",
-     "url": "https://www.espn.com/soccer/story/_/id/50726039/enzo-maresca-elliot-anderson-man-city-barcelona",
-     "hace_h": 2
-    },
-    {
-     "titulo": "Leboeuf's advice on how to 'cope' with defending against Raphinha",
-     "url": "https://www.espn.com/video/clip/_/id/50726011/leboeuf-advice-how-cope-defending-raphinha",
-     "hace_h": 3
-    },
-    {
-     "titulo": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
-     "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
-     "hace_h": 2
-    },
-    {
-     "titulo": "Rodri calls Barça win over former team Man City 'special' and 'emotional'",
-     "url": "https://www.espn.com/soccer/story/_/id/50726043/rodri-barcelona-manchester-city-champions-league",
-     "hace_h": 2
-    },
-    {
-     "titulo": "Enzo Maresca: Elliot Anderson's early sub vs. Barcelona due to red card fears",
-     "url": "https://www.espn.com/soccer/story/_/id/50726039/enzo-maresca-elliot-anderson-man-city-barcelona",
-     "hace_h": 2
-    }
-   ],
-   "combinadas": {
-    "segura": {
-     "p": 0.685,
-     "cuota": 1.46,
-     "patas": [
-      {
-       "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.813
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.742
-      }
-     ]
-    },
-    "media": {
-     "p": 0.466,
-     "cuota": 2.14,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "1X",
-       "txt": "Barcelona gana o empata",
-       "p": 0.817
-      },
-      {
-       "tipo": "goles",
-       "cod": "+3.5",
-       "txt": "Más de 3,5 goles",
-       "p": 0.638
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.742
-      }
-     ]
-    },
-    "arriesgada": {
-     "p": 0.259,
-     "cuota": 3.87,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "1",
-       "txt": "Gana Barcelona",
-       "p": 0.647
-      },
-      {
-       "tipo": "goles",
-       "cod": "+3.5",
-       "txt": "Más de 3,5 goles",
-       "p": 0.638
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.742
-      },
-      {
-       "tipo": "corners",
-       "cod": "-10.5",
-       "txt": "Menos de 10,5 corners",
-       "p": 0.744
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.944
-      }
-     ]
-    }
-   },
-   "completo": {
-    "primer_tiempo": {
-     "xg": [
-      0.92,
-      0.46
-     ],
-     "gol": 0.748,
-     "mas15": 0.4,
-     "local_marca": 0.6,
-     "visita_marca": 0.369,
-     "resultado": [
-      0.451,
-      0.37,
-      0.178
-     ],
-     "marcador": [
-      0,
-      0
-     ]
-    },
-    "h2h": [
-     {
-      "fecha": "2026-12-08",
-      "l": "Barcelona",
-      "v": "Man City",
-      "g": [
-       2,
-       1
-      ]
-     }
-    ],
-    "mas15": 0.936,
-    "mas35": 0.638,
-    "valla_l": 0.216,
-    "valla_v": 0.058,
-    "corners": {
-     "l": 4.0,
-     "v": 4.5,
-     "total": 8.5,
-     "lineas": {
-      "7.5": 0.593,
-      "8.5": 0.471,
-      "9.5": 0.357,
-      "10.5": 0.259,
-      "11.5": 0.18
-     }
-    },
-    "remates": {
-     "l": 17.2,
-     "v": 11.2
-    },
-    "al_arco": {
-     "l": 7.7,
-     "v": 5.7
-    },
-    "tarjetas": {
-     "l": 0.6,
-     "v": 1.7,
-     "total": 2.3,
-     "roja": null,
-     "lineas": {
-      "2.5": 0.393,
-      "3.5": 0.224,
-      "4.5": 0.117,
-      "5.5": 0.057
-     }
-    },
-    "faltas": {
-     "l": 11.5,
-     "v": 11.9
-    }
-   },
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
    "id": "401915284",
    "f": "2026-12-08T20:00:00+00:00",
    "fecha": null,
@@ -2269,6 +1211,1321 @@
    ]
   },
   {
+   "id": "401915285",
+   "f": "2026-12-08T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "Barcelona",
+    "c": "BAR",
+    "col": "#990000",
+    "forma": "WLWWW",
+    "forma_todas": false,
+    "loc": [
+     3,
+     0,
+     0
+    ],
+    "vis": [
+     2,
+     0,
+     1
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 3.33,
+    "gc_pp": 1.33,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Man City",
+    "c": "MNC",
+    "col": "#99c5ea",
+    "forma": "LWWDL",
+    "forma_todas": false,
+    "loc": [
+     1,
+     1,
+     1
+    ],
+    "vis": [
+     2,
+     0,
+     1
+    ],
+    "ultimo": null,
+    "descanso": 14,
+    "gf_pp": 2.5,
+    "gc_pp": 1.83,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.625,
+   "pD": 0.172,
+   "pA": 0.203,
+   "modelo": [
+    0.625,
+    0.172,
+    0.203
+   ],
+   "mercado": null,
+   "over": 0.813,
+   "btts": 0.742,
+   "xg": [
+    2.85,
+    1.53
+   ],
+   "marcadores": [
+    [
+     2,
+     1,
+     0.078
+    ],
+    [
+     3,
+     1,
+     0.074
+    ],
+    [
+     2,
+     2,
+     0.06
+    ]
+   ],
+   "confianza": "alta",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [
+    {
+     "titulo": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
+     "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
+     "hace_h": 2
+    },
+    {
+     "titulo": "Enzo Maresca: Elliot Anderson's early sub vs. Barcelona due to red card fears",
+     "url": "https://www.espn.com/soccer/story/_/id/50726039/enzo-maresca-elliot-anderson-man-city-barcelona",
+     "hace_h": 3
+    },
+    {
+     "titulo": "Leboeuf's advice on how to 'cope' with defending against Raphinha",
+     "url": "https://www.espn.com/video/clip/_/id/50726011/leboeuf-advice-how-cope-defending-raphinha",
+     "hace_h": 3
+    },
+    {
+     "titulo": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
+     "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
+     "hace_h": 2
+    },
+    {
+     "titulo": "Rodri calls Barça win over former team Man City 'special' and 'emotional'",
+     "url": "https://www.espn.com/soccer/story/_/id/50726043/rodri-barcelona-manchester-city-champions-league",
+     "hace_h": 2
+    },
+    {
+     "titulo": "Enzo Maresca: Elliot Anderson's early sub vs. Barcelona due to red card fears",
+     "url": "https://www.espn.com/soccer/story/_/id/50726039/enzo-maresca-elliot-anderson-man-city-barcelona",
+     "hace_h": 3
+    }
+   ],
+   "combinadas": {
+    "segura": {
+     "p": 0.685,
+     "cuota": 1.46,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.813
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.742
+      }
+     ]
+    },
+    "media": {
+     "p": 0.466,
+     "cuota": 2.14,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "1X",
+       "txt": "Barcelona gana o empata",
+       "p": 0.817
+      },
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.638
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.742
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.259,
+     "cuota": 3.87,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "1",
+       "txt": "Gana Barcelona",
+       "p": 0.647
+      },
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.638
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.742
+      },
+      {
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.744
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.944
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.92,
+      0.46
+     ],
+     "gol": 0.748,
+     "mas15": 0.4,
+     "local_marca": 0.6,
+     "visita_marca": 0.369,
+     "resultado": [
+      0.451,
+      0.37,
+      0.178
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "Barcelona",
+      "v": "Man City",
+      "g": [
+       2,
+       1
+      ]
+     }
+    ],
+    "mas15": 0.936,
+    "mas35": 0.638,
+    "valla_l": 0.216,
+    "valla_v": 0.058,
+    "corners": {
+     "l": 4.0,
+     "v": 4.5,
+     "total": 8.5,
+     "lineas": {
+      "7.5": 0.593,
+      "8.5": 0.471,
+      "9.5": 0.357,
+      "10.5": 0.259,
+      "11.5": 0.18
+     }
+    },
+    "remates": {
+     "l": 17.2,
+     "v": 11.2
+    },
+    "al_arco": {
+     "l": 7.7,
+     "v": 5.7
+    },
+    "tarjetas": {
+     "l": 0.6,
+     "v": 1.7,
+     "total": 2.3,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.393,
+      "3.5": 0.224,
+      "4.5": 0.117,
+      "5.5": 0.057
+     }
+    },
+    "faltas": {
+     "l": 11.5,
+     "v": 11.9
+    }
+   },
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": "401915286",
+   "f": "2026-12-08T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "Aston Villa",
+    "c": "AVL",
+    "col": "#660e36",
+    "forma": "WWLLD",
+    "forma_todas": false,
+    "loc": [
+     2,
+     1,
+     0
+    ],
+    "vis": [
+     1,
+     0,
+     2
+    ],
+    "ultimo": null,
+    "descanso": 14,
+    "gf_pp": 2.17,
+    "gc_pp": 1.33,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "PSG",
+    "c": "PSG",
+    "col": "#011F68",
+    "forma": "WWWDD",
+    "forma_todas": false,
+    "loc": [
+     2,
+     1,
+     0
+    ],
+    "vis": [
+     2,
+     1,
+     0
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 3.83,
+    "gc_pp": 1.33,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.382,
+   "pD": 0.219,
+   "pA": 0.4,
+   "modelo": [
+    0.382,
+    0.219,
+    0.4
+   ],
+   "mercado": null,
+   "over": 0.708,
+   "btts": 0.709,
+   "xg": [
+    1.76,
+    1.9
+   ],
+   "marcadores": [
+    [
+     1,
+     1,
+     0.09
+    ],
+    [
+     1,
+     2,
+     0.082
+    ],
+    [
+     2,
+     1,
+     0.076
+    ]
+   ],
+   "confianza": "baja",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [
+    {
+     "titulo": "Unai Emery 'confused' by Aston Villa's form after matching European champs PSG",
+     "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league",
+     "hace_h": 2
+    },
+    {
+     "titulo": "PSG stun Aston Villa with late Pacho goal to rescue draw",
+     "url": "",
+     "hace_h": 4
+    },
+    {
+     "titulo": "Luis Enrique ahead of Aston Villa Champions League clash: 'Pity' to lose Ibrahim Mbaye",
+     "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
+     "hace_h": 32
+    },
+    {
+     "titulo": "Unai Emery 'confused' by Aston Villa's form after matching European champs PSG",
+     "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league",
+     "hace_h": 2
+    },
+    {
+     "titulo": "PSG stun Aston Villa with late Pacho goal to rescue draw",
+     "url": "",
+     "hace_h": 4
+    },
+    {
+     "titulo": "Drawbacks for every Champions League favorite: From Arsenal to Barcelona and PSG",
+     "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern",
+     "hace_h": 17
+    }
+   ],
+   "combinadas": {
+    "segura": {
+     "p": 0.709,
+     "cuota": 1.41,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.885
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.709
+      }
+     ]
+    },
+    "media": {
+     "p": 0.459,
+     "cuota": 2.18,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.775
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.708
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.709
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.894
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.254,
+     "cuota": 3.93,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.775
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.708
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.709
+      },
+      {
+       "tipo": "corners",
+       "cod": "+8.5",
+       "txt": "Más de 8,5 corners",
+       "p": 0.741
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-3.5",
+       "txt": "Menos de 3,5 tarjetas",
+       "p": 0.668
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      1.06,
+      0.94
+     ],
+     "gol": 0.865,
+     "mas15": 0.595,
+     "local_marca": 0.653,
+     "visita_marca": 0.611,
+     "resultado": [
+      0.376,
+      0.308,
+      0.316
+     ],
+     "marcador": [
+      1,
+      0
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "Aston Villa",
+      "v": "PSG",
+      "g": [
+       1,
+       1
+      ]
+     }
+    ],
+    "mas15": 0.885,
+    "mas35": 0.498,
+    "valla_l": 0.15,
+    "valla_v": 0.171,
+    "corners": {
+     "l": 6.5,
+     "v": 4.6,
+     "total": 11.1,
+     "lineas": {
+      "7.5": 0.827,
+      "8.5": 0.739,
+      "9.5": 0.639,
+      "10.5": 0.533,
+      "11.5": 0.428
+     }
+    },
+    "remates": {
+     "l": 18.4,
+     "v": 15.4
+    },
+    "al_arco": {
+     "l": 6.4,
+     "v": 6.1
+    },
+    "tarjetas": {
+     "l": 1.8,
+     "v": 1.1,
+     "total": 2.9,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.516,
+      "3.5": 0.329,
+      "4.5": 0.192,
+      "5.5": 0.105
+     }
+    },
+    "faltas": {
+     "l": 11.2,
+     "v": 10.1
+    }
+   },
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "401915287",
+   "f": "2026-12-08T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "Napoli",
+    "c": "NAP",
+    "col": "#0677d2",
+    "forma": "LWLDW",
+    "forma_todas": false,
+    "loc": [
+     2,
+     0,
+     1
+    ],
+    "vis": [
+     0,
+     1,
+     2
+    ],
+    "ultimo": null,
+    "descanso": 14,
+    "gf_pp": 1.67,
+    "gc_pp": 2.33,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Club Brugge",
+    "c": "BRU",
+    "col": "#0081ff",
+    "forma": "WWWLL",
+    "forma_todas": false,
+    "loc": [
+     1,
+     0,
+     2
+    ],
+    "vis": [
+     2,
+     0,
+     1
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 2.0,
+    "gc_pp": 2.0,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.468,
+   "pD": 0.208,
+   "pA": 0.324,
+   "modelo": [
+    0.468,
+    0.208,
+    0.324
+   ],
+   "mercado": null,
+   "over": 0.754,
+   "btts": 0.741,
+   "xg": [
+    2.15,
+    1.8
+   ],
+   "marcadores": [
+    [
+     2,
+     1,
+     0.08
+    ],
+    [
+     1,
+     1,
+     0.078
+    ],
+    [
+     2,
+     2,
+     0.072
+    ]
+   ],
+   "confianza": "media",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [
+    {
+     "titulo": "Højlund appears to shush manager Allegri after scoring in Napoli win",
+     "url": "https://www.espn.com/soccer/story/_/id/50725514/hojlund-shush-allegri-napoli-win",
+     "hace_h": 3
+    },
+    {
+     "titulo": "Højlund appears to shush manager Allegri after scoring in Napoli win",
+     "url": "https://www.espn.com/soccer/story/_/id/50725514/hojlund-shush-allegri-napoli-win",
+     "hace_h": 3
+    }
+   ],
+   "combinadas": {
+    "segura": {
+     "p": 0.663,
+     "cuota": 1.51,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.754
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.741
+      }
+     ]
+    },
+    "media": {
+     "p": 0.452,
+     "cuota": 2.21,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.754
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.741
+      },
+      {
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.682
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.25,
+     "cuota": 4.0,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.557
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.741
+      },
+      {
+       "tipo": "corners",
+       "cod": "+7.5",
+       "txt": "Más de 7,5 corners",
+       "p": 0.657
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.739
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      1.0,
+      0.74
+     ],
+     "gol": 0.823,
+     "mas15": 0.517,
+     "local_marca": 0.63,
+     "visita_marca": 0.522,
+     "resultado": [
+      0.405,
+      0.332,
+      0.263
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "Napoli",
+      "v": "Club Brugge",
+      "g": [
+       2,
+       1
+      ]
+     }
+    ],
+    "mas15": 0.908,
+    "mas35": 0.557,
+    "valla_l": 0.166,
+    "valla_v": 0.116,
+    "corners": {
+     "l": 3.9,
+     "v": 5.2,
+     "total": 9.1,
+     "lineas": {
+      "7.5": 0.659,
+      "8.5": 0.541,
+      "9.5": 0.426,
+      "10.5": 0.321,
+      "11.5": 0.232
+     }
+    },
+    "remates": {
+     "l": 18.1,
+     "v": 16.1
+    },
+    "al_arco": {
+     "l": 7.4,
+     "v": 6.0
+    },
+    "tarjetas": {
+     "l": 2.1,
+     "v": 2.2,
+     "total": 4.2,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.744,
+      "3.5": 0.573,
+      "4.5": 0.408,
+      "5.5": 0.27
+     }
+    },
+    "faltas": {
+     "l": 9.7,
+     "v": 8.8
+    }
+   },
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": "401915288",
+   "f": "2026-12-08T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "AS Roma",
+    "c": "ROMA",
+    "col": "#990a2c",
+    "forma": "LWLDD",
+    "forma_todas": false,
+    "loc": [
+     1,
+     1,
+     1
+    ],
+    "vis": [
+     0,
+     2,
+     1
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 2.0,
+    "gc_pp": 1.67,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Sporting",
+    "c": "SCP",
+    "col": "#008127",
+    "forma": "WLWDD",
+    "forma_todas": false,
+    "loc": [
+     1,
+     1,
+     1
+    ],
+    "vis": [
+     2,
+     1,
+     0
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 1.67,
+    "gc_pp": 1.0,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.463,
+   "pD": 0.243,
+   "pA": 0.294,
+   "modelo": [
+    0.463,
+    0.243,
+    0.294
+   ],
+   "mercado": null,
+   "over": 0.557,
+   "btts": 0.586,
+   "xg": [
+    1.64,
+    1.27
+   ],
+   "marcadores": [
+    [
+     1,
+     1,
+     0.119
+    ],
+    [
+     2,
+     1,
+     0.093
+    ],
+    [
+     1,
+     0,
+     0.084
+    ]
+   ],
+   "confianza": "media",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [],
+   "combinadas": {
+    "segura": {
+     "p": 0.665,
+     "cuota": 1.5,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.746
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.891
+      }
+     ]
+    },
+    "media": {
+     "p": 0.467,
+     "cuota": 2.14,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.557
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.586
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.253,
+     "cuota": 3.96,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.746
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.557
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.586
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+4.5",
+       "txt": "Más de 4,5 tarjetas",
+       "p": 0.644
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.86,
+      0.51
+     ],
+     "gol": 0.745,
+     "mas15": 0.397,
+     "local_marca": 0.577,
+     "visita_marca": 0.397,
+     "resultado": [
+      0.417,
+      0.379,
+      0.204
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "AS Roma",
+      "v": "Sporting",
+      "g": [
+       0,
+       0
+      ]
+     }
+    ],
+    "mas15": 0.793,
+    "mas35": 0.334,
+    "valla_l": 0.281,
+    "valla_v": 0.193,
+    "corners": {
+     "l": 4.9,
+     "v": 3.0,
+     "total": 7.9,
+     "lineas": {
+      "7.5": 0.512,
+      "8.5": 0.39,
+      "9.5": 0.283,
+      "10.5": 0.196,
+      "11.5": 0.13
+     }
+    },
+    "remates": {
+     "l": 13.7,
+     "v": 10.1
+    },
+    "al_arco": {
+     "l": 4.9,
+     "v": 3.7
+    },
+    "tarjetas": {
+     "l": 2.8,
+     "v": 3.1,
+     "total": 5.8,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.893,
+      "3.5": 0.785,
+      "4.5": 0.649,
+      "5.5": 0.504
+     }
+    },
+    "faltas": {
+     "l": 16.6,
+     "v": 12.8
+    }
+   },
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "401915289",
+   "f": "2026-12-08T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "AEK Athens",
+    "c": "AEK",
+    "col": "#ffff00",
+    "forma": "LLLLD",
+    "forma_todas": false,
+    "loc": [
+     1,
+     1,
+     1
+    ],
+    "vis": [
+     0,
+     0,
+     3
+    ],
+    "ultimo": null,
+    "descanso": 14,
+    "gf_pp": 1.33,
+    "gc_pp": 2.5,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Galatasaray",
+    "c": "GAL",
+    "col": "#aa0031",
+    "forma": "LWWWD",
+    "forma_todas": false,
+    "loc": [
+     2,
+     0,
+     1
+    ],
+    "vis": [
+     1,
+     1,
+     1
+    ],
+    "ultimo": null,
+    "descanso": 14,
+    "gf_pp": 2.0,
+    "gc_pp": 2.0,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.393,
+   "pD": 0.211,
+   "pA": 0.397,
+   "modelo": [
+    0.393,
+    0.211,
+    0.397
+   ],
+   "mercado": null,
+   "over": 0.753,
+   "btts": 0.744,
+   "xg": [
+    1.92,
+    2.02
+   ],
+   "marcadores": [
+    [
+     1,
+     1,
+     0.079
+    ],
+    [
+     1,
+     2,
+     0.076
+    ],
+    [
+     2,
+     2,
+     0.073
+    ]
+   ],
+   "confianza": "baja",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [],
+   "combinadas": {
+    "segura": {
+     "p": 0.664,
+     "cuota": 1.51,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.753
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.744
+      }
+     ]
+    },
+    "media": {
+     "p": 0.46,
+     "cuota": 2.18,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.554
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.744
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.891
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.254,
+     "cuota": 3.94,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "X2",
+       "txt": "Galatasaray gana o empata",
+       "p": 0.627
+      },
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.554
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.744
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 tarjetas",
+       "p": 0.781
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.88,
+      1.06
+     ],
+     "gol": 0.855,
+     "mas15": 0.576,
+     "local_marca": 0.584,
+     "visita_marca": 0.652,
+     "resultado": [
+      0.296,
+      0.313,
+      0.391
+     ],
+     "marcador": [
+      0,
+      1
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "AEK Athens",
+      "v": "Galatasaray",
+      "g": [
+       3,
+       3
+      ]
+     }
+    ],
+    "mas15": 0.908,
+    "mas35": 0.554,
+    "valla_l": 0.133,
+    "valla_v": 0.147,
+    "corners": {
+     "l": 3.0,
+     "v": 4.1,
+     "total": 7.2,
+     "lineas": {
+      "7.5": 0.424,
+      "8.5": 0.307,
+      "9.5": 0.212,
+      "10.5": 0.139,
+      "11.5": 0.088
+     }
+    },
+    "remates": {
+     "l": 12.7,
+     "v": 13.1
+    },
+    "al_arco": {
+     "l": 4.6,
+     "v": 3.8
+    },
+    "tarjetas": {
+     "l": 2.9,
+     "v": 2.9,
+     "total": 5.8,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.894,
+      "3.5": 0.786,
+      "4.5": 0.65,
+      "5.5": 0.506
+     }
+    },
+    "faltas": {
+     "l": 11.3,
+     "v": 14.0
+    }
+   },
+   "score": [
+    3,
+    3
+   ]
+  },
+  {
    "id": "401915371",
    "f": "2026-12-08T20:00:00+00:00",
    "fecha": null,
@@ -2552,263 +2809,6 @@
    ]
   },
   {
-   "id": "401915287",
-   "f": "2026-12-08T20:00:00+00:00",
-   "fecha": null,
-   "ronda": "Jornada 6",
-   "estado": "final",
-   "l": {
-    "n": "Napoli",
-    "c": "NAP",
-    "col": "#0677d2",
-    "forma": "LWLDW",
-    "forma_todas": false,
-    "loc": [
-     2,
-     0,
-     1
-    ],
-    "vis": [
-     0,
-     1,
-     2
-    ],
-    "ultimo": null,
-    "descanso": 14,
-    "gf_pp": 1.67,
-    "gc_pp": 2.33,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "v": {
-    "n": "Club Brugge",
-    "c": "BRU",
-    "col": "#0081ff",
-    "forma": "WWWLL",
-    "forma_todas": false,
-    "loc": [
-     1,
-     0,
-     2
-    ],
-    "vis": [
-     2,
-     0,
-     1
-    ],
-    "ultimo": null,
-    "descanso": 13,
-    "gf_pp": 2.0,
-    "gc_pp": 2.0,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "pH": 0.468,
-   "pD": 0.208,
-   "pA": 0.324,
-   "modelo": [
-    0.468,
-    0.208,
-    0.324
-   ],
-   "mercado": null,
-   "over": 0.754,
-   "btts": 0.741,
-   "xg": [
-    2.15,
-    1.8
-   ],
-   "marcadores": [
-    [
-     2,
-     1,
-     0.08
-    ],
-    [
-     1,
-     1,
-     0.078
-    ],
-    [
-     2,
-     2,
-     0.072
-    ]
-   ],
-   "confianza": "media",
-   "cautela": 0.15,
-   "claves": [],
-   "bajas_l": null,
-   "bajas_v": null,
-   "ultima_hora": [],
-   "noticias": [
-    {
-     "titulo": "Højlund appears to shush manager Allegri after scoring in Napoli win",
-     "url": "https://www.espn.com/soccer/story/_/id/50725514/hojlund-shush-allegri-napoli-win",
-     "hace_h": 3
-    },
-    {
-     "titulo": "Højlund appears to shush manager Allegri after scoring in Napoli win",
-     "url": "https://www.espn.com/soccer/story/_/id/50725514/hojlund-shush-allegri-napoli-win",
-     "hace_h": 3
-    }
-   ],
-   "combinadas": {
-    "segura": {
-     "p": 0.663,
-     "cuota": 1.51,
-     "patas": [
-      {
-       "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.754
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.741
-      }
-     ]
-    },
-    "media": {
-     "p": 0.452,
-     "cuota": 2.21,
-     "patas": [
-      {
-       "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.754
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.741
-      },
-      {
-       "tipo": "corners",
-       "cod": "-10.5",
-       "txt": "Menos de 10,5 corners",
-       "p": 0.682
-      }
-     ]
-    },
-    "arriesgada": {
-     "p": 0.25,
-     "cuota": 4.0,
-     "patas": [
-      {
-       "tipo": "goles",
-       "cod": "+3.5",
-       "txt": "Más de 3,5 goles",
-       "p": 0.557
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.741
-      },
-      {
-       "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.657
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.739
-      }
-     ]
-    }
-   },
-   "completo": {
-    "primer_tiempo": {
-     "xg": [
-      1.0,
-      0.74
-     ],
-     "gol": 0.823,
-     "mas15": 0.517,
-     "local_marca": 0.63,
-     "visita_marca": 0.522,
-     "resultado": [
-      0.405,
-      0.332,
-      0.263
-     ],
-     "marcador": [
-      0,
-      0
-     ]
-    },
-    "h2h": [
-     {
-      "fecha": "2026-12-08",
-      "l": "Napoli",
-      "v": "Club Brugge",
-      "g": [
-       2,
-       1
-      ]
-     }
-    ],
-    "mas15": 0.908,
-    "mas35": 0.557,
-    "valla_l": 0.166,
-    "valla_v": 0.116,
-    "corners": {
-     "l": 3.9,
-     "v": 5.2,
-     "total": 9.1,
-     "lineas": {
-      "7.5": 0.659,
-      "8.5": 0.541,
-      "9.5": 0.426,
-      "10.5": 0.321,
-      "11.5": 0.232
-     }
-    },
-    "remates": {
-     "l": 18.1,
-     "v": 16.1
-    },
-    "al_arco": {
-     "l": 7.4,
-     "v": 6.0
-    },
-    "tarjetas": {
-     "l": 2.1,
-     "v": 2.2,
-     "total": 4.2,
-     "roja": null,
-     "lineas": {
-      "2.5": 0.744,
-      "3.5": 0.573,
-      "4.5": 0.408,
-      "5.5": 0.27
-     }
-    },
-    "faltas": {
-     "l": 9.7,
-     "v": 8.8
-    }
-   },
-   "score": [
-    2,
-    1
-   ]
-  },
-  {
    "id": "401915283",
    "f": "2026-12-09T17:45:00+00:00",
    "fecha": null,
@@ -2880,9 +2880,9 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.369,
-   "pD": 0.228,
-   "pA": 0.403,
+   "pH": 0.373,
+   "pD": 0.236,
+   "pA": 0.391,
    "modelo": [
     0.357,
     0.209,
@@ -3144,9 +3144,9 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.231,
-   "pD": 0.239,
-   "pA": 0.53,
+   "pH": 0.215,
+   "pD": 0.235,
+   "pA": 0.55,
    "modelo": [
     0.271,
     0.251,
@@ -3402,9 +3402,9 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.441,
-   "pD": 0.228,
-   "pA": 0.331,
+   "pH": 0.438,
+   "pD": 0.233,
+   "pA": 0.328,
    "modelo": [
     0.448,
     0.214,
@@ -3702,9 +3702,9 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.405,
-   "pD": 0.244,
-   "pA": 0.351,
+   "pH": 0.396,
+   "pD": 0.246,
+   "pA": 0.358,
    "modelo": [
     0.427,
     0.24,
@@ -3958,9 +3958,9 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.436,
-   "pD": 0.228,
-   "pA": 0.336,
+   "pH": 0.396,
+   "pD": 0.239,
+   "pA": 0.365,
    "modelo": [
     0.536,
     0.2,
@@ -4216,9 +4216,9 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.372,
-   "pD": 0.235,
-   "pA": 0.393,
+   "pH": 0.382,
+   "pD": 0.238,
+   "pA": 0.379,
    "modelo": [
     0.348,
     0.225,
@@ -4481,9 +4481,9 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.625,
-   "pD": 0.19,
-   "pA": 0.185,
+   "pH": 0.632,
+   "pD": 0.193,
+   "pA": 0.175,
    "modelo": [
     0.609,
     0.18,
@@ -4745,9 +4745,9 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.314,
-   "pD": 0.253,
-   "pA": 0.433,
+   "pH": 0.298,
+   "pD": 0.245,
+   "pA": 0.456,
    "modelo": [
     0.355,
     0.271,
@@ -4781,7 +4781,7 @@
      0.096
     ]
    ],
-   "confianza": "baja",
+   "confianza": "media",
    "cautela": 0.15,
    "claves": [
     "PSV suma 12 de 15 puntos en sus últimos 5 partidos (todas las competiciones)."
@@ -4973,9 +4973,9 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.519,
-   "pD": 0.233,
-   "pA": 0.248,
+   "pH": 0.511,
+   "pD": 0.236,
+   "pA": 0.253,
    "modelo": [
     0.539,
     0.226,
@@ -5269,7 +5269,7 @@
  "metodo": [
   "<b>Fuerza de cada equipo.</b> Se mezcla su nivel en todas sus competiciones (ClubElo, que permite comparar clubes de ligas distintas) con lo que ha hecho en esta competición, ajustado por la fuerza de cada rival.",
   "<b>Momento.</b> Últimos 5 partidos en todas las competiciones, incluida su liga, y días de descanso (si jugó hace menos de 3 días baja un poco).",
-  "<b>Mercado.</b> Cuando hay cuotas publicadas, el resultado mezcla mitad modelo y mitad mercado (sin el margen de las casas). La línea de goles del mercado también ajusta cuántos goles se esperan.",
+  "<b>Mercado.</b> Cuando hay cuotas publicadas, el resultado mezcla mitad modelo y mitad mercado (70% mercado si ClubElo no respondió), sin el margen de las casas. La línea de goles del mercado también ajusta cuántos goles se esperan.",
   "<b>Corners, remates y tarjetas.</b> Lo que hace cada equipo y lo que le hacen sus rivales en esta competición. Con pocos partidos jugados, se acercan al promedio.",
   "<b>Combinadas.</b> Igual que en la Premier: se prueban miles de combinaciones por partido y se elige la que tiene más patas manteniendo la probabilidad sobre el mínimo de cada nivel.",
   "<b>Cautela.</b> Todo se mezcla con los promedios de la competición. Los lesionados se muestran cuando ESPN los publica, pero no se descuentan como en la Premier porque no hay datos de minutos por jugador.",
