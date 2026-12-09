@@ -283,7 +283,8 @@ function load(c){
   const up=new Date(d.actualizado);
   $('#stamp').textContent='Actualizado '+up.toLocaleDateString('es-CL',{weekday:'long',day:'numeric',month:'long'})+', '+up.toLocaleTimeString('es-CL',{hour:'2-digit',minute:'2-digit'});
   const r=d.rendimiento,bt=d.prueba||{},pl=[];
-  if(bt.n)pl.push(`<div class="pill"><b>${pct(bt.combinado/bt.n)}%</b>aciertos en la prueba (${bt.n} partidos)</div>`);
+  if(bt.n)pl.push(`<div class="pill"><b>${pct(bt.combinado/bt.n)}%</b>simulación: habría acertado en partidos ya jugados (${bt.n})</div>`);
+  if(!r.n)pl.push(`<div class="pill"><b>—</b>aciertos reales: se miden desde la próxima fecha</div>`);
   if(r.n)pl.push(`<div class="pill"><b>${pct(r.aciertos/r.n)}%</b>aciertos en vivo (${r.aciertos}/${r.n})</div>`);
   const cs=r.combinadas&&r.combinadas.segura;if(cs&&cs.n)pl.push(`<div class="pill"><b>${cs.ok}/${cs.n}</b>combinadas seguras</div>`);
   $('#pills').innerHTML=pl.join('');
