@@ -304,6 +304,11 @@ def main():
         d = dict(escala=sc, dispersion=max(v, 1.05), n=len(xs), mejora_prueba=round(base_t - min(new_t2, base_t), 4))
         if key == "c":
             d["dominio"] = g2[0]
+            # La dispersión se mide sobre el TOTAL de corners (lo que se apuesta), no por equipo
+            a_ = g2[0]
+            tot = [(m[0] * sc * math.exp(a_ * s_) + m[1] * sc * math.exp(-a_ * s_), sum(r)) for m, r, s_, _ in xs]
+            d["dispersion"] = max(min((1.0, 1.15, 1.3, 1.45, 1.6, 1.8, 2.0),
+                                      key=lambda vv: sum(nb_ll(int(r), mm, vv) for mm, r in tot)), 1.05)
         else:
             d["arbitro"], d["parejo"] = g2
         extra[nm] = d
