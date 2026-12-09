@@ -154,11 +154,12 @@ def main():
     m_avg = (avg_h + avg_a) / 2
 
     # ---------- Fuerza de base (FPL) ----------
-    sa = {i: t.get("strength_attack_home", 1200) + t.get("strength_attack_away", 1200) for i, t in teams.items()}
-    sd = {i: t.get("strength_defence_home", 1200) + t.get("strength_defence_away", 1200) for i, t in teams.items()}
+    sa = {i: (t.get("strength_attack_home") or 0) + (t.get("strength_attack_away") or 0) for i, t in teams.items()}
+    sd = {i: (t.get("strength_defence_home") or 0) + (t.get("strength_defence_away") or 0) for i, t in teams.items()}
     msa, msd = sum(sa.values()) / len(sa), sum(sd.values()) / len(sd)
-    prior_att = {i: (sa[i] / msa) ** 2.5 for i in teams}
-    prior_def = {i: (msd / sd[i]) ** 2.5 for i in teams}
+    ok = msa > 0 and msd > 0 and min(sd.values()) > 0  # FPL a veces deja estos valores en 0
+    prior_att = {i: (sa[i] / msa) ** 2.5 if ok else 1.0 for i in teams}
+    prior_def = {i: (msd / sd[i]) ** 2.5 if ok else 1.0 for i in teams}
 
     # ---------- Ataque y defensa con peso por fecha y ajuste por rival ----------
     rows = []  # (equipo, rival, goles a favor, en contra, promedio a favor de la condición, peso)
