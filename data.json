@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T00:59:49.431700+00:00",
+ "actualizado": "2026-12-09T01:12:22.088467+00:00",
  "tabla": [
   {
    "n": "Arsenal",
@@ -250,8 +250,10 @@
      "fecha": "2026-12-06T14:00:00+00:00"
     },
     "descanso": 6,
-    "ataque": 0.88,
-    "defensa": 0.96
+    "gf_pp": 1.07,
+    "gc_pp": 1.29,
+    "xg_pp": 1.39,
+    "xga_pp": 1.48
    },
    "v": {
     "n": "Brentford",
@@ -275,38 +277,47 @@
      "fecha": "2026-12-05T20:00:00+00:00"
     },
     "descanso": 6,
-    "ataque": 1.29,
-    "defensa": 0.79
+    "gf_pp": 1.86,
+    "gc_pp": 0.93,
+    "xg_pp": 1.68,
+    "xga_pp": 1.62
    },
-   "pH": 0.26,
-   "pD": 0.267,
-   "pA": 0.473,
-   "over": 0.468,
-   "btts": 0.493,
+   "pH": 0.302,
+   "pD": 0.271,
+   "pA": 0.427,
+   "modelo": [
+    0.302,
+    0.271,
+    0.427
+   ],
+   "mercado": null,
+   "over": 0.493,
+   "btts": 0.533,
    "xg": [
-    0.94,
-    1.61
+    1.12,
+    1.52
    ],
    "marcadores": [
     [
      1,
      1,
-     0.124
+     0.127
     ],
     [
      0,
      1,
-     0.12
+     0.102
     ],
     [
-     0,
+     1,
      2,
-     0.101
+     0.092
     ]
    ],
-   "confianza": "media",
-   "cautela": 0.21,
+   "confianza": "baja",
+   "cautela": 0.18,
    "claves": [
+    "Brentford viene rindiendo por encima de lo esperado en sus últimos 3 partidos.",
     "Fulham no tendría a titulares habituales: Bobb, Bassey.",
     "Dudas en Fulham: King (75%)."
    ],
@@ -345,7 +356,7 @@
      "pj_pct": 100,
      "xgi_pct": 2,
      "news": "Suspendido hasta el 19 dic",
-     "hace_h": 58
+     "hace_h": 59
     },
     {
      "n": "Sessegnon",
@@ -357,7 +368,7 @@
      "pj_pct": 32,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - 75% de probabilidad de jugar",
-     "hace_h": 58
+     "hace_h": 59
     },
     {
      "n": "Larsson",
@@ -395,7 +406,7 @@
     {
      "titulo": "Brentford's Igor Thiago snatches late equaliser against Man City ",
      "url": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 74
+     "hace_h": 75
     },
     {
      "titulo": "'No other team has our spirit' - Andrews on Man City draw ",
@@ -403,6 +414,255 @@
      "hace_h": 74
     }
    ],
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.57,
+      0.64
+     ],
+     "gol": 0.703,
+     "mas15": 0.342,
+     "local_marca": 0.434,
+     "visita_marca": 0.475,
+     "resultado": [
+      0.268,
+      0.417,
+      0.315
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "arqueros": [
+     {
+      "n": "Leno",
+      "atajadas": 37,
+      "por_partido": 2.6,
+      "vallas": 3,
+      "chance": 100,
+      "esperadas": 1.8
+     },
+     {
+      "n": "Kelleher",
+      "atajadas": 48,
+      "por_partido": 3.4,
+      "vallas": 5,
+      "chance": 100,
+      "esperadas": 4.1
+     }
+    ],
+    "jugadores_l": [
+     {
+      "n": "Gonzalo",
+      "pos": "Delantero",
+      "remates": 3.2,
+      "al_arco": 1.1,
+      "marca": 0.208,
+      "goles": 1,
+      "xg": 4.0,
+      "chance": 100,
+      "min_pct": 72
+     },
+     {
+      "n": "Muniz",
+      "pos": "Delantero",
+      "remates": 1.9,
+      "al_arco": 0.6,
+      "marca": 0.132,
+      "goles": 4,
+      "xg": 2.5,
+      "chance": 100,
+      "min_pct": 34
+     },
+     {
+      "n": "King",
+      "pos": "Volante",
+      "remates": 1.4,
+      "al_arco": 0.5,
+      "marca": 0.098,
+      "goles": 2,
+      "xg": 2.4,
+      "chance": 75,
+      "min_pct": 84
+     },
+     {
+      "n": "Iwobi",
+      "pos": "Volante",
+      "remates": 1.3,
+      "al_arco": 0.4,
+      "marca": 0.093,
+      "goles": 1,
+      "xg": 1.7,
+      "chance": 100,
+      "min_pct": 84
+     },
+     {
+      "n": "Palacios",
+      "pos": "Volante",
+      "remates": 0.8,
+      "al_arco": 0.3,
+      "marca": 0.059,
+      "goles": 1,
+      "xg": 1.1,
+      "chance": 100,
+      "min_pct": 30
+     }
+    ],
+    "jugadores_v": [
+     {
+      "n": "Thiago",
+      "pos": "Delantero",
+      "remates": 2.8,
+      "al_arco": 0.7,
+      "marca": 0.294,
+      "goles": 3,
+      "xg": 5.4,
+      "chance": 100,
+      "min_pct": 73
+     },
+     {
+      "n": "Schade",
+      "pos": "Volante",
+      "remates": 1.9,
+      "al_arco": 0.5,
+      "marca": 0.214,
+      "goles": 4,
+      "xg": 3.7,
+      "chance": 100,
+      "min_pct": 75
+     },
+     {
+      "n": "Lewis-Potter",
+      "pos": "Volante",
+      "remates": 1.3,
+      "al_arco": 0.4,
+      "marca": 0.156,
+      "goles": 4,
+      "xg": 2.6,
+      "chance": 100,
+      "min_pct": 86
+     },
+     {
+      "n": "Anthony",
+      "pos": "Volante",
+      "remates": 1.2,
+      "al_arco": 0.3,
+      "marca": 0.138,
+      "goles": 1,
+      "xg": 2.3,
+      "chance": 100,
+      "min_pct": 62
+     },
+     {
+      "n": "O.Dango",
+      "pos": "Volante",
+      "remates": 1.1,
+      "al_arco": 0.3,
+      "marca": 0.13,
+      "goles": 2,
+      "xg": 2.1,
+      "chance": 100,
+      "min_pct": 61
+     }
+    ],
+    "h2h": [
+     {
+      "fecha": "2026-04-18",
+      "l": "Brentford",
+      "v": "Fulham",
+      "g": [
+       0,
+       0
+      ]
+     },
+     {
+      "fecha": "2025-09-20",
+      "l": "Fulham",
+      "v": "Brentford",
+      "g": [
+       3,
+       1
+      ]
+     },
+     {
+      "fecha": "2025-05-18",
+      "l": "Brentford",
+      "v": "Fulham",
+      "g": [
+       2,
+       3
+      ]
+     },
+     {
+      "fecha": "2024-11-04",
+      "l": "Fulham",
+      "v": "Brentford",
+      "g": [
+       2,
+       1
+      ]
+     },
+     {
+      "fecha": "2024-05-04",
+      "l": "Brentford",
+      "v": "Fulham",
+      "g": [
+       0,
+       0
+      ]
+     },
+     {
+      "fecha": "2023-08-19",
+      "l": "Fulham",
+      "v": "Brentford",
+      "g": [
+       0,
+       3
+      ]
+     }
+    ],
+    "mas15": 0.747,
+    "mas35": 0.274,
+    "valla_l": 0.218,
+    "valla_v": 0.326,
+    "corners": {
+     "l": 5.8,
+     "v": 4.0,
+     "total": 9.8,
+     "lineas": {
+      "7.5": 0.725,
+      "8.5": 0.616,
+      "9.5": 0.502,
+      "10.5": 0.393,
+      "11.5": 0.295
+     }
+    },
+    "remates": {
+     "l": 15.2,
+     "v": 12.0
+    },
+    "al_arco": {
+     "l": 5.1,
+     "v": 3.2
+    },
+    "tarjetas": {
+     "l": 1.7,
+     "v": 2.0,
+     "total": 3.7,
+     "roja": 0.208,
+     "lineas": {
+      "2.5": 0.662,
+      "3.5": 0.477,
+      "4.5": 0.316,
+      "5.5": 0.194
+     }
+    },
+    "faltas": {
+     "l": 9.8,
+     "v": 10.8
+    }
+   },
    "score": [
     null,
     null
@@ -435,8 +695,10 @@
      "fecha": "2026-12-05T15:00:00+00:00"
     },
     "descanso": 7,
-    "ataque": 0.93,
-    "defensa": 1.33
+    "gf_pp": 1.29,
+    "gc_pp": 2.0,
+    "xg_pp": 1.17,
+    "xga_pp": 1.97
    },
    "v": {
     "n": "Newcastle",
@@ -460,28 +722,36 @@
      "fecha": "2026-12-06T14:00:00+00:00"
     },
     "descanso": 6,
-    "ataque": 0.89,
-    "defensa": 1.03
+    "gf_pp": 1.29,
+    "gc_pp": 1.43,
+    "xg_pp": 1.25,
+    "xga_pp": 1.6
    },
-   "pH": 0.389,
-   "pD": 0.264,
-   "pA": 0.347,
-   "over": 0.561,
-   "btts": 0.597,
+   "pH": 0.383,
+   "pD": 0.268,
+   "pA": 0.349,
+   "modelo": [
+    0.383,
+    0.268,
+    0.349
+   ],
+   "mercado": null,
+   "over": 0.532,
+   "btts": 0.575,
    "xg": [
-    1.48,
-    1.44
+    1.42,
+    1.39
    ],
    "marcadores": [
     [
      1,
      1,
-     0.12
+     0.125
     ],
     [
      2,
      1,
-     0.085
+     0.084
     ],
     [
      1,
@@ -490,7 +760,7 @@
     ]
    ],
    "confianza": "baja",
-   "cautela": 0.19,
+   "cautela": 0.16,
    "claves": [
     "Ipswich Town no tendría a titulares habituales: Palacios.",
     "Newcastle no tendría a titulares habituales: Dedić."
@@ -506,7 +776,7 @@
      "pj_pct": 69,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 106
+     "hace_h": 107
     }
    ],
    "bajas_v": [
@@ -532,7 +802,7 @@
      "pj_pct": 30,
      "xgi_pct": 1,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 226
+     "hace_h": 227
     }
    ],
    "ultima_hora": [],
@@ -558,6 +828,219 @@
      "hace_h": 49
     }
    ],
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.63,
+      0.5
+     ],
+     "gol": 0.678,
+     "mas15": 0.313,
+     "local_marca": 0.469,
+     "visita_marca": 0.394,
+     "resultado": [
+      0.327,
+      0.432,
+      0.241
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "arqueros": [
+     {
+      "n": "Walton",
+      "atajadas": 35,
+      "por_partido": 3.5,
+      "vallas": 0,
+      "chance": 100,
+      "esperadas": 2.5
+     },
+     {
+      "n": "Horníček",
+      "atajadas": 50,
+      "por_partido": 3.6,
+      "vallas": 3,
+      "chance": 100,
+      "esperadas": 3.5
+     }
+    ],
+    "jugadores_l": [
+     {
+      "n": "Emersonn",
+      "pos": "Delantero",
+      "remates": 3.1,
+      "al_arco": 1.0,
+      "marca": 0.26,
+      "goles": 3,
+      "xg": 3.5,
+      "chance": 100,
+      "min_pct": 70
+     },
+     {
+      "n": "Enciso",
+      "pos": "Volante",
+      "remates": 2.4,
+      "al_arco": 0.8,
+      "marca": 0.207,
+      "goles": 2,
+      "xg": 2.7,
+      "chance": 100,
+      "min_pct": 92
+     },
+     {
+      "n": "Flemming",
+      "pos": "Delantero",
+      "remates": 1.7,
+      "al_arco": 0.6,
+      "marca": 0.153,
+      "goles": 2,
+      "xg": 1.9,
+      "chance": 100,
+      "min_pct": 23
+     },
+     {
+      "n": "Davis",
+      "pos": "Defensa",
+      "remates": 1.6,
+      "al_arco": 0.5,
+      "marca": 0.147,
+      "goles": 3,
+      "xg": 1.8,
+      "chance": 100,
+      "min_pct": 99
+     },
+     {
+      "n": "Clarke",
+      "pos": "Volante",
+      "remates": 1.2,
+      "al_arco": 0.4,
+      "marca": 0.107,
+      "goles": 2,
+      "xg": 1.3,
+      "chance": 100,
+      "min_pct": 36
+     }
+    ],
+    "jugadores_v": [
+     {
+      "n": "Barnes",
+      "pos": "Volante",
+      "remates": 3.4,
+      "al_arco": 1.0,
+      "marca": 0.313,
+      "goles": 6,
+      "xg": 4.7,
+      "chance": 100,
+      "min_pct": 99
+     },
+     {
+      "n": "Wissa",
+      "pos": "Delantero",
+      "remates": 2.5,
+      "al_arco": 0.8,
+      "marca": 0.242,
+      "goles": 1,
+      "xg": 3.5,
+      "chance": 100,
+      "min_pct": 60
+     },
+     {
+      "n": "Willock",
+      "pos": "Volante",
+      "remates": 1.9,
+      "al_arco": 0.6,
+      "marca": 0.187,
+      "goles": 2,
+      "xg": 2.6,
+      "chance": 100,
+      "min_pct": 67
+     },
+     {
+      "n": "Elanga",
+      "pos": "Volante",
+      "remates": 0.9,
+      "al_arco": 0.3,
+      "marca": 0.092,
+      "goles": 2,
+      "xg": 1.2,
+      "chance": 100,
+      "min_pct": 50
+     },
+     {
+      "n": "Osula",
+      "pos": "Delantero",
+      "remates": 0.6,
+      "al_arco": 0.2,
+      "marca": 0.065,
+      "goles": 1,
+      "xg": 0.8,
+      "chance": 100,
+      "min_pct": 52
+     }
+    ],
+    "h2h": [
+     {
+      "fecha": "2025-04-26",
+      "l": "Newcastle",
+      "v": "Ipswich Town",
+      "g": [
+       3,
+       0
+      ]
+     },
+     {
+      "fecha": "2024-12-21",
+      "l": "Ipswich Town",
+      "v": "Newcastle",
+      "g": [
+       0,
+       4
+      ]
+     }
+    ],
+    "mas15": 0.776,
+    "mas35": 0.31,
+    "valla_l": 0.249,
+    "valla_v": 0.242,
+    "corners": {
+     "l": 3.9,
+     "v": 4.8,
+     "total": 8.7,
+     "lineas": {
+      "7.5": 0.614,
+      "8.5": 0.494,
+      "9.5": 0.379,
+      "10.5": 0.278,
+      "11.5": 0.196
+     }
+    },
+    "remates": {
+     "l": 14.7,
+     "v": 12.5
+    },
+    "al_arco": {
+     "l": 4.8,
+     "v": 3.8
+    },
+    "tarjetas": {
+     "l": 1.8,
+     "v": 3.8,
+     "total": 5.6,
+     "roja": 0.135,
+     "lineas": {
+      "2.5": 0.874,
+      "3.5": 0.755,
+      "4.5": 0.611,
+      "5.5": 0.464
+     }
+    },
+    "faltas": {
+     "l": 11.2,
+     "v": 12.7
+    }
+   },
    "score": [
     null,
     null
@@ -590,8 +1073,10 @@
      "fecha": "2026-12-05T12:30:00+00:00"
     },
     "descanso": 7,
-    "ataque": 1.07,
-    "defensa": 0.9
+    "gf_pp": 1.5,
+    "gc_pp": 1.07,
+    "xg_pp": 1.8,
+    "xga_pp": 1.29
    },
    "v": {
     "n": "Leeds United",
@@ -615,17 +1100,25 @@
      "fecha": "2026-12-05T15:00:00+00:00"
     },
     "descanso": 7,
-    "ataque": 1.0,
-    "defensa": 0.79
+    "gf_pp": 1.36,
+    "gc_pp": 0.86,
+    "xg_pp": 1.47,
+    "xga_pp": 1.09
    },
-   "pH": 0.361,
-   "pD": 0.299,
-   "pA": 0.34,
-   "over": 0.386,
-   "btts": 0.459,
+   "pH": 0.37,
+   "pD": 0.297,
+   "pA": 0.333,
+   "modelo": [
+    0.37,
+    0.297,
+    0.333
+   ],
+   "mercado": null,
+   "over": 0.397,
+   "btts": 0.468,
    "xg": [
-    1.1,
-    1.13
+    1.15,
+    1.12
    ],
    "marcadores": [
     [
@@ -634,18 +1127,18 @@
      0.14
     ],
     [
-     0,
      1,
-     0.114
+     0,
+     0.112
     ],
     [
      0,
      0,
-     0.114
+     0.11
     ]
    ],
    "confianza": "baja",
-   "cautela": 0.21,
+   "cautela": 0.18,
    "claves": [
     "Liverpool viene rindiendo por debajo de lo esperado en sus últimos 3 partidos.",
     "Liverpool no tendría a titulares habituales: Barcola, Mac Allister.",
@@ -686,7 +1179,7 @@
      "pj_pct": 48,
      "xgi_pct": 8,
      "news": "Lesión (pantorrilla) - 50% de probabilidad de jugar",
-     "hace_h": 392
+     "hace_h": 393
     },
     {
      "n": "Gravenberch",
@@ -710,7 +1203,7 @@
      "pj_pct": 23,
      "xgi_pct": 1,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 84
+     "hace_h": 85
     }
    ],
    "bajas_v": [
@@ -750,6 +1243,219 @@
      "hace_h": 73
     }
    ],
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.5,
+      0.48
+     ],
+     "gol": 0.622,
+     "mas15": 0.255,
+     "local_marca": 0.391,
+     "visita_marca": 0.38,
+     "resultado": [
+      0.27,
+      0.473,
+      0.258
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "arqueros": [
+     {
+      "n": "A.Becker",
+      "atajadas": 40,
+      "por_partido": 2.9,
+      "vallas": 5,
+      "chance": 100,
+      "esperadas": 2.2
+     },
+     {
+      "n": "Trafford",
+      "atajadas": 43,
+      "por_partido": 3.1,
+      "vallas": 5,
+      "chance": 100,
+      "esperadas": 3.5
+     }
+    ],
+    "jugadores_l": [
+     {
+      "n": "Isak",
+      "pos": "Delantero",
+      "remates": 4.7,
+      "al_arco": 1.4,
+      "marca": 0.29,
+      "goles": 7,
+      "xg": 7.5,
+      "chance": 100,
+      "min_pct": 85
+     },
+     {
+      "n": "Wirtz",
+      "pos": "Volante",
+      "remates": 1.8,
+      "al_arco": 0.5,
+      "marca": 0.121,
+      "goles": 3,
+      "xg": 2.8,
+      "chance": 100,
+      "min_pct": 91
+     },
+     {
+      "n": "Szoboszlai",
+      "pos": "Volante",
+      "remates": 1.5,
+      "al_arco": 0.4,
+      "marca": 0.106,
+      "goles": 3,
+      "xg": 2.4,
+      "chance": 100,
+      "min_pct": 74
+     },
+     {
+      "n": "Munoz",
+      "pos": "Volante",
+      "remates": 1.1,
+      "al_arco": 0.3,
+      "marca": 0.075,
+      "goles": 3,
+      "xg": 1.7,
+      "chance": 100,
+      "min_pct": 52
+     },
+     {
+      "n": "Araujo",
+      "pos": "Defensa",
+      "remates": 0.7,
+      "al_arco": 0.2,
+      "marca": 0.052,
+      "goles": 0,
+      "xg": 1.2,
+      "chance": 100,
+      "min_pct": 74
+     }
+    ],
+    "jugadores_v": [
+     {
+      "n": "Calvert-Lewin",
+      "pos": "Delantero",
+      "remates": 3.9,
+      "al_arco": 1.1,
+      "marca": 0.318,
+      "goles": 7,
+      "xg": 7.0,
+      "chance": 100,
+      "min_pct": 96
+     },
+     {
+      "n": "Bogle",
+      "pos": "Defensa",
+      "remates": 1.3,
+      "al_arco": 0.4,
+      "marca": 0.124,
+      "goles": 2,
+      "xg": 2.4,
+      "chance": 100,
+      "min_pct": 85
+     },
+     {
+      "n": "Tanaka",
+      "pos": "Volante",
+      "remates": 1.0,
+      "al_arco": 0.3,
+      "marca": 0.097,
+      "goles": 0,
+      "xg": 1.9,
+      "chance": 100,
+      "min_pct": 72
+     },
+     {
+      "n": "Stach",
+      "pos": "Volante",
+      "remates": 0.9,
+      "al_arco": 0.2,
+      "marca": 0.08,
+      "goles": 1,
+      "xg": 1.5,
+      "chance": 100,
+      "min_pct": 61
+     },
+     {
+      "n": "Longstaff",
+      "pos": "Volante",
+      "remates": 0.6,
+      "al_arco": 0.2,
+      "marca": 0.057,
+      "goles": 2,
+      "xg": 1.1,
+      "chance": 100,
+      "min_pct": 32
+     }
+    ],
+    "h2h": [
+     {
+      "fecha": "2026-01-01",
+      "l": "Liverpool",
+      "v": "Leeds United",
+      "g": [
+       0,
+       0
+      ]
+     },
+     {
+      "fecha": "2025-12-06",
+      "l": "Leeds United",
+      "v": "Liverpool",
+      "g": [
+       3,
+       3
+      ]
+     }
+    ],
+    "mas15": 0.669,
+    "mas35": 0.195,
+    "valla_l": 0.326,
+    "valla_v": 0.316,
+    "corners": {
+     "l": 5.6,
+     "v": 3.7,
+     "total": 9.3,
+     "lineas": {
+      "7.5": 0.681,
+      "8.5": 0.566,
+      "9.5": 0.451,
+      "10.5": 0.344,
+      "11.5": 0.252
+     }
+    },
+    "remates": {
+     "l": 15.6,
+     "v": 11.4
+    },
+    "al_arco": {
+     "l": 4.6,
+     "v": 3.2
+    },
+    "tarjetas": {
+     "l": 2.0,
+     "v": 2.2,
+     "total": 4.2,
+     "roja": 0.081,
+     "lineas": {
+      "2.5": 0.739,
+      "3.5": 0.568,
+      "4.5": 0.403,
+      "5.5": 0.266
+     }
+    },
+    "faltas": {
+     "l": 12.3,
+     "v": 11.8
+    }
+   },
    "score": [
     null,
     null
@@ -782,8 +1488,10 @@
      "fecha": "2026-12-05T20:00:00+00:00"
     },
     "descanso": 6,
-    "ataque": 1.25,
-    "defensa": 0.96
+    "gf_pp": 1.93,
+    "gc_pp": 1.21,
+    "xg_pp": 1.91,
+    "xga_pp": 1.29
    },
    "v": {
     "n": "Chelsea",
@@ -807,39 +1515,48 @@
      "fecha": "2026-12-05T12:30:00+00:00"
     },
     "descanso": 7,
-    "ataque": 1.25,
-    "defensa": 1.22
+    "gf_pp": 1.93,
+    "gc_pp": 1.71,
+    "xg_pp": 1.48,
+    "xga_pp": 1.5
    },
-   "pH": 0.596,
-   "pD": 0.207,
-   "pA": 0.197,
-   "over": 0.723,
-   "btts": 0.663,
+   "pH": 0.586,
+   "pD": 0.219,
+   "pA": 0.194,
+   "modelo": [
+    0.586,
+    0.219,
+    0.194
+   ],
+   "mercado": null,
+   "over": 0.643,
+   "btts": 0.602,
    "xg": [
-    2.48,
-    1.27
+    2.2,
+    1.12
    ],
    "marcadores": [
     [
      2,
      1,
-     0.092
+     0.098
     ],
     [
      1,
      1,
-     0.078
+     0.094
     ],
     [
-     3,
-     1,
-     0.076
+     2,
+     0,
+     0.088
     ]
    ],
    "confianza": "media",
-   "cautela": 0.18,
+   "cautela": 0.15,
    "claves": [
     "Manchester City viene rindiendo por encima de lo esperado en sus últimos 3 partidos.",
+    "Chelsea viene rindiendo por encima de lo esperado en sus últimos 3 partidos.",
     "Chelsea no tendría a titulares habituales: Lacroix."
    ],
    "bajas_l": [],
@@ -866,7 +1583,7 @@
      "pj_pct": 41,
      "xgi_pct": 10,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 1088
+     "hace_h": 1089
     },
     {
      "n": "James",
@@ -878,7 +1595,7 @@
      "pj_pct": 23,
      "xgi_pct": 2,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 1427
+     "hace_h": 1428
     },
     {
      "n": "Hato",
@@ -903,7 +1620,7 @@
     {
      "titulo": "The unexpected and surprising details in the 958-page Man City document",
      "url": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 30
+     "hace_h": 31
     },
     {
      "titulo": "Who are the Man City officials in 'sham' funding 'circle of trust'?",
@@ -921,6 +1638,255 @@
      "hace_h": 56
     }
    ],
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.91,
+      0.46
+     ],
+     "gol": 0.745,
+     "mas15": 0.397,
+     "local_marca": 0.597,
+     "visita_marca": 0.367,
+     "resultado": [
+      0.449,
+      0.372,
+      0.178
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "arqueros": [
+     {
+      "n": "Donnarumma",
+      "atajadas": 36,
+      "por_partido": 2.6,
+      "vallas": 4,
+      "chance": 100,
+      "esperadas": 3.1
+     },
+     {
+      "n": "Martinez",
+      "atajadas": 36,
+      "por_partido": 3.7,
+      "vallas": 2,
+      "chance": 100,
+      "esperadas": 4.3
+     }
+    ],
+    "jugadores_l": [
+     {
+      "n": "Haaland",
+      "pos": "Delantero",
+      "remates": 5.5,
+      "al_arco": 2.3,
+      "marca": 0.555,
+      "goles": 12,
+      "xg": 9.8,
+      "chance": 100,
+      "min_pct": 99
+     },
+     {
+      "n": "Foden",
+      "pos": "Volante",
+      "remates": 1.4,
+      "al_arco": 0.6,
+      "marca": 0.188,
+      "goles": 1,
+      "xg": 2.5,
+      "chance": 100,
+      "min_pct": 39
+     },
+     {
+      "n": "Enzo",
+      "pos": "Volante",
+      "remates": 1.4,
+      "al_arco": 0.6,
+      "marca": 0.185,
+      "goles": 3,
+      "xg": 2.5,
+      "chance": 100,
+      "min_pct": 66
+     },
+     {
+      "n": "Ndiaye",
+      "pos": "Volante",
+      "remates": 1.2,
+      "al_arco": 0.5,
+      "marca": 0.157,
+      "goles": 0,
+      "xg": 2.1,
+      "chance": 100,
+      "min_pct": 82
+     },
+     {
+      "n": "Cherki",
+      "pos": "Volante",
+      "remates": 1.1,
+      "al_arco": 0.5,
+      "marca": 0.155,
+      "goles": 5,
+      "xg": 2.0,
+      "chance": 100,
+      "min_pct": 47
+     }
+    ],
+    "jugadores_v": [
+     {
+      "n": "Rogers",
+      "pos": "Volante",
+      "remates": 1.8,
+      "al_arco": 0.8,
+      "marca": 0.185,
+      "goles": 5,
+      "xg": 3.8,
+      "chance": 100,
+      "min_pct": 98
+     },
+     {
+      "n": "Palmer",
+      "pos": "Volante",
+      "remates": 1.6,
+      "al_arco": 0.6,
+      "marca": 0.16,
+      "goles": 3,
+      "xg": 3.2,
+      "chance": 100,
+      "min_pct": 98
+     },
+     {
+      "n": "Emegha",
+      "pos": "Delantero",
+      "remates": 1.5,
+      "al_arco": 0.6,
+      "marca": 0.156,
+      "goles": 4,
+      "xg": 3.1,
+      "chance": 100,
+      "min_pct": 18
+     },
+     {
+      "n": "Neto",
+      "pos": "Volante",
+      "remates": 1.0,
+      "al_arco": 0.4,
+      "marca": 0.102,
+      "goles": 3,
+      "xg": 2.0,
+      "chance": 100,
+      "min_pct": 81
+     },
+     {
+      "n": "Lavia",
+      "pos": "Volante",
+      "remates": 0.5,
+      "al_arco": 0.2,
+      "marca": 0.05,
+      "goles": 1,
+      "xg": 1.0,
+      "chance": 100,
+      "min_pct": 64
+     }
+    ],
+    "h2h": [
+     {
+      "fecha": "2026-04-12",
+      "l": "Chelsea",
+      "v": "Manchester City",
+      "g": [
+       0,
+       3
+      ]
+     },
+     {
+      "fecha": "2026-01-04",
+      "l": "Manchester City",
+      "v": "Chelsea",
+      "g": [
+       1,
+       1
+      ]
+     },
+     {
+      "fecha": "2025-01-25",
+      "l": "Manchester City",
+      "v": "Chelsea",
+      "g": [
+       3,
+       1
+      ]
+     },
+     {
+      "fecha": "2024-08-18",
+      "l": "Chelsea",
+      "v": "Manchester City",
+      "g": [
+       0,
+       2
+      ]
+     },
+     {
+      "fecha": "2024-02-17",
+      "l": "Manchester City",
+      "v": "Chelsea",
+      "g": [
+       1,
+       1
+      ]
+     },
+     {
+      "fecha": "2023-11-12",
+      "l": "Chelsea",
+      "v": "Manchester City",
+      "g": [
+       4,
+       4
+      ]
+     }
+    ],
+    "mas15": 0.848,
+    "mas35": 0.423,
+    "valla_l": 0.328,
+    "valla_v": 0.111,
+    "corners": {
+     "l": 5.7,
+     "v": 4.5,
+     "total": 10.2,
+     "lineas": {
+      "7.5": 0.76,
+      "8.5": 0.658,
+      "9.5": 0.547,
+      "10.5": 0.437,
+      "11.5": 0.336
+     }
+    },
+    "remates": {
+     "l": 15.0,
+     "v": 10.1
+    },
+    "al_arco": {
+     "l": 6.3,
+     "v": 4.1
+    },
+    "tarjetas": {
+     "l": 2.2,
+     "v": 2.5,
+     "total": 4.7,
+     "roja": 0.152,
+     "lineas": {
+      "2.5": 0.802,
+      "3.5": 0.65,
+      "4.5": 0.489,
+      "5.5": 0.342
+     }
+    },
+    "faltas": {
+     "l": 12.0,
+     "v": 12.3
+    }
+   },
    "score": [
     null,
     null
@@ -953,8 +1919,10 @@
      "fecha": "2026-12-06T16:30:00+00:00"
     },
     "descanso": 6,
-    "ataque": 1.14,
-    "defensa": 0.76
+    "gf_pp": 1.5,
+    "gc_pp": 0.79,
+    "xg_pp": 1.68,
+    "xga_pp": 0.95
    },
    "v": {
     "n": "Bournemouth",
@@ -978,23 +1946,31 @@
      "fecha": "2026-12-05T15:00:00+00:00"
     },
     "descanso": 7,
-    "ataque": 1.05,
-    "defensa": 0.9
+    "gf_pp": 1.43,
+    "gc_pp": 1.21,
+    "xg_pp": 1.84,
+    "xga_pp": 1.21
    },
-   "pH": 0.482,
-   "pD": 0.275,
-   "pA": 0.243,
-   "over": 0.448,
-   "btts": 0.486,
+   "pH": 0.466,
+   "pD": 0.28,
+   "pA": 0.254,
+   "modelo": [
+    0.466,
+    0.28,
+    0.254
+   ],
+   "mercado": null,
+   "over": 0.436,
+   "btts": 0.483,
    "xg": [
-    1.51,
-    0.96
+    1.44,
+    0.98
    ],
    "marcadores": [
     [
      1,
      1,
-     0.129
+     0.132
     ],
     [
      1,
@@ -1002,13 +1978,13 @@
      0.122
     ],
     [
-     2,
      0,
-     0.097
+     0,
+     0.095
     ]
    ],
    "confianza": "media",
-   "cautela": 0.18,
+   "cautela": 0.15,
    "claves": [],
    "bajas_l": [
     {
@@ -1021,7 +1997,7 @@
      "pj_pct": 47,
      "xgi_pct": 11,
      "news": "Lesión (muslo) - Vuelve aprox. el 20 dic",
-     "hace_h": 1156
+     "hace_h": 1157
     }
    ],
    "bajas_v": [],
@@ -1035,7 +2011,7 @@
     {
      "titulo": "Extraordinary era is over - but Arsenal set pace in throwback season",
      "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 51
+     "hace_h": 52
     },
     {
      "titulo": "Late Gabriel header rescues point for Arsenal against Spurs",
@@ -1048,6 +2024,255 @@
      "hace_h": 74
     }
    ],
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.58,
+      0.58
+     ],
+     "gol": 0.685,
+     "mas15": 0.321,
+     "local_marca": 0.438,
+     "visita_marca": 0.439,
+     "resultado": [
+      0.284,
+      0.429,
+      0.286
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "arqueros": [
+     {
+      "n": "Raya",
+      "atajadas": 30,
+      "por_partido": 2.2,
+      "vallas": 7,
+      "chance": 100,
+      "esperadas": 2.4
+     },
+     {
+      "n": "Petrović",
+      "atajadas": 25,
+      "por_partido": 1.8,
+      "vallas": 5,
+      "chance": 100,
+      "esperadas": 2.9
+     }
+    ],
+    "jugadores_l": [
+     {
+      "n": "Havertz",
+      "pos": "Delantero",
+      "remates": 1.8,
+      "al_arco": 0.6,
+      "marca": 0.191,
+      "goles": 4,
+      "xg": 3.5,
+      "chance": 100,
+      "min_pct": 77
+     },
+     {
+      "n": "Ødegaard",
+      "pos": "Volante",
+      "remates": 1.4,
+      "al_arco": 0.5,
+      "marca": 0.15,
+      "goles": 3,
+      "xg": 2.6,
+      "chance": 100,
+      "min_pct": 89
+     },
+     {
+      "n": "Gabriel",
+      "pos": "Defensa",
+      "remates": 1.1,
+      "al_arco": 0.4,
+      "marca": 0.119,
+      "goles": 2,
+      "xg": 2.1,
+      "chance": 100,
+      "min_pct": 100
+     },
+     {
+      "n": "Eze",
+      "pos": "Volante",
+      "remates": 0.9,
+      "al_arco": 0.3,
+      "marca": 0.096,
+      "goles": 2,
+      "xg": 1.6,
+      "chance": 100,
+      "min_pct": 41
+     },
+     {
+      "n": "Madueke",
+      "pos": "Volante",
+      "remates": 0.8,
+      "al_arco": 0.3,
+      "marca": 0.089,
+      "goles": 2,
+      "xg": 1.5,
+      "chance": 100,
+      "min_pct": 59
+     }
+    ],
+    "jugadores_v": [
+     {
+      "n": "Evanilson",
+      "pos": "Delantero",
+      "remates": 2.6,
+      "al_arco": 0.8,
+      "marca": 0.202,
+      "goles": 6,
+      "xg": 6.0,
+      "chance": 100,
+      "min_pct": 94
+     },
+     {
+      "n": "Tavernier",
+      "pos": "Volante",
+      "remates": 2.1,
+      "al_arco": 0.6,
+      "marca": 0.167,
+      "goles": 6,
+      "xg": 4.8,
+      "chance": 100,
+      "min_pct": 89
+     },
+     {
+      "n": "Rayan",
+      "pos": "Volante",
+      "remates": 1.5,
+      "al_arco": 0.4,
+      "marca": 0.123,
+      "goles": 1,
+      "xg": 3.4,
+      "chance": 100,
+      "min_pct": 94
+     },
+     {
+      "n": "Kluivert",
+      "pos": "Volante",
+      "remates": 1.3,
+      "al_arco": 0.4,
+      "marca": 0.103,
+      "goles": 3,
+      "xg": 2.9,
+      "chance": 100,
+      "min_pct": 56
+     },
+     {
+      "n": "Silva",
+      "pos": "Defensa",
+      "remates": 0.8,
+      "al_arco": 0.2,
+      "marca": 0.068,
+      "goles": 0,
+      "xg": 1.9,
+      "chance": 100,
+      "min_pct": 100
+     }
+    ],
+    "h2h": [
+     {
+      "fecha": "2026-04-11",
+      "l": "Arsenal",
+      "v": "Bournemouth",
+      "g": [
+       1,
+       2
+      ]
+     },
+     {
+      "fecha": "2026-01-03",
+      "l": "Bournemouth",
+      "v": "Arsenal",
+      "g": [
+       2,
+       3
+      ]
+     },
+     {
+      "fecha": "2025-05-03",
+      "l": "Arsenal",
+      "v": "Bournemouth",
+      "g": [
+       1,
+       2
+      ]
+     },
+     {
+      "fecha": "2024-10-19",
+      "l": "Bournemouth",
+      "v": "Arsenal",
+      "g": [
+       2,
+       0
+      ]
+     },
+     {
+      "fecha": "2024-05-04",
+      "l": "Arsenal",
+      "v": "Bournemouth",
+      "g": [
+       3,
+       0
+      ]
+     },
+     {
+      "fecha": "2023-09-30",
+      "l": "Bournemouth",
+      "v": "Arsenal",
+      "g": [
+       0,
+       4
+      ]
+     }
+    ],
+    "mas15": 0.703,
+    "mas35": 0.226,
+    "valla_l": 0.376,
+    "valla_v": 0.236,
+    "corners": {
+     "l": 4.8,
+     "v": 3.8,
+     "total": 8.7,
+     "lineas": {
+      "7.5": 0.608,
+      "8.5": 0.487,
+      "9.5": 0.373,
+      "10.5": 0.273,
+      "11.5": 0.191
+     }
+    },
+    "remates": {
+     "l": 12.6,
+     "v": 11.3
+    },
+    "al_arco": {
+     "l": 4.2,
+     "v": 3.3
+    },
+    "tarjetas": {
+     "l": 1.6,
+     "v": 3.8,
+     "total": 5.4,
+     "roja": 0.089,
+     "lineas": {
+      "2.5": 0.863,
+      "3.5": 0.737,
+      "4.5": 0.588,
+      "5.5": 0.44
+     }
+    },
+    "faltas": {
+     "l": 10.9,
+     "v": 16.6
+    }
+   },
    "score": [
     null,
     null
@@ -1080,8 +2305,10 @@
      "fecha": "2026-12-05T17:30:00+00:00"
     },
     "descanso": 7,
-    "ataque": 1.05,
-    "defensa": 0.64
+    "gf_pp": 1.86,
+    "gc_pp": 0.71,
+    "xg_pp": 1.89,
+    "xga_pp": 1.4
    },
    "v": {
     "n": "Everton",
@@ -1105,39 +2332,46 @@
      "fecha": "2026-12-06T14:00:00+00:00"
     },
     "descanso": 7,
-    "ataque": 0.87,
-    "defensa": 1.1
+    "gf_pp": 1.14,
+    "gc_pp": 1.36,
+    "xg_pp": 1.38,
+    "xga_pp": 1.55
    },
-   "pH": 0.567,
-   "pD": 0.258,
-   "pA": 0.175,
-   "over": 0.424,
-   "btts": 0.418,
+   "pH": 0.547,
+   "pD": 0.253,
+   "pA": 0.2,
+   "modelo": [
+    0.547,
+    0.253,
+    0.2
+   ],
+   "mercado": null,
+   "over": 0.49,
+   "btts": 0.493,
    "xg": [
-    1.67,
-    0.71
+    1.74,
+    0.89
    ],
    "marcadores": [
     [
      1,
      0,
-     0.149
+     0.119
+    ],
+    [
+     1,
+     1,
+     0.117
     ],
     [
      2,
      0,
-     0.129
-    ],
-    [
-     1,
-     1,
-     0.115
+     0.109
     ]
    ],
    "confianza": "media",
-   "cautela": 0.18,
+   "cautela": 0.15,
    "claves": [
-    "Brighton viene rindiendo por debajo de lo esperado en sus últimos 3 partidos.",
     "Brighton no tendría a titulares habituales: Andrés, Dunk."
    ],
    "bajas_l": [
@@ -1151,7 +2385,7 @@
      "pj_pct": 64,
      "xgi_pct": 3,
      "news": "Suspendido hasta el 20 dic",
-     "hace_h": 77
+     "hace_h": 78
     },
     {
      "n": "Dunk",
@@ -1163,7 +2397,7 @@
      "pj_pct": 67,
      "xgi_pct": 1,
      "news": "Unspecified lesión - sin fecha de regreso",
-     "hace_h": 226
+     "hace_h": 227
     },
     {
      "n": "Yalcouyé",
@@ -1175,7 +2409,7 @@
      "pj_pct": 26,
      "xgi_pct": 5,
      "news": "Unspecified lesión - sin fecha de regreso",
-     "hace_h": 370
+     "hace_h": 371
     }
    ],
    "bajas_v": [],
@@ -1192,6 +2426,255 @@
      "hace_h": 53
     }
    ],
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.91,
+      0.31
+     ],
+     "gol": 0.705,
+     "mas15": 0.345,
+     "local_marca": 0.597,
+     "visita_marca": 0.269,
+     "resultado": [
+      0.491,
+      0.385,
+      0.124
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "arqueros": [
+     {
+      "n": "Verbruggen",
+      "atajadas": 37,
+      "por_partido": 2.6,
+      "vallas": 9,
+      "chance": 100,
+      "esperadas": 2.4
+     },
+     {
+      "n": "Pickford",
+      "atajadas": 38,
+      "por_partido": 2.7,
+      "vallas": 4,
+      "chance": 100,
+      "esperadas": 3.8
+     }
+    ],
+    "jugadores_l": [
+     {
+      "n": "Groß",
+      "pos": "Volante",
+      "remates": 2.7,
+      "al_arco": 0.8,
+      "marca": 0.216,
+      "goles": 4,
+      "xg": 3.7,
+      "chance": 100,
+      "min_pct": 98
+     },
+     {
+      "n": "Kostoulas",
+      "pos": "Delantero",
+      "remates": 2.5,
+      "al_arco": 0.7,
+      "marca": 0.197,
+      "goles": 3,
+      "xg": 3.3,
+      "chance": 100,
+      "min_pct": 67
+     },
+     {
+      "n": "De Cuyper",
+      "pos": "Defensa",
+      "remates": 2.4,
+      "al_arco": 0.7,
+      "marca": 0.193,
+      "goles": 2,
+      "xg": 3.3,
+      "chance": 100,
+      "min_pct": 90
+     },
+     {
+      "n": "Ayari",
+      "pos": "Volante",
+      "remates": 2.1,
+      "al_arco": 0.6,
+      "marca": 0.172,
+      "goles": 3,
+      "xg": 2.9,
+      "chance": 100,
+      "min_pct": 79
+     },
+     {
+      "n": "Gomez",
+      "pos": "Volante",
+      "remates": 2.1,
+      "al_arco": 0.6,
+      "marca": 0.167,
+      "goles": 2,
+      "xg": 2.8,
+      "chance": 100,
+      "min_pct": 93
+     }
+    ],
+    "jugadores_v": [
+     {
+      "n": "Barry",
+      "pos": "Delantero",
+      "remates": 5.0,
+      "al_arco": 1.5,
+      "marca": 0.348,
+      "goles": 7,
+      "xg": 9.2,
+      "chance": 100,
+      "min_pct": 94
+     },
+     {
+      "n": "Dewsbury-Hall",
+      "pos": "Volante",
+      "remates": 1.7,
+      "al_arco": 0.5,
+      "marca": 0.136,
+      "goles": 4,
+      "xg": 3.1,
+      "chance": 100,
+      "min_pct": 98
+     },
+     {
+      "n": "Branthwaite",
+      "pos": "Defensa",
+      "remates": 0.6,
+      "al_arco": 0.2,
+      "marca": 0.053,
+      "goles": 0,
+      "xg": 1.2,
+      "chance": 100,
+      "min_pct": 92
+     },
+     {
+      "n": "Johnson",
+      "pos": "Volante",
+      "remates": 0.6,
+      "al_arco": 0.2,
+      "marca": 0.052,
+      "goles": 0,
+      "xg": 1.2,
+      "chance": 100,
+      "min_pct": 35
+     },
+     {
+      "n": "Armstrong",
+      "pos": "Volante",
+      "remates": 0.5,
+      "al_arco": 0.2,
+      "marca": 0.045,
+      "goles": 0,
+      "xg": 1.0,
+      "chance": 100,
+      "min_pct": 79
+     }
+    ],
+    "h2h": [
+     {
+      "fecha": "2026-01-31",
+      "l": "Brighton",
+      "v": "Everton",
+      "g": [
+       1,
+       1
+      ]
+     },
+     {
+      "fecha": "2025-08-24",
+      "l": "Everton",
+      "v": "Brighton",
+      "g": [
+       2,
+       0
+      ]
+     },
+     {
+      "fecha": "2025-01-25",
+      "l": "Brighton",
+      "v": "Everton",
+      "g": [
+       0,
+       1
+      ]
+     },
+     {
+      "fecha": "2024-08-17",
+      "l": "Everton",
+      "v": "Brighton",
+      "g": [
+       0,
+       3
+      ]
+     },
+     {
+      "fecha": "2024-02-24",
+      "l": "Brighton",
+      "v": "Everton",
+      "g": [
+       1,
+       1
+      ]
+     },
+     {
+      "fecha": "2023-11-04",
+      "l": "Everton",
+      "v": "Brighton",
+      "g": [
+       1,
+       1
+      ]
+     }
+    ],
+    "mas15": 0.745,
+    "mas35": 0.271,
+    "valla_l": 0.409,
+    "valla_v": 0.176,
+    "corners": {
+     "l": 6.4,
+     "v": 4.2,
+     "total": 10.7,
+     "lineas": {
+      "7.5": 0.798,
+      "8.5": 0.703,
+      "9.5": 0.598,
+      "10.5": 0.489,
+      "11.5": 0.385
+     }
+    },
+    "remates": {
+     "l": 19.5,
+     "v": 10.5
+    },
+    "al_arco": {
+     "l": 5.4,
+     "v": 3.2
+    },
+    "tarjetas": {
+     "l": 2.0,
+     "v": 1.8,
+     "total": 3.9,
+     "roja": 0.28,
+     "lineas": {
+      "2.5": 0.69,
+      "3.5": 0.509,
+      "4.5": 0.345,
+      "5.5": 0.218
+     }
+    },
+    "faltas": {
+     "l": 12.2,
+     "v": 8.7
+    }
+   },
    "score": [
     null,
     null
@@ -1224,8 +2707,10 @@
      "fecha": "2026-12-06T14:00:00+00:00"
     },
     "descanso": 7,
-    "ataque": 0.69,
-    "defensa": 0.99
+    "gf_pp": 0.71,
+    "gc_pp": 1.5,
+    "xg_pp": 1.31,
+    "xga_pp": 1.63
    },
    "v": {
     "n": "Nottingham Forest",
@@ -1249,37 +2734,45 @@
      "fecha": "2026-12-05T17:30:00+00:00"
     },
     "descanso": 7,
-    "ataque": 0.85,
-    "defensa": 0.94
+    "gf_pp": 0.93,
+    "gc_pp": 1.29,
+    "xg_pp": 1.58,
+    "xga_pp": 1.33
    },
-   "pH": 0.323,
-   "pD": 0.324,
-   "pA": 0.353,
-   "over": 0.292,
-   "btts": 0.377,
+   "pH": 0.325,
+   "pD": 0.304,
+   "pA": 0.371,
+   "modelo": [
+    0.325,
+    0.304,
+    0.371
+   ],
+   "mercado": null,
+   "over": 0.365,
+   "btts": 0.439,
    "xg": [
-    0.87,
-    1.01
+    0.99,
+    1.16
    ],
    "marcadores": [
     [
-     0,
-     0,
-     0.159
+     1,
+     1,
+     0.14
     ],
     [
      0,
      1,
-     0.147
+     0.128
     ],
     [
-     1,
-     1,
-     0.141
+     0,
+     0,
+     0.123
     ]
    ],
    "confianza": "baja",
-   "cautela": 0.2,
+   "cautela": 0.17,
    "claves": [
     "Sunderland no tendría a titulares habituales: Xhaka, Meunier.",
     "Dudas en Sunderland: Brobbey (50%).",
@@ -1296,7 +2789,7 @@
      "pj_pct": 65,
      "xgi_pct": 7,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 730
+     "hace_h": 731
     },
     {
      "n": "Meunier",
@@ -1308,7 +2801,7 @@
      "pj_pct": 50,
      "xgi_pct": 4,
      "news": "Suspendido hasta el 20 dic",
-     "hace_h": 225
+     "hace_h": 226
     },
     {
      "n": "Brobbey",
@@ -1320,7 +2813,7 @@
      "pj_pct": 49,
      "xgi_pct": 16,
      "news": "Muscular lesión - 50% de probabilidad de jugar",
-     "hace_h": 685
+     "hace_h": 686
     },
     {
      "n": "Ballard",
@@ -1332,7 +2825,7 @@
      "pj_pct": 36,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 1779
+     "hace_h": 1780
     },
     {
      "n": "Alderete",
@@ -1384,6 +2877,219 @@
      "hace_h": 74
     }
    ],
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.54,
+      0.58
+     ],
+     "gol": 0.674,
+     "mas15": 0.308,
+     "local_marca": 0.415,
+     "visita_marca": 0.443,
+     "resultado": [
+      0.266,
+      0.437,
+      0.297
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "arqueros": [
+     {
+      "n": "Roefs",
+      "atajadas": 37,
+      "por_partido": 2.6,
+      "vallas": 5,
+      "chance": 100,
+      "esperadas": 2.1
+     },
+     {
+      "n": "Sels",
+      "atajadas": 31,
+      "por_partido": 2.2,
+      "vallas": 2,
+      "chance": 100,
+      "esperadas": 2.2
+     }
+    ],
+    "jugadores_l": [
+     {
+      "n": "E.Le Fée",
+      "pos": "Volante",
+      "remates": 2.3,
+      "al_arco": 0.7,
+      "marca": 0.194,
+      "goles": 3,
+      "xg": 4.0,
+      "chance": 100,
+      "min_pct": 81
+     },
+     {
+      "n": "Isidor",
+      "pos": "Delantero",
+      "remates": 1.6,
+      "al_arco": 0.5,
+      "marca": 0.141,
+      "goles": 2,
+      "xg": 2.8,
+      "chance": 100,
+      "min_pct": 46
+     },
+     {
+      "n": "Brobbey",
+      "pos": "Delantero",
+      "remates": 1.2,
+      "al_arco": 0.3,
+      "marca": 0.108,
+      "goles": 3,
+      "xg": 4.2,
+      "chance": 50,
+      "min_pct": 49
+     },
+     {
+      "n": "Hume",
+      "pos": "Defensa",
+      "remates": 0.8,
+      "al_arco": 0.2,
+      "marca": 0.073,
+      "goles": 1,
+      "xg": 1.4,
+      "chance": 100,
+      "min_pct": 79
+     },
+     {
+      "n": "Mukiele",
+      "pos": "Defensa",
+      "remates": 0.6,
+      "al_arco": 0.2,
+      "marca": 0.051,
+      "goles": 0,
+      "xg": 1.0,
+      "chance": 100,
+      "min_pct": 83
+     }
+    ],
+    "jugadores_v": [
+     {
+      "n": "Gibbs-White",
+      "pos": "Volante",
+      "remates": 3.0,
+      "al_arco": 0.7,
+      "marca": 0.224,
+      "goles": 3,
+      "xg": 4.8,
+      "chance": 100,
+      "min_pct": 93
+     },
+     {
+      "n": "Delap",
+      "pos": "Delantero",
+      "remates": 2.0,
+      "al_arco": 0.4,
+      "marca": 0.153,
+      "goles": 3,
+      "xg": 3.2,
+      "chance": 100,
+      "min_pct": 72
+     },
+     {
+      "n": "Ndoye",
+      "pos": "Volante",
+      "remates": 1.7,
+      "al_arco": 0.4,
+      "marca": 0.131,
+      "goles": 2,
+      "xg": 2.7,
+      "chance": 100,
+      "min_pct": 58
+     },
+     {
+      "n": "Igor Jesus",
+      "pos": "Delantero",
+      "remates": 1.3,
+      "al_arco": 0.3,
+      "marca": 0.106,
+      "goles": 2,
+      "xg": 2.1,
+      "chance": 100,
+      "min_pct": 42
+     },
+     {
+      "n": "Wood",
+      "pos": "Delantero",
+      "remates": 1.0,
+      "al_arco": 0.2,
+      "marca": 0.083,
+      "goles": 0,
+      "xg": 1.6,
+      "chance": 100,
+      "min_pct": 16
+     }
+    ],
+    "h2h": [
+     {
+      "fecha": "2026-04-24",
+      "l": "Sunderland",
+      "v": "Nottingham Forest",
+      "g": [
+       0,
+       5
+      ]
+     },
+     {
+      "fecha": "2025-09-27",
+      "l": "Nottingham Forest",
+      "v": "Sunderland",
+      "g": [
+       0,
+       1
+      ]
+     }
+    ],
+    "mas15": 0.641,
+    "mas35": 0.172,
+    "valla_l": 0.314,
+    "valla_v": 0.37,
+    "corners": {
+     "l": 3.9,
+     "v": 4.2,
+     "total": 8.1,
+     "lineas": {
+      "7.5": 0.543,
+      "8.5": 0.421,
+      "9.5": 0.311,
+      "10.5": 0.219,
+      "11.5": 0.148
+     }
+    },
+    "remates": {
+     "l": 10.6,
+     "v": 13.8
+    },
+    "al_arco": {
+     "l": 3.1,
+     "v": 3.1
+    },
+    "tarjetas": {
+     "l": 1.7,
+     "v": 2.2,
+     "total": 3.9,
+     "roja": 0.087,
+     "lineas": {
+      "2.5": 0.692,
+      "3.5": 0.511,
+      "4.5": 0.347,
+      "5.5": 0.22
+     }
+    },
+    "faltas": {
+     "l": 10.8,
+     "v": 14.8
+    }
+   },
    "score": [
     null,
     null
@@ -1416,8 +3122,10 @@
      "fecha": "2026-12-05T16:35:00+00:00"
     },
     "descanso": 7,
-    "ataque": 0.95,
-    "defensa": 1.38
+    "gf_pp": 1.14,
+    "gc_pp": 1.93,
+    "xg_pp": 1.11,
+    "xga_pp": 1.64
    },
    "v": {
     "n": "Aston Villa",
@@ -1441,37 +3149,45 @@
      "fecha": "2026-12-05T15:00:00+00:00"
     },
     "descanso": 8,
-    "ataque": 1.11,
-    "defensa": 1.24
+    "gf_pp": 1.5,
+    "gc_pp": 1.64,
+    "xg_pp": 1.48,
+    "xga_pp": 1.6
    },
-   "pH": 0.357,
-   "pD": 0.241,
-   "pA": 0.402,
-   "over": 0.683,
-   "btts": 0.688,
+   "pH": 0.351,
+   "pD": 0.26,
+   "pA": 0.389,
+   "modelo": [
+    0.351,
+    0.26,
+    0.389
+   ],
+   "mercado": null,
+   "over": 0.57,
+   "btts": 0.602,
    "xg": [
-    1.65,
-    1.87
+    1.4,
+    1.57
    ],
    "marcadores": [
     [
      1,
      1,
-     0.096
+     0.118
     ],
     [
      1,
      2,
-     0.085
+     0.088
     ],
     [
      2,
      1,
-     0.075
+     0.079
     ]
    ],
    "confianza": "baja",
-   "cautela": 0.19,
+   "cautela": 0.16,
    "claves": [
     "Dudas en Coventry City: Yirenkyi (75%)."
    ],
@@ -1498,7 +3214,7 @@
      "pj_pct": 39,
      "xgi_pct": 12,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 416
+     "hace_h": 417
     },
     {
      "n": "Amenda",
@@ -1510,7 +3226,7 @@
      "pj_pct": 29,
      "xgi_pct": 2,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 1985
+     "hace_h": 1986
     }
    ],
    "bajas_v": [],
@@ -1537,6 +3253,200 @@
      "hace_h": 73
     }
    ],
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.55,
+      0.67
+     ],
+     "gol": 0.706,
+     "mas15": 0.346,
+     "local_marca": 0.425,
+     "visita_marca": 0.489,
+     "resultado": [
+      0.256,
+      0.414,
+      0.33
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "arqueros": [
+     {
+      "n": "Rushworth",
+      "atajadas": 38,
+      "por_partido": 2.7,
+      "vallas": 2,
+      "chance": 100,
+      "esperadas": 2.6
+     },
+     {
+      "n": "Suzuki",
+      "atajadas": 41,
+      "por_partido": 3.2,
+      "vallas": 3,
+      "chance": 100,
+      "esperadas": 3.5
+     }
+    ],
+    "jugadores_l": [
+     {
+      "n": "Rudoni",
+      "pos": "Volante",
+      "remates": 2.9,
+      "al_arco": 1.0,
+      "marca": 0.26,
+      "goles": 4,
+      "xg": 3.3,
+      "chance": 100,
+      "min_pct": 84
+     },
+     {
+      "n": "Thomas-Asante",
+      "pos": "Delantero",
+      "remates": 2.6,
+      "al_arco": 0.9,
+      "marca": 0.231,
+      "goles": 2,
+      "xg": 2.9,
+      "chance": 100,
+      "min_pct": 56
+     },
+     {
+      "n": "Sakamoto",
+      "pos": "Volante",
+      "remates": 0.7,
+      "al_arco": 0.2,
+      "marca": 0.07,
+      "goles": 2,
+      "xg": 0.8,
+      "chance": 100,
+      "min_pct": 58
+     },
+     {
+      "n": "Thomas",
+      "pos": "Defensa",
+      "remates": 0.6,
+      "al_arco": 0.2,
+      "marca": 0.055,
+      "goles": 0,
+      "xg": 0.6,
+      "chance": 100,
+      "min_pct": 82
+     },
+     {
+      "n": "Mfuni",
+      "pos": "Defensa",
+      "remates": 0.5,
+      "al_arco": 0.2,
+      "marca": 0.054,
+      "goles": 1,
+      "xg": 0.6,
+      "chance": 100,
+      "min_pct": 53
+     }
+    ],
+    "jugadores_v": [
+     {
+      "n": "N.Jackson",
+      "pos": "Delantero",
+      "remates": 2.9,
+      "al_arco": 0.8,
+      "marca": 0.273,
+      "goles": 6,
+      "xg": 4.2,
+      "chance": 100,
+      "min_pct": 80
+     },
+     {
+      "n": "McGinn",
+      "pos": "Volante",
+      "remates": 2.4,
+      "al_arco": 0.7,
+      "marca": 0.23,
+      "goles": 2,
+      "xg": 3.5,
+      "chance": 100,
+      "min_pct": 84
+     },
+     {
+      "n": "Manzambi",
+      "pos": "Volante",
+      "remates": 1.7,
+      "al_arco": 0.5,
+      "marca": 0.166,
+      "goles": 2,
+      "xg": 2.4,
+      "chance": 100,
+      "min_pct": 59
+     },
+     {
+      "n": "Buendía",
+      "pos": "Volante",
+      "remates": 1.5,
+      "al_arco": 0.4,
+      "marca": 0.15,
+      "goles": 1,
+      "xg": 2.1,
+      "chance": 100,
+      "min_pct": 62
+     },
+     {
+      "n": "Pau",
+      "pos": "Defensa",
+      "remates": 0.8,
+      "al_arco": 0.2,
+      "marca": 0.087,
+      "goles": 0,
+      "xg": 1.2,
+      "chance": 100,
+      "min_pct": 66
+     }
+    ],
+    "h2h": [],
+    "mas15": 0.802,
+    "mas35": 0.346,
+    "valla_l": 0.208,
+    "valla_v": 0.246,
+    "corners": {
+     "l": 4.3,
+     "v": 4.5,
+     "total": 8.8,
+     "lineas": {
+      "7.5": 0.624,
+      "8.5": 0.504,
+      "9.5": 0.389,
+      "10.5": 0.287,
+      "11.5": 0.203
+     }
+    },
+    "remates": {
+     "l": 13.7,
+     "v": 14.5
+    },
+    "al_arco": {
+     "l": 4.7,
+     "v": 4.0
+    },
+    "tarjetas": {
+     "l": 1.6,
+     "v": 2.1,
+     "total": 3.6,
+     "roja": 0.088,
+     "lineas": {
+      "2.5": 0.655,
+      "3.5": 0.469,
+      "4.5": 0.309,
+      "5.5": 0.189
+     }
+    },
+    "faltas": {
+     "l": 12.0,
+     "v": 11.4
+    }
+   },
    "score": [
     null,
     null
@@ -1569,8 +3479,10 @@
      "fecha": "2026-12-05T15:00:00+00:00"
     },
     "descanso": 8,
-    "ataque": 1.05,
-    "defensa": 1.6
+    "gf_pp": 1.29,
+    "gc_pp": 2.5,
+    "xg_pp": 1.32,
+    "xga_pp": 2.07
    },
    "v": {
     "n": "Manchester United",
@@ -1594,38 +3506,47 @@
      "fecha": "2026-12-05T16:35:00+00:00"
     },
     "descanso": 8,
-    "ataque": 0.95,
-    "defensa": 1.49
+    "gf_pp": 1.29,
+    "gc_pp": 2.14,
+    "xg_pp": 1.76,
+    "xga_pp": 1.99
    },
-   "pH": 0.526,
-   "pD": 0.214,
-   "pA": 0.26,
-   "over": 0.799,
-   "btts": 0.761,
+   "pH": 0.476,
+   "pD": 0.227,
+   "pA": 0.297,
+   "modelo": [
+    0.476,
+    0.227,
+    0.297
+   ],
+   "mercado": null,
+   "over": 0.746,
+   "btts": 0.731,
    "xg": [
-    2.55,
-    1.72
+    2.19,
+    1.71
    ],
    "marcadores": [
     [
      2,
      1,
-     0.078
+     0.083
     ],
     [
-     2,
-     2,
-     0.067
-    ],
-    [
-     3,
      1,
-     0.066
+     1,
+     0.08
+    ],
+    [
+     2,
+     2,
+     0.071
     ]
    ],
    "confianza": "media",
-   "cautela": 0.23,
+   "cautela": 0.2,
    "claves": [
+    "Manchester United viene rindiendo por debajo de lo esperado en sus últimos 3 partidos.",
     "Dudas en Crystal Palace: Mitchell (75%).",
     "Manchester United no tendría a titulares habituales: Yoro.",
     "Dudas en Manchester United: Mainoo (75%), Martinez (75%)."
@@ -1653,7 +3574,7 @@
      "pj_pct": 15,
      "xgi_pct": 0,
      "news": "Lesión (pantorrilla) - 50% de probabilidad de jugar",
-     "hace_h": 1883
+     "hace_h": 1884
     }
    ],
    "bajas_v": [
@@ -1752,7 +3673,7 @@
     {
      "titulo": "Man Utd claim first win under Pochettino against Coventry",
      "url": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 74
+     "hace_h": 75
     },
     {
      "titulo": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
@@ -1760,6 +3681,255 @@
      "hace_h": 61
     }
    ],
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      1.07,
+      0.69
+     ],
+     "gol": 0.827,
+     "mas15": 0.523,
+     "local_marca": 0.656,
+     "visita_marca": 0.497,
+     "resultado": [
+      0.441,
+      0.325,
+      0.233
+     ],
+     "marcador": [
+      1,
+      0
+     ]
+    },
+    "arqueros": [
+     {
+      "n": "Henderson",
+      "atajadas": 42,
+      "por_partido": 4.7,
+      "vallas": 0,
+      "chance": 100,
+      "esperadas": 4.5
+     },
+     {
+      "n": "Lammens",
+      "atajadas": 48,
+      "por_partido": 3.4,
+      "vallas": 0,
+      "chance": 100,
+      "esperadas": 3.3
+     }
+    ],
+    "jugadores_l": [
+     {
+      "n": "Mateta",
+      "pos": "Delantero",
+      "remates": 2.1,
+      "al_arco": 0.9,
+      "marca": 0.314,
+      "goles": 3,
+      "xg": 3.2,
+      "chance": 100,
+      "min_pct": 25
+     },
+     {
+      "n": "Strand Larsen",
+      "pos": "Delantero",
+      "remates": 1.7,
+      "al_arco": 0.7,
+      "marca": 0.265,
+      "goles": 3,
+      "xg": 2.6,
+      "chance": 100,
+      "min_pct": 57
+     },
+     {
+      "n": "Yeremy",
+      "pos": "Volante",
+      "remates": 1.4,
+      "al_arco": 0.6,
+      "marca": 0.231,
+      "goles": 3,
+      "xg": 2.2,
+      "chance": 100,
+      "min_pct": 72
+     },
+     {
+      "n": "Nketiah",
+      "pos": "Delantero",
+      "remates": 1.4,
+      "al_arco": 0.6,
+      "marca": 0.225,
+      "goles": 1,
+      "xg": 2.1,
+      "chance": 100,
+      "min_pct": 25
+     },
+     {
+      "n": "Kamada",
+      "pos": "Volante",
+      "remates": 0.9,
+      "al_arco": 0.4,
+      "marca": 0.152,
+      "goles": 1,
+      "xg": 1.4,
+      "chance": 100,
+      "min_pct": 97
+     }
+    ],
+    "jugadores_v": [
+     {
+      "n": "Mbeumo",
+      "pos": "Volante",
+      "remates": 4.2,
+      "al_arco": 1.4,
+      "marca": 0.316,
+      "goles": 4,
+      "xg": 5.5,
+      "chance": 100,
+      "min_pct": 86
+     },
+     {
+      "n": "B.Fernandes",
+      "pos": "Volante",
+      "remates": 3.8,
+      "al_arco": 1.2,
+      "marca": 0.289,
+      "goles": 5,
+      "xg": 4.9,
+      "chance": 100,
+      "min_pct": 93
+     },
+     {
+      "n": "Cunha",
+      "pos": "Volante",
+      "remates": 1.9,
+      "al_arco": 0.6,
+      "marca": 0.156,
+      "goles": 3,
+      "xg": 2.5,
+      "chance": 100,
+      "min_pct": 69
+     },
+     {
+      "n": "Dorgu",
+      "pos": "Volante",
+      "remates": 1.4,
+      "al_arco": 0.4,
+      "marca": 0.117,
+      "goles": 1,
+      "xg": 1.8,
+      "chance": 100,
+      "min_pct": 31
+     },
+     {
+      "n": "Amad",
+      "pos": "Volante",
+      "remates": 1.1,
+      "al_arco": 0.4,
+      "marca": 0.097,
+      "goles": 0,
+      "xg": 1.5,
+      "chance": 100,
+      "min_pct": 37
+     }
+    ],
+    "h2h": [
+     {
+      "fecha": "2026-03-01",
+      "l": "Manchester United",
+      "v": "Crystal Palace",
+      "g": [
+       2,
+       1
+      ]
+     },
+     {
+      "fecha": "2025-11-30",
+      "l": "Crystal Palace",
+      "v": "Manchester United",
+      "g": [
+       1,
+       2
+      ]
+     },
+     {
+      "fecha": "2025-02-02",
+      "l": "Manchester United",
+      "v": "Crystal Palace",
+      "g": [
+       0,
+       2
+      ]
+     },
+     {
+      "fecha": "2024-09-21",
+      "l": "Crystal Palace",
+      "v": "Manchester United",
+      "g": [
+       0,
+       0
+      ]
+     },
+     {
+      "fecha": "2024-05-06",
+      "l": "Crystal Palace",
+      "v": "Manchester United",
+      "g": [
+       4,
+       0
+      ]
+     },
+     {
+      "fecha": "2023-09-30",
+      "l": "Manchester United",
+      "v": "Crystal Palace",
+      "g": [
+       0,
+       1
+      ]
+     }
+    ],
+    "mas15": 0.904,
+    "mas35": 0.546,
+    "valla_l": 0.182,
+    "valla_v": 0.112,
+    "corners": {
+     "l": 4.1,
+     "v": 6.7,
+     "total": 10.8,
+     "lineas": {
+      "7.5": 0.805,
+      "8.5": 0.712,
+      "9.5": 0.607,
+      "10.5": 0.499,
+      "11.5": 0.395
+     }
+    },
+    "remates": {
+     "l": 12.0,
+     "v": 19.1
+    },
+    "al_arco": {
+     "l": 5.3,
+     "v": 6.1
+    },
+    "tarjetas": {
+     "l": 1.8,
+     "v": 2.3,
+     "total": 4.1,
+     "roja": 0.174,
+     "lineas": {
+      "2.5": 0.723,
+      "3.5": 0.548,
+      "4.5": 0.383,
+      "5.5": 0.249
+     }
+    },
+    "faltas": {
+     "l": 10.9,
+     "v": 10.7
+    }
+   },
    "score": [
     null,
     null
@@ -1792,8 +3962,10 @@
      "fecha": "2026-12-05T15:00:00+00:00"
     },
     "descanso": 9,
-    "ataque": 1.04,
-    "defensa": 0.84
+    "gf_pp": 1.36,
+    "gc_pp": 1.0,
+    "xg_pp": 1.1,
+    "xga_pp": 1.46
    },
    "v": {
     "n": "Tottenham",
@@ -1817,38 +3989,47 @@
      "fecha": "2026-12-06T16:30:00+00:00"
     },
     "descanso": 8,
-    "ataque": 0.91,
-    "defensa": 0.75
+    "gf_pp": 1.14,
+    "gc_pp": 0.93,
+    "xg_pp": 1.32,
+    "xga_pp": 1.06
    },
-   "pH": 0.433,
-   "pD": 0.304,
-   "pA": 0.263,
-   "over": 0.348,
-   "btts": 0.417,
+   "pH": 0.389,
+   "pD": 0.314,
+   "pA": 0.298,
+   "modelo": [
+    0.389,
+    0.314,
+    0.298
+   ],
+   "mercado": null,
+   "over": 0.33,
+   "btts": 0.41,
    "xg": [
-    1.22,
-    0.87
+    1.09,
+    0.94
    ],
    "marcadores": [
     [
      1,
-     0,
-     0.144
-    ],
-    [
      1,
-     1,
-     0.138
+     0.141
     ],
     [
      0,
      0,
-     0.13
+     0.139
+    ],
+    [
+     1,
+     0,
+     0.137
     ]
    ],
    "confianza": "baja",
-   "cautela": 0.19,
+   "cautela": 0.16,
    "claves": [
+    "Hull City viene rindiendo por encima de lo esperado en sus últimos 3 partidos.",
     "Dudas en Hull City: Stroud (25%)."
    ],
    "bajas_l": [
@@ -1862,7 +4043,7 @@
      "pj_pct": 56,
      "xgi_pct": 2,
      "news": "Lesión (pantorrilla) - 25% de probabilidad de jugar",
-     "hace_h": 128
+     "hace_h": 129
     },
     {
      "n": "Iroegbunam",
@@ -1888,7 +4069,7 @@
      "pj_pct": 28,
      "xgi_pct": 5,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 415
+     "hace_h": 416
     },
     {
      "n": "Tel",
@@ -1900,7 +4081,7 @@
      "pj_pct": 38,
      "xgi_pct": 4,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 750
+     "hace_h": 751
     }
    ],
    "ultima_hora": [],
@@ -1913,7 +4094,7 @@
     {
      "titulo": "Extraordinary era is over - but Arsenal set pace in throwback season",
      "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 51
+     "hace_h": 52
     },
     {
      "titulo": "Late Gabriel header rescues point for Arsenal against Spurs",
@@ -1921,6 +4102,200 @@
      "hace_h": 53
     }
    ],
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.46,
+      0.33
+     ],
+     "gol": 0.546,
+     "mas15": 0.187,
+     "local_marca": 0.371,
+     "visita_marca": 0.278,
+     "resultado": [
+      0.287,
+      0.525,
+      0.187
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "arqueros": [
+     {
+      "n": "Tzolakis",
+      "atajadas": 61,
+      "por_partido": 4.4,
+      "vallas": 5,
+      "chance": 100,
+      "esperadas": 3.6
+     },
+     {
+      "n": "Kinsky",
+      "atajadas": 32,
+      "por_partido": 2.3,
+      "vallas": 6,
+      "chance": 100,
+      "esperadas": 2.5
+     }
+    ],
+    "jugadores_l": [
+     {
+      "n": "McBurnie",
+      "pos": "Delantero",
+      "remates": 3.2,
+      "al_arco": 1.0,
+      "marca": 0.269,
+      "goles": 6,
+      "xg": 4.3,
+      "chance": 100,
+      "min_pct": 91
+     },
+     {
+      "n": "Belloumi",
+      "pos": "Volante",
+      "remates": 2.3,
+      "al_arco": 0.7,
+      "marca": 0.201,
+      "goles": 4,
+      "xg": 3.0,
+      "chance": 100,
+      "min_pct": 76
+     },
+     {
+      "n": "Gelhardt",
+      "pos": "Volante",
+      "remates": 0.9,
+      "al_arco": 0.3,
+      "marca": 0.087,
+      "goles": 1,
+      "xg": 1.2,
+      "chance": 100,
+      "min_pct": 10
+     },
+     {
+      "n": "Ajayi",
+      "pos": "Defensa",
+      "remates": 0.8,
+      "al_arco": 0.3,
+      "marca": 0.078,
+      "goles": 1,
+      "xg": 1.1,
+      "chance": 100,
+      "min_pct": 96
+     },
+     {
+      "n": "Cho",
+      "pos": "Volante",
+      "remates": 0.8,
+      "al_arco": 0.3,
+      "marca": 0.078,
+      "goles": 1,
+      "xg": 1.1,
+      "chance": 100,
+      "min_pct": 25
+     }
+    ],
+    "jugadores_v": [
+     {
+      "n": "Solanke",
+      "pos": "Delantero",
+      "remates": 2.5,
+      "al_arco": 0.8,
+      "marca": 0.158,
+      "goles": 2,
+      "xg": 3.3,
+      "chance": 100,
+      "min_pct": 58
+     },
+     {
+      "n": "Van Hecke",
+      "pos": "Defensa",
+      "remates": 1.3,
+      "al_arco": 0.4,
+      "marca": 0.089,
+      "goles": 2,
+      "xg": 1.8,
+      "chance": 100,
+      "min_pct": 96
+     },
+     {
+      "n": "Kudus",
+      "pos": "Volante",
+      "remates": 1.1,
+      "al_arco": 0.4,
+      "marca": 0.076,
+      "goles": 1,
+      "xg": 1.5,
+      "chance": 100,
+      "min_pct": 66
+     },
+     {
+      "n": "Maddison",
+      "pos": "Volante",
+      "remates": 1.1,
+      "al_arco": 0.4,
+      "marca": 0.072,
+      "goles": 3,
+      "xg": 1.4,
+      "chance": 100,
+      "min_pct": 31
+     },
+     {
+      "n": "Gallagher",
+      "pos": "Volante",
+      "remates": 1.1,
+      "al_arco": 0.3,
+      "marca": 0.071,
+      "goles": 1,
+      "xg": 1.4,
+      "chance": 100,
+      "min_pct": 37
+     }
+    ],
+    "h2h": [],
+    "mas15": 0.608,
+    "mas35": 0.148,
+    "valla_l": 0.392,
+    "valla_v": 0.336,
+    "corners": {
+     "l": 4.1,
+     "v": 6.7,
+     "total": 10.8,
+     "lineas": {
+      "7.5": 0.806,
+      "8.5": 0.713,
+      "9.5": 0.609,
+      "10.5": 0.501,
+      "11.5": 0.396
+     }
+    },
+    "remates": {
+     "l": 11.1,
+     "v": 13.4
+    },
+    "al_arco": {
+     "l": 3.5,
+     "v": 4.4
+    },
+    "tarjetas": {
+     "l": 2.2,
+     "v": 1.7,
+     "total": 3.8,
+     "roja": 0.153,
+     "lineas": {
+      "2.5": 0.688,
+      "3.5": 0.506,
+      "4.5": 0.343,
+      "5.5": 0.216
+     }
+    },
+    "faltas": {
+     "l": 11.4,
+     "v": 11.6
+    }
+   },
    "score": [
     null,
     null
@@ -1934,6 +4309,15 @@
   "brier": null,
   "ultimos": []
  },
+ "prueba": {
+  "n": 80,
+  "modelo": 36,
+  "mercado": 38,
+  "combinado": 38,
+  "n_mercado": 80,
+  "brier_modelo": 0.632,
+  "brier_combinado": 0.621
+ },
  "liga": {
   "prom_local": 1.56,
   "prom_visita": 1.19,
@@ -1941,6 +4325,8 @@
    0.428,
    0.289,
    0.283
-  ]
+  ],
+  "partidos_fd": 140,
+  "primer_tiempo": 0.439
  }
 }
