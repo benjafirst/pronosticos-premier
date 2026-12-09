@@ -1,0 +1,5278 @@
+{
+ "competicion": {
+  "id": "champions",
+  "nombre": "Champions League",
+  "corto": "Champions"
+ },
+ "actualizado": "2026-12-09T01:57:45.598509+00:00",
+ "tabla_titulo": "Tabla de la fase liga",
+ "tabla": [
+  {
+   "n": "Barcelona",
+   "pj": 6,
+   "g": 5,
+   "e": 0,
+   "p": 1,
+   "gf": 20.0,
+   "gc": 8.0,
+   "pts": 15,
+   "forma": "WLWWW"
+  },
+  {
+   "n": "Real Madrid",
+   "pj": 5,
+   "g": 5,
+   "e": 0,
+   "p": 0,
+   "gf": 18.0,
+   "gc": 8.0,
+   "pts": 15,
+   "forma": "WWWWW"
+  },
+  {
+   "n": "PSG",
+   "pj": 6,
+   "g": 4,
+   "e": 2,
+   "p": 0,
+   "gf": 23.0,
+   "gc": 8.0,
+   "pts": 14,
+   "forma": "WWWDD"
+  },
+  {
+   "n": "Como",
+   "pj": 5,
+   "g": 4,
+   "e": 0,
+   "p": 1,
+   "gf": 20.0,
+   "gc": 6.0,
+   "pts": 12,
+   "forma": "WLWWW"
+  },
+  {
+   "n": "Liverpool",
+   "pj": 5,
+   "g": 4,
+   "e": 0,
+   "p": 1,
+   "gf": 17.0,
+   "gc": 10.0,
+   "pts": 12,
+   "forma": "WWWLW"
+  },
+  {
+   "n": "Betis",
+   "pj": 5,
+   "g": 4,
+   "e": 0,
+   "p": 1,
+   "gf": 10.0,
+   "gc": 6.0,
+   "pts": 12,
+   "forma": "WWWLW"
+  },
+  {
+   "n": "Arsenal",
+   "pj": 5,
+   "g": 3,
+   "e": 2,
+   "p": 0,
+   "gf": 9.0,
+   "gc": 4.0,
+   "pts": 11,
+   "forma": "WWDWD"
+  },
+  {
+   "n": "Sporting",
+   "pj": 6,
+   "g": 3,
+   "e": 2,
+   "p": 1,
+   "gf": 10.0,
+   "gc": 6.0,
+   "pts": 11,
+   "forma": "WLWDD"
+  },
+  {
+   "n": "Aston Villa",
+   "pj": 6,
+   "g": 3,
+   "e": 1,
+   "p": 2,
+   "gf": 13.0,
+   "gc": 8.0,
+   "pts": 10,
+   "forma": "WWLLD"
+  },
+  {
+   "n": "Man City",
+   "pj": 6,
+   "g": 3,
+   "e": 1,
+   "p": 2,
+   "gf": 15.0,
+   "gc": 11.0,
+   "pts": 10,
+   "forma": "LWWDL"
+  },
+  {
+   "n": "Dortmund",
+   "pj": 5,
+   "g": 3,
+   "e": 1,
+   "p": 1,
+   "gf": 8.0,
+   "gc": 6.0,
+   "pts": 10,
+   "forma": "WLWWD"
+  },
+  {
+   "n": "Galatasaray",
+   "pj": 6,
+   "g": 3,
+   "e": 1,
+   "p": 2,
+   "gf": 12.0,
+   "gc": 12.0,
+   "pts": 10,
+   "forma": "LWWWD"
+  },
+  {
+   "n": "Inter Milan",
+   "pj": 5,
+   "g": 3,
+   "e": 0,
+   "p": 2,
+   "gf": 10.0,
+   "gc": 6.0,
+   "pts": 9,
+   "forma": "LLWWW"
+  },
+  {
+   "n": "Club Brugge",
+   "pj": 6,
+   "g": 3,
+   "e": 0,
+   "p": 3,
+   "gf": 12.0,
+   "gc": 12.0,
+   "pts": 9,
+   "forma": "WWWLL"
+  },
+  {
+   "n": "Villarreal",
+   "pj": 6,
+   "g": 3,
+   "e": 0,
+   "p": 3,
+   "gf": 13.0,
+   "gc": 16.0,
+   "pts": 9,
+   "forma": "WLLWW"
+  },
+  {
+   "n": "Bayern",
+   "pj": 6,
+   "g": 2,
+   "e": 2,
+   "p": 2,
+   "gf": 16.0,
+   "gc": 12.0,
+   "pts": 8,
+   "forma": "DDWLL"
+  },
+  {
+   "n": "Man Utd",
+   "pj": 6,
+   "g": 2,
+   "e": 2,
+   "p": 2,
+   "gf": 11.0,
+   "gc": 11.0,
+   "pts": 8,
+   "forma": "LLWDD"
+  },
+  {
+   "n": "Fenerbahce",
+   "pj": 5,
+   "g": 2,
+   "e": 2,
+   "p": 1,
+   "gf": 7.0,
+   "gc": 11.0,
+   "pts": 8,
+   "forma": "DLDWW"
+  },
+  {
+   "n": "Stuttgart",
+   "pj": 5,
+   "g": 2,
+   "e": 1,
+   "p": 2,
+   "gf": 7.0,
+   "gc": 6.0,
+   "pts": 7,
+   "forma": "WWDLL"
+  },
+  {
+   "n": "Atlético",
+   "pj": 5,
+   "g": 2,
+   "e": 1,
+   "p": 2,
+   "gf": 6.0,
+   "gc": 5.0,
+   "pts": 7,
+   "forma": "LWDLW"
+  },
+  {
+   "n": "Viking FK",
+   "pj": 6,
+   "g": 2,
+   "e": 1,
+   "p": 3,
+   "gf": 12.0,
+   "gc": 14.0,
+   "pts": 7,
+   "forma": "DLWLW"
+  },
+  {
+   "n": "Napoli",
+   "pj": 6,
+   "g": 2,
+   "e": 1,
+   "p": 3,
+   "gf": 10.0,
+   "gc": 14.0,
+   "pts": 7,
+   "forma": "LWLDW"
+  },
+  {
+   "n": "RB Leipzig",
+   "pj": 6,
+   "g": 2,
+   "e": 1,
+   "p": 3,
+   "gf": 9.0,
+   "gc": 13.0,
+   "pts": 7,
+   "forma": "WLLWD"
+  },
+  {
+   "n": "Bodo/Glimt",
+   "pj": 5,
+   "g": 2,
+   "e": 1,
+   "p": 2,
+   "gf": 5.0,
+   "gc": 9.0,
+   "pts": 7,
+   "forma": "LWLDW"
+  },
+  {
+   "n": "AS Roma",
+   "pj": 6,
+   "g": 1,
+   "e": 3,
+   "p": 2,
+   "gf": 12.0,
+   "gc": 10.0,
+   "pts": 6,
+   "forma": "LWLDD"
+  },
+  {
+   "n": "LASK Linz",
+   "pj": 5,
+   "g": 2,
+   "e": 0,
+   "p": 3,
+   "gf": 10.0,
+   "gc": 10.0,
+   "pts": 6,
+   "forma": "LLWWL"
+  },
+  {
+   "n": "FC Porto",
+   "pj": 5,
+   "g": 2,
+   "e": 0,
+   "p": 3,
+   "gf": 7.0,
+   "gc": 7.0,
+   "pts": 6,
+   "forma": "LLLWW"
+  },
+  {
+   "n": "Shakhtar",
+   "pj": 5,
+   "g": 1,
+   "e": 1,
+   "p": 3,
+   "gf": 4.0,
+   "gc": 5.0,
+   "pts": 4,
+   "forma": "DWLLL"
+  },
+  {
+   "n": "Slavia Prague",
+   "pj": 6,
+   "g": 1,
+   "e": 1,
+   "p": 4,
+   "gf": 10.0,
+   "gc": 13.0,
+   "pts": 4,
+   "forma": "LDLLW"
+  },
+  {
+   "n": "Lille",
+   "pj": 5,
+   "g": 1,
+   "e": 1,
+   "p": 3,
+   "gf": 6.0,
+   "gc": 11.0,
+   "pts": 4,
+   "forma": "LLLDW"
+  },
+  {
+   "n": "PSV",
+   "pj": 5,
+   "g": 1,
+   "e": 1,
+   "p": 3,
+   "gf": 4.0,
+   "gc": 9.0,
+   "pts": 4,
+   "forma": "DLWLL"
+  },
+  {
+   "n": "AEK Athens",
+   "pj": 6,
+   "g": 1,
+   "e": 1,
+   "p": 4,
+   "gf": 8.0,
+   "gc": 15.0,
+   "pts": 4,
+   "forma": "LLLLD"
+  },
+  {
+   "n": "Feyenoord",
+   "pj": 6,
+   "g": 1,
+   "e": 0,
+   "p": 5,
+   "gf": 6.0,
+   "gc": 15.0,
+   "pts": 3,
+   "forma": "WLLLL"
+  },
+  {
+   "n": "Sabah",
+   "pj": 6,
+   "g": 1,
+   "e": 0,
+   "p": 5,
+   "gf": 7.0,
+   "gc": 18.0,
+   "pts": 3,
+   "forma": "WLLLL"
+  },
+  {
+   "n": "Lens",
+   "pj": 5,
+   "g": 1,
+   "e": 0,
+   "p": 4,
+   "gf": 5.0,
+   "gc": 19.0,
+   "pts": 3,
+   "forma": "WLLLL"
+  },
+  {
+   "n": "S Bratislava",
+   "pj": 5,
+   "g": 0,
+   "e": 0,
+   "p": 5,
+   "gf": 1.0,
+   "gc": 19.0,
+   "pts": 0,
+   "forma": "LLLLL"
+  }
+ ],
+ "partidos": [
+  {
+   "id": "401915290",
+   "f": "2026-12-08T17:45:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "Viking FK",
+    "c": "VFK",
+    "col": "#000080",
+    "forma": "DLWLW",
+    "forma_todas": false,
+    "loc": [
+     2,
+     1,
+     0
+    ],
+    "vis": [
+     0,
+     0,
+     3
+    ],
+    "ultimo": null,
+    "descanso": 12,
+    "gf_pp": 2.0,
+    "gc_pp": 2.33,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Feyenoord",
+    "c": "FEY",
+    "col": "#ef2f24",
+    "forma": "WLLLL",
+    "forma_todas": false,
+    "loc": [
+     1,
+     0,
+     2
+    ],
+    "vis": [
+     0,
+     0,
+     3
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 1.0,
+    "gc_pp": 2.5,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.561,
+   "pD": 0.197,
+   "pA": 0.243,
+   "modelo": [
+    0.561,
+    0.197,
+    0.243
+   ],
+   "mercado": null,
+   "over": 0.745,
+   "btts": 0.708,
+   "xg": [
+    2.39,
+    1.5
+   ],
+   "marcadores": [
+    [
+     2,
+     1,
+     0.088
+    ],
+    [
+     1,
+     1,
+     0.077
+    ],
+    [
+     3,
+     1,
+     0.07
+    ]
+   ],
+   "confianza": "media",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [],
+   "combinadas": {
+    "segura": {
+     "p": 0.708,
+     "cuota": 1.41,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.903
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.708
+      }
+     ]
+    },
+    "media": {
+     "p": 0.45,
+     "cuota": 2.22,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.745
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.708
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-4.5",
+       "txt": "Menos de 4,5 tarjetas",
+       "p": 0.713
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.261,
+     "cuota": 3.84,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.8
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.745
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.708
+      },
+      {
+       "tipo": "corners",
+       "cod": "+9.5",
+       "txt": "Más de 9,5 corners",
+       "p": 0.591
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.828
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      1.12,
+      0.54
+     ],
+     "gol": 0.81,
+     "mas15": 0.494,
+     "local_marca": 0.673,
+     "visita_marca": 0.42,
+     "resultado": [
+      0.496,
+      0.324,
+      0.179
+     ],
+     "marcador": [
+      1,
+      0
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "Viking FK",
+      "v": "Feyenoord",
+      "g": [
+       3,
+       2
+      ]
+     }
+    ],
+    "mas15": 0.903,
+    "mas35": 0.544,
+    "valla_l": 0.224,
+    "valla_v": 0.092,
+    "corners": {
+     "l": 4.6,
+     "v": 6.0,
+     "total": 10.6,
+     "lineas": {
+      "7.5": 0.793,
+      "8.5": 0.698,
+      "9.5": 0.591,
+      "10.5": 0.482,
+      "11.5": 0.379
+     }
+    },
+    "remates": {
+     "l": 16.2,
+     "v": 15.8
+    },
+    "al_arco": {
+     "l": 6.3,
+     "v": 4.7
+    },
+    "tarjetas": {
+     "l": 1.6,
+     "v": 1.9,
+     "total": 3.5,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.632,
+      "3.5": 0.444,
+      "4.5": 0.287,
+      "5.5": 0.172
+     }
+    },
+    "faltas": {
+     "l": 12.1,
+     "v": 11.0
+    }
+   },
+   "score": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": "401915372",
+   "f": "2026-12-08T17:45:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "Villarreal",
+    "c": "VIL",
+    "col": "#ffff00",
+    "forma": "WLLWW",
+    "forma_todas": false,
+    "loc": [
+     2,
+     0,
+     1
+    ],
+    "vis": [
+     1,
+     0,
+     2
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 2.17,
+    "gc_pp": 2.67,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Sabah",
+    "c": "SAB",
+    "col": "#000000",
+    "forma": "WLLLL",
+    "forma_todas": false,
+    "loc": [
+     1,
+     0,
+     2
+    ],
+    "vis": [
+     0,
+     0,
+     3
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 1.17,
+    "gc_pp": 3.0,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.637,
+   "pD": 0.167,
+   "pA": 0.196,
+   "modelo": [
+    0.637,
+    0.167,
+    0.196
+   ],
+   "mercado": null,
+   "over": 0.823,
+   "btts": 0.745,
+   "xg": [
+    2.94,
+    1.53
+   ],
+   "marcadores": [
+    [
+     2,
+     1,
+     0.076
+    ],
+    [
+     3,
+     1,
+     0.074
+    ],
+    [
+     2,
+     2,
+     0.058
+    ]
+   ],
+   "confianza": "alta",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [],
+   "combinadas": {
+    "segura": {
+     "p": 0.691,
+     "cuota": 1.45,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.823
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.745
+      }
+     ]
+    },
+    "media": {
+     "p": 0.461,
+     "cuota": 2.17,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.835
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.823
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.745
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.776
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.255,
+     "cuota": 3.92,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "1",
+       "txt": "Gana Villarreal",
+       "p": 0.66
+      },
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.652
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.745
+      },
+      {
+       "tipo": "corners",
+       "cod": "+7.5",
+       "txt": "Más de 7,5 corners",
+       "p": 0.859
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.776
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      1.3,
+      0.64
+     ],
+     "gol": 0.855,
+     "mas15": 0.575,
+     "local_marca": 0.727,
+     "visita_marca": 0.47,
+     "resultado": [
+      0.527,
+      0.291,
+      0.182
+     ],
+     "marcador": [
+      1,
+      0
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "Villarreal",
+      "v": "Sabah",
+      "g": [
+       4,
+       2
+      ]
+     }
+    ],
+    "mas15": 0.94,
+    "mas35": 0.652,
+    "valla_l": 0.216,
+    "valla_v": 0.053,
+    "corners": {
+     "l": 6.2,
+     "v": 5.4,
+     "total": 11.6,
+     "lineas": {
+      "7.5": 0.861,
+      "8.5": 0.784,
+      "9.5": 0.692,
+      "10.5": 0.59,
+      "11.5": 0.487
+     }
+    },
+    "remates": {
+     "l": 21.6,
+     "v": 13.1
+    },
+    "al_arco": {
+     "l": 9.1,
+     "v": 4.2
+    },
+    "tarjetas": {
+     "l": 2.1,
+     "v": 1.9,
+     "total": 3.9,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.702,
+      "3.5": 0.523,
+      "4.5": 0.359,
+      "5.5": 0.229
+     }
+    },
+    "faltas": {
+     "l": 11.2,
+     "v": 11.5
+    }
+   },
+   "score": [
+    4,
+    2
+   ]
+  },
+  {
+   "id": "401915289",
+   "f": "2026-12-08T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "AEK Athens",
+    "c": "AEK",
+    "col": "#ffff00",
+    "forma": "LLLLD",
+    "forma_todas": false,
+    "loc": [
+     1,
+     1,
+     1
+    ],
+    "vis": [
+     0,
+     0,
+     3
+    ],
+    "ultimo": null,
+    "descanso": 14,
+    "gf_pp": 1.33,
+    "gc_pp": 2.5,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Galatasaray",
+    "c": "GAL",
+    "col": "#aa0031",
+    "forma": "LWWWD",
+    "forma_todas": false,
+    "loc": [
+     2,
+     0,
+     1
+    ],
+    "vis": [
+     1,
+     1,
+     1
+    ],
+    "ultimo": null,
+    "descanso": 14,
+    "gf_pp": 2.0,
+    "gc_pp": 2.0,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.393,
+   "pD": 0.211,
+   "pA": 0.397,
+   "modelo": [
+    0.393,
+    0.211,
+    0.397
+   ],
+   "mercado": null,
+   "over": 0.753,
+   "btts": 0.744,
+   "xg": [
+    1.92,
+    2.02
+   ],
+   "marcadores": [
+    [
+     1,
+     1,
+     0.079
+    ],
+    [
+     1,
+     2,
+     0.076
+    ],
+    [
+     2,
+     2,
+     0.073
+    ]
+   ],
+   "confianza": "baja",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [],
+   "combinadas": {
+    "segura": {
+     "p": 0.664,
+     "cuota": 1.51,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.753
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.744
+      }
+     ]
+    },
+    "media": {
+     "p": 0.46,
+     "cuota": 2.18,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.554
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.744
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.891
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.254,
+     "cuota": 3.94,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "X2",
+       "txt": "Galatasaray gana o empata",
+       "p": 0.627
+      },
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.554
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.744
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 tarjetas",
+       "p": 0.781
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.88,
+      1.06
+     ],
+     "gol": 0.855,
+     "mas15": 0.576,
+     "local_marca": 0.584,
+     "visita_marca": 0.652,
+     "resultado": [
+      0.296,
+      0.313,
+      0.391
+     ],
+     "marcador": [
+      0,
+      1
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "AEK Athens",
+      "v": "Galatasaray",
+      "g": [
+       3,
+       3
+      ]
+     }
+    ],
+    "mas15": 0.908,
+    "mas35": 0.554,
+    "valla_l": 0.133,
+    "valla_v": 0.147,
+    "corners": {
+     "l": 3.0,
+     "v": 4.1,
+     "total": 7.2,
+     "lineas": {
+      "7.5": 0.424,
+      "8.5": 0.307,
+      "9.5": 0.212,
+      "10.5": 0.139,
+      "11.5": 0.088
+     }
+    },
+    "remates": {
+     "l": 12.7,
+     "v": 13.1
+    },
+    "al_arco": {
+     "l": 4.6,
+     "v": 3.8
+    },
+    "tarjetas": {
+     "l": 2.9,
+     "v": 2.9,
+     "total": 5.8,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.894,
+      "3.5": 0.786,
+      "4.5": 0.65,
+      "5.5": 0.506
+     }
+    },
+    "faltas": {
+     "l": 11.3,
+     "v": 14.0
+    }
+   },
+   "score": [
+    3,
+    3
+   ]
+  },
+  {
+   "id": "401915288",
+   "f": "2026-12-08T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "AS Roma",
+    "c": "ROMA",
+    "col": "#990a2c",
+    "forma": "LWLDD",
+    "forma_todas": false,
+    "loc": [
+     1,
+     1,
+     1
+    ],
+    "vis": [
+     0,
+     2,
+     1
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 2.0,
+    "gc_pp": 1.67,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Sporting",
+    "c": "SCP",
+    "col": "#008127",
+    "forma": "WLWDD",
+    "forma_todas": false,
+    "loc": [
+     1,
+     1,
+     1
+    ],
+    "vis": [
+     2,
+     1,
+     0
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 1.67,
+    "gc_pp": 1.0,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.463,
+   "pD": 0.243,
+   "pA": 0.294,
+   "modelo": [
+    0.463,
+    0.243,
+    0.294
+   ],
+   "mercado": null,
+   "over": 0.557,
+   "btts": 0.586,
+   "xg": [
+    1.64,
+    1.27
+   ],
+   "marcadores": [
+    [
+     1,
+     1,
+     0.119
+    ],
+    [
+     2,
+     1,
+     0.093
+    ],
+    [
+     1,
+     0,
+     0.084
+    ]
+   ],
+   "confianza": "media",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [],
+   "combinadas": {
+    "segura": {
+     "p": 0.665,
+     "cuota": 1.5,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.746
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.891
+      }
+     ]
+    },
+    "media": {
+     "p": 0.467,
+     "cuota": 2.14,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.557
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.586
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.253,
+     "cuota": 3.96,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.746
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.557
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.586
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+4.5",
+       "txt": "Más de 4,5 tarjetas",
+       "p": 0.644
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.86,
+      0.51
+     ],
+     "gol": 0.745,
+     "mas15": 0.397,
+     "local_marca": 0.577,
+     "visita_marca": 0.397,
+     "resultado": [
+      0.417,
+      0.379,
+      0.204
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "AS Roma",
+      "v": "Sporting",
+      "g": [
+       0,
+       0
+      ]
+     }
+    ],
+    "mas15": 0.793,
+    "mas35": 0.334,
+    "valla_l": 0.281,
+    "valla_v": 0.193,
+    "corners": {
+     "l": 4.9,
+     "v": 3.0,
+     "total": 7.9,
+     "lineas": {
+      "7.5": 0.512,
+      "8.5": 0.39,
+      "9.5": 0.283,
+      "10.5": 0.196,
+      "11.5": 0.13
+     }
+    },
+    "remates": {
+     "l": 13.7,
+     "v": 10.1
+    },
+    "al_arco": {
+     "l": 4.9,
+     "v": 3.7
+    },
+    "tarjetas": {
+     "l": 2.8,
+     "v": 3.1,
+     "total": 5.8,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.893,
+      "3.5": 0.785,
+      "4.5": 0.649,
+      "5.5": 0.504
+     }
+    },
+    "faltas": {
+     "l": 16.6,
+     "v": 12.8
+    }
+   },
+   "score": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "401915286",
+   "f": "2026-12-08T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "Aston Villa",
+    "c": "AVL",
+    "col": "#660e36",
+    "forma": "WWLLD",
+    "forma_todas": false,
+    "loc": [
+     2,
+     1,
+     0
+    ],
+    "vis": [
+     1,
+     0,
+     2
+    ],
+    "ultimo": null,
+    "descanso": 14,
+    "gf_pp": 2.17,
+    "gc_pp": 1.33,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "PSG",
+    "c": "PSG",
+    "col": "#011F68",
+    "forma": "WWWDD",
+    "forma_todas": false,
+    "loc": [
+     2,
+     1,
+     0
+    ],
+    "vis": [
+     2,
+     1,
+     0
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 3.83,
+    "gc_pp": 1.33,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.382,
+   "pD": 0.219,
+   "pA": 0.4,
+   "modelo": [
+    0.382,
+    0.219,
+    0.4
+   ],
+   "mercado": null,
+   "over": 0.708,
+   "btts": 0.709,
+   "xg": [
+    1.76,
+    1.9
+   ],
+   "marcadores": [
+    [
+     1,
+     1,
+     0.09
+    ],
+    [
+     1,
+     2,
+     0.082
+    ],
+    [
+     2,
+     1,
+     0.076
+    ]
+   ],
+   "confianza": "baja",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [
+    {
+     "titulo": "Unai Emery 'confused' by Aston Villa's form after matching European champs PSG",
+     "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league",
+     "hace_h": 2
+    },
+    {
+     "titulo": "PSG stun Aston Villa with late Pacho goal to rescue draw",
+     "url": "",
+     "hace_h": 4
+    },
+    {
+     "titulo": "Luis Enrique ahead of Aston Villa Champions League clash: 'Pity' to lose Ibrahim Mbaye",
+     "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
+     "hace_h": 32
+    },
+    {
+     "titulo": "Unai Emery 'confused' by Aston Villa's form after matching European champs PSG",
+     "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league",
+     "hace_h": 2
+    },
+    {
+     "titulo": "PSG stun Aston Villa with late Pacho goal to rescue draw",
+     "url": "",
+     "hace_h": 4
+    },
+    {
+     "titulo": "Drawbacks for every Champions League favorite: From Arsenal to Barcelona and PSG",
+     "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern",
+     "hace_h": 17
+    }
+   ],
+   "combinadas": {
+    "segura": {
+     "p": 0.709,
+     "cuota": 1.41,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.885
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.709
+      }
+     ]
+    },
+    "media": {
+     "p": 0.459,
+     "cuota": 2.18,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.775
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.708
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.709
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.894
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.254,
+     "cuota": 3.93,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.775
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.708
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.709
+      },
+      {
+       "tipo": "corners",
+       "cod": "+8.5",
+       "txt": "Más de 8,5 corners",
+       "p": 0.741
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-3.5",
+       "txt": "Menos de 3,5 tarjetas",
+       "p": 0.668
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      1.06,
+      0.94
+     ],
+     "gol": 0.865,
+     "mas15": 0.595,
+     "local_marca": 0.653,
+     "visita_marca": 0.611,
+     "resultado": [
+      0.376,
+      0.308,
+      0.316
+     ],
+     "marcador": [
+      1,
+      0
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "Aston Villa",
+      "v": "PSG",
+      "g": [
+       1,
+       1
+      ]
+     }
+    ],
+    "mas15": 0.885,
+    "mas35": 0.498,
+    "valla_l": 0.15,
+    "valla_v": 0.171,
+    "corners": {
+     "l": 6.5,
+     "v": 4.6,
+     "total": 11.1,
+     "lineas": {
+      "7.5": 0.827,
+      "8.5": 0.739,
+      "9.5": 0.639,
+      "10.5": 0.533,
+      "11.5": 0.428
+     }
+    },
+    "remates": {
+     "l": 18.4,
+     "v": 15.4
+    },
+    "al_arco": {
+     "l": 6.4,
+     "v": 6.1
+    },
+    "tarjetas": {
+     "l": 1.8,
+     "v": 1.1,
+     "total": 2.9,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.516,
+      "3.5": 0.329,
+      "4.5": 0.192,
+      "5.5": 0.105
+     }
+    },
+    "faltas": {
+     "l": 11.2,
+     "v": 10.1
+    }
+   },
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "401915285",
+   "f": "2026-12-08T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "Barcelona",
+    "c": "BAR",
+    "col": "#990000",
+    "forma": "WLWWW",
+    "forma_todas": false,
+    "loc": [
+     3,
+     0,
+     0
+    ],
+    "vis": [
+     2,
+     0,
+     1
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 3.33,
+    "gc_pp": 1.33,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Man City",
+    "c": "MNC",
+    "col": "#99c5ea",
+    "forma": "LWWDL",
+    "forma_todas": false,
+    "loc": [
+     1,
+     1,
+     1
+    ],
+    "vis": [
+     2,
+     0,
+     1
+    ],
+    "ultimo": null,
+    "descanso": 14,
+    "gf_pp": 2.5,
+    "gc_pp": 1.83,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.625,
+   "pD": 0.172,
+   "pA": 0.203,
+   "modelo": [
+    0.625,
+    0.172,
+    0.203
+   ],
+   "mercado": null,
+   "over": 0.813,
+   "btts": 0.742,
+   "xg": [
+    2.85,
+    1.53
+   ],
+   "marcadores": [
+    [
+     2,
+     1,
+     0.078
+    ],
+    [
+     3,
+     1,
+     0.074
+    ],
+    [
+     2,
+     2,
+     0.06
+    ]
+   ],
+   "confianza": "alta",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [
+    {
+     "titulo": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
+     "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
+     "hace_h": 2
+    },
+    {
+     "titulo": "Enzo Maresca: Elliot Anderson's early sub vs. Barcelona due to red card fears",
+     "url": "https://www.espn.com/soccer/story/_/id/50726039/enzo-maresca-elliot-anderson-man-city-barcelona",
+     "hace_h": 2
+    },
+    {
+     "titulo": "Leboeuf's advice on how to 'cope' with defending against Raphinha",
+     "url": "https://www.espn.com/video/clip/_/id/50726011/leboeuf-advice-how-cope-defending-raphinha",
+     "hace_h": 3
+    },
+    {
+     "titulo": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
+     "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
+     "hace_h": 2
+    },
+    {
+     "titulo": "Rodri calls Barça win over former team Man City 'special' and 'emotional'",
+     "url": "https://www.espn.com/soccer/story/_/id/50726043/rodri-barcelona-manchester-city-champions-league",
+     "hace_h": 2
+    },
+    {
+     "titulo": "Enzo Maresca: Elliot Anderson's early sub vs. Barcelona due to red card fears",
+     "url": "https://www.espn.com/soccer/story/_/id/50726039/enzo-maresca-elliot-anderson-man-city-barcelona",
+     "hace_h": 2
+    }
+   ],
+   "combinadas": {
+    "segura": {
+     "p": 0.685,
+     "cuota": 1.46,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.813
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.742
+      }
+     ]
+    },
+    "media": {
+     "p": 0.466,
+     "cuota": 2.14,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "1X",
+       "txt": "Barcelona gana o empata",
+       "p": 0.817
+      },
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.638
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.742
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.259,
+     "cuota": 3.87,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "1",
+       "txt": "Gana Barcelona",
+       "p": 0.647
+      },
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.638
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.742
+      },
+      {
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.744
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.944
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.92,
+      0.46
+     ],
+     "gol": 0.748,
+     "mas15": 0.4,
+     "local_marca": 0.6,
+     "visita_marca": 0.369,
+     "resultado": [
+      0.451,
+      0.37,
+      0.178
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "Barcelona",
+      "v": "Man City",
+      "g": [
+       2,
+       1
+      ]
+     }
+    ],
+    "mas15": 0.936,
+    "mas35": 0.638,
+    "valla_l": 0.216,
+    "valla_v": 0.058,
+    "corners": {
+     "l": 4.0,
+     "v": 4.5,
+     "total": 8.5,
+     "lineas": {
+      "7.5": 0.593,
+      "8.5": 0.471,
+      "9.5": 0.357,
+      "10.5": 0.259,
+      "11.5": 0.18
+     }
+    },
+    "remates": {
+     "l": 17.2,
+     "v": 11.2
+    },
+    "al_arco": {
+     "l": 7.7,
+     "v": 5.7
+    },
+    "tarjetas": {
+     "l": 0.6,
+     "v": 1.7,
+     "total": 2.3,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.393,
+      "3.5": 0.224,
+      "4.5": 0.117,
+      "5.5": 0.057
+     }
+    },
+    "faltas": {
+     "l": 11.5,
+     "v": 11.9
+    }
+   },
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": "401915284",
+   "f": "2026-12-08T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "Bayern",
+    "c": "MUN",
+    "col": "#dc052d",
+    "forma": "DDWLL",
+    "forma_todas": false,
+    "loc": [
+     1,
+     1,
+     1
+    ],
+    "vis": [
+     1,
+     1,
+     1
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 2.67,
+    "gc_pp": 2.0,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Slavia Prague",
+    "c": "SLP",
+    "col": "#dc1f26",
+    "forma": "LDLLW",
+    "forma_todas": false,
+    "loc": [
+     0,
+     0,
+     3
+    ],
+    "vis": [
+     1,
+     1,
+     1
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 1.67,
+    "gc_pp": 2.17,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.59,
+   "pD": 0.177,
+   "pA": 0.233,
+   "modelo": [
+    0.59,
+    0.177,
+    0.233
+   ],
+   "mercado": null,
+   "over": 0.832,
+   "btts": 0.776,
+   "xg": [
+    2.83,
+    1.72
+   ],
+   "marcadores": [
+    [
+     2,
+     1,
+     0.073
+    ],
+    [
+     3,
+     1,
+     0.069
+    ],
+    [
+     2,
+     2,
+     0.063
+    ]
+   ],
+   "confianza": "media",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [
+    {
+     "titulo": "Bayern humiliated 5-3 by Slavia Prague as historic UCL marks crumble",
+     "url": "https://www.espn.com/soccer/story/_/id/50726016/bayern-munich-humiliated-home-champions-league-historic",
+     "hace_h": 1
+    },
+    {
+     "titulo": "Champions League recap: Barça defeat Man City, Bayern fall at home to Slavia",
+     "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
+     "hace_h": 3
+    },
+    {
+     "titulo": "Bayern allow five goals at home in UCL for first time in stunning loss to Slavia",
+     "url": "",
+     "hace_h": 3
+    },
+    {
+     "titulo": "Bayern humiliated 5-3 by Slavia Prague as historic UCL marks crumble",
+     "url": "https://www.espn.com/soccer/story/_/id/50726016/bayern-munich-humiliated-home-champions-league-historic",
+     "hace_h": 1
+    },
+    {
+     "titulo": "Champions League recap: Barça defeat Man City, Bayern fall at home to Slavia",
+     "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
+     "hace_h": 3
+    },
+    {
+     "titulo": "Bayern allow five goals at home in UCL for first time in stunning loss to Slavia",
+     "url": "",
+     "hace_h": 3
+    }
+   ],
+   "combinadas": {
+    "segura": {
+     "p": 0.658,
+     "cuota": 1.52,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.832
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.776
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.913
+      }
+     ]
+    },
+    "media": {
+     "p": 0.452,
+     "cuota": 2.21,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.823
+      },
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.666
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.776
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.913
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.254,
+     "cuota": 3.93,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.823
+      },
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.666
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.776
+      },
+      {
+       "tipo": "corners",
+       "cod": "+10.5",
+       "txt": "Más de 10,5 corners",
+       "p": 0.616
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-4.5",
+       "txt": "Menos de 4,5 tarjetas",
+       "p": 0.834
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.85,
+      0.69
+     ],
+     "gol": 0.785,
+     "mas15": 0.454,
+     "local_marca": 0.572,
+     "visita_marca": 0.497,
+     "resultado": [
+      0.366,
+      0.36,
+      0.273
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "Bayern",
+      "v": "Slavia Prague",
+      "g": [
+       3,
+       5
+      ]
+     }
+    ],
+    "mas15": 0.944,
+    "mas35": 0.666,
+    "valla_l": 0.178,
+    "valla_v": 0.059,
+    "corners": {
+     "l": 7.4,
+     "v": 4.5,
+     "total": 11.9,
+     "lineas": {
+      "7.5": 0.873,
+      "8.5": 0.801,
+      "9.5": 0.712,
+      "10.5": 0.613,
+      "11.5": 0.51
+     }
+    },
+    "remates": {
+     "l": 20.6,
+     "v": 10.2
+    },
+    "al_arco": {
+     "l": 8.3,
+     "v": 3.5
+    },
+    "tarjetas": {
+     "l": 1.3,
+     "v": 1.4,
+     "total": 2.7,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.482,
+      "3.5": 0.298,
+      "4.5": 0.169,
+      "5.5": 0.089
+     }
+    },
+    "faltas": {
+     "l": 8.7,
+     "v": 8.6
+    }
+   },
+   "score": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "401915371",
+   "f": "2026-12-08T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "Man Utd",
+    "c": "MAN",
+    "col": "#da020e",
+    "forma": "LLWDD",
+    "forma_todas": false,
+    "loc": [
+     2,
+     1,
+     0
+    ],
+    "vis": [
+     0,
+     1,
+     2
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 1.83,
+    "gc_pp": 1.83,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "RB Leipzig",
+    "c": "RBL",
+    "col": "#ffffff",
+    "forma": "WLLWD",
+    "forma_todas": false,
+    "loc": [
+     2,
+     0,
+     1
+    ],
+    "vis": [
+     0,
+     1,
+     2
+    ],
+    "ultimo": null,
+    "descanso": 14,
+    "gf_pp": 1.5,
+    "gc_pp": 2.17,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.525,
+   "pD": 0.213,
+   "pA": 0.262,
+   "modelo": [
+    0.525,
+    0.213,
+    0.262
+   ],
+   "mercado": null,
+   "over": 0.684,
+   "btts": 0.67,
+   "xg": [
+    2.11,
+    1.42
+   ],
+   "marcadores": [
+    [
+     2,
+     1,
+     0.093
+    ],
+    [
+     1,
+     1,
+     0.092
+    ],
+    [
+     2,
+     2,
+     0.066
+    ]
+   ],
+   "confianza": "media",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [
+    {
+     "titulo": "For Manchester United, Premier League survival trumps European nights",
+     "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
+     "hace_h": 2
+    },
+    {
+     "titulo": "Pochettino: Man United draw vs. RB Leipzig 'very positive given the circumstances'",
+     "url": "https://www.espn.com/video/clip/_/id/50726144/man-united-draw-vs-rb-leipzig-very-positive-given-circumstances",
+     "hace_h": 2
+    },
+    {
+     "titulo": "Man United arrive early for RB Leipzig match in response to fan protests",
+     "url": "https://www.espn.com/soccer/story/_/id/50724003/man-united-rb-leipzig-champions-league-fan-protests-delay",
+     "hace_h": 1
+    },
+    {
+     "titulo": "Pochettino: Man United draw vs. RB Leipzig 'very positive given the circumstances'",
+     "url": "https://www.espn.com/video/clip/_/id/50726144/man-united-draw-vs-rb-leipzig-very-positive-given-circumstances",
+     "hace_h": 2
+    },
+    {
+     "titulo": "Man United arrive early for RB Leipzig match in response to fan protests",
+     "url": "https://www.espn.com/soccer/story/_/id/50724003/man-united-rb-leipzig-champions-league-fan-protests-delay",
+     "hace_h": 1
+    },
+    {
+     "titulo": "Man United's leaky defense strikes again in home draw with Leipzig",
+     "url": "",
+     "hace_h": 4
+    }
+   ],
+   "combinadas": {
+    "segura": {
+     "p": 0.67,
+     "cuota": 1.49,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.871
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.67
+      }
+     ]
+    },
+    "media": {
+     "p": 0.485,
+     "cuota": 2.06,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.782
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.684
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.67
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.251,
+     "cuota": 3.99,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.782
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.684
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.67
+      },
+      {
+       "tipo": "corners",
+       "cod": "-8.5",
+       "txt": "Menos de 8,5 corners",
+       "p": 0.63
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.82
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.79,
+      0.43
+     ],
+     "gol": 0.703,
+     "mas15": 0.343,
+     "local_marca": 0.546,
+     "visita_marca": 0.346,
+     "resultado": [
+      0.412,
+      0.405,
+      0.183
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "Man Utd",
+      "v": "RB Leipzig",
+      "g": [
+       1,
+       1
+      ]
+     }
+    ],
+    "mas15": 0.871,
+    "mas35": 0.468,
+    "valla_l": 0.242,
+    "valla_v": 0.122,
+    "corners": {
+     "l": 4.5,
+     "v": 3.2,
+     "total": 7.7,
+     "lineas": {
+      "7.5": 0.496,
+      "8.5": 0.374,
+      "9.5": 0.269,
+      "10.5": 0.185,
+      "11.5": 0.121
+     }
+    },
+    "remates": {
+     "l": 12.6,
+     "v": 13.8
+    },
+    "al_arco": {
+     "l": 6.1,
+     "v": 4.9
+    },
+    "tarjetas": {
+     "l": 2.3,
+     "v": 2.6,
+     "total": 4.9,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.815,
+      "3.5": 0.668,
+      "4.5": 0.508,
+      "5.5": 0.361
+     }
+    },
+    "faltas": {
+     "l": 12.4,
+     "v": 15.3
+    }
+   },
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": "401915287",
+   "f": "2026-12-08T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "final",
+   "l": {
+    "n": "Napoli",
+    "c": "NAP",
+    "col": "#0677d2",
+    "forma": "LWLDW",
+    "forma_todas": false,
+    "loc": [
+     2,
+     0,
+     1
+    ],
+    "vis": [
+     0,
+     1,
+     2
+    ],
+    "ultimo": null,
+    "descanso": 14,
+    "gf_pp": 1.67,
+    "gc_pp": 2.33,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Club Brugge",
+    "c": "BRU",
+    "col": "#0081ff",
+    "forma": "WWWLL",
+    "forma_todas": false,
+    "loc": [
+     1,
+     0,
+     2
+    ],
+    "vis": [
+     2,
+     0,
+     1
+    ],
+    "ultimo": null,
+    "descanso": 13,
+    "gf_pp": 2.0,
+    "gc_pp": 2.0,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.468,
+   "pD": 0.208,
+   "pA": 0.324,
+   "modelo": [
+    0.468,
+    0.208,
+    0.324
+   ],
+   "mercado": null,
+   "over": 0.754,
+   "btts": 0.741,
+   "xg": [
+    2.15,
+    1.8
+   ],
+   "marcadores": [
+    [
+     2,
+     1,
+     0.08
+    ],
+    [
+     1,
+     1,
+     0.078
+    ],
+    [
+     2,
+     2,
+     0.072
+    ]
+   ],
+   "confianza": "media",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [
+    {
+     "titulo": "Højlund appears to shush manager Allegri after scoring in Napoli win",
+     "url": "https://www.espn.com/soccer/story/_/id/50725514/hojlund-shush-allegri-napoli-win",
+     "hace_h": 3
+    },
+    {
+     "titulo": "Højlund appears to shush manager Allegri after scoring in Napoli win",
+     "url": "https://www.espn.com/soccer/story/_/id/50725514/hojlund-shush-allegri-napoli-win",
+     "hace_h": 3
+    }
+   ],
+   "combinadas": {
+    "segura": {
+     "p": 0.663,
+     "cuota": 1.51,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.754
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.741
+      }
+     ]
+    },
+    "media": {
+     "p": 0.452,
+     "cuota": 2.21,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.754
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.741
+      },
+      {
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.682
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.25,
+     "cuota": 4.0,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.557
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.741
+      },
+      {
+       "tipo": "corners",
+       "cod": "+7.5",
+       "txt": "Más de 7,5 corners",
+       "p": 0.657
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.739
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      1.0,
+      0.74
+     ],
+     "gol": 0.823,
+     "mas15": 0.517,
+     "local_marca": 0.63,
+     "visita_marca": 0.522,
+     "resultado": [
+      0.405,
+      0.332,
+      0.263
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [
+     {
+      "fecha": "2026-12-08",
+      "l": "Napoli",
+      "v": "Club Brugge",
+      "g": [
+       2,
+       1
+      ]
+     }
+    ],
+    "mas15": 0.908,
+    "mas35": 0.557,
+    "valla_l": 0.166,
+    "valla_v": 0.116,
+    "corners": {
+     "l": 3.9,
+     "v": 5.2,
+     "total": 9.1,
+     "lineas": {
+      "7.5": 0.659,
+      "8.5": 0.541,
+      "9.5": 0.426,
+      "10.5": 0.321,
+      "11.5": 0.232
+     }
+    },
+    "remates": {
+     "l": 18.1,
+     "v": 16.1
+    },
+    "al_arco": {
+     "l": 7.4,
+     "v": 6.0
+    },
+    "tarjetas": {
+     "l": 2.1,
+     "v": 2.2,
+     "total": 4.2,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.744,
+      "3.5": 0.573,
+      "4.5": 0.408,
+      "5.5": 0.27
+     }
+    },
+    "faltas": {
+     "l": 9.7,
+     "v": 8.8
+    }
+   },
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": "401915283",
+   "f": "2026-12-09T17:45:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "pendiente",
+   "l": {
+    "n": "Betis",
+    "c": "BET",
+    "col": "#288A00",
+    "forma": "DWLWW",
+    "forma_todas": true,
+    "loc": [
+     2,
+     0,
+     0
+    ],
+    "vis": [
+     2,
+     0,
+     1
+    ],
+    "ultimo": {
+     "rival": "Atlético Madrid",
+     "gf": 6,
+     "gc": 5,
+     "local": false,
+     "r": "W",
+     "fecha": "2026-12-06T20:00:00+00:00",
+     "liga": "Spanish LALIGA"
+    },
+    "descanso": 2,
+    "gf_pp": 2.0,
+    "gc_pp": 1.2,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Como",
+    "c": "COMO",
+    "col": "#4169E1",
+    "forma": "WWWLL",
+    "forma_todas": true,
+    "loc": [
+     3,
+     0,
+     0
+    ],
+    "vis": [
+     1,
+     0,
+     1
+    ],
+    "ultimo": {
+     "rival": "Monza",
+     "gf": 0,
+     "gc": 2,
+     "local": false,
+     "r": "L",
+     "fecha": "2026-12-05T14:00:00+00:00",
+     "liga": "Italian Serie A"
+    },
+    "descanso": 4,
+    "gf_pp": 4.0,
+    "gc_pp": 1.2,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.369,
+   "pD": 0.228,
+   "pA": 0.403,
+   "modelo": [
+    0.357,
+    0.209,
+    0.434
+   ],
+   "mercado": [
+    0.38,
+    0.247,
+    0.373
+   ],
+   "over": 0.75,
+   "btts": 0.738,
+   "xg": [
+    1.8,
+    2.12
+   ],
+   "marcadores": [
+    [
+     1,
+     2,
+     0.08
+    ],
+    [
+     1,
+     1,
+     0.079
+    ],
+    [
+     2,
+     2,
+     0.072
+    ]
+   ],
+   "confianza": "baja",
+   "cautela": 0.15,
+   "claves": [
+    "Betis jugó hace solo 2 día(s): posible cansancio o rotaciones."
+   ],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [],
+   "combinadas": {
+    "segura": {
+     "p": 0.659,
+     "cuota": 1.52,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.75
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.738
+      }
+     ]
+    },
+    "media": {
+     "p": 0.463,
+     "cuota": 2.16,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.551
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.738
+      },
+      {
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.907
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.252,
+     "cuota": 3.97,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.785
+      },
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.551
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.738
+      },
+      {
+       "tipo": "corners",
+       "cod": "-8.5",
+       "txt": "Menos de 8,5 corners",
+       "p": 0.77
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.82
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.54,
+      0.76
+     ],
+     "gol": 0.729,
+     "mas15": 0.375,
+     "local_marca": 0.417,
+     "visita_marca": 0.535,
+     "resultado": [
+      0.233,
+      0.395,
+      0.371
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [],
+    "mas15": 0.906,
+    "mas35": 0.551,
+    "valla_l": 0.12,
+    "valla_v": 0.165,
+    "corners": {
+     "l": 4.5,
+     "v": 2.0,
+     "total": 6.5,
+     "lineas": {
+      "7.5": 0.339,
+      "8.5": 0.233,
+      "9.5": 0.152,
+      "10.5": 0.095,
+      "11.5": 0.056
+     }
+    },
+    "remates": {
+     "l": 16.1,
+     "v": 11.1
+    },
+    "al_arco": {
+     "l": 5.5,
+     "v": 4.4
+    },
+    "tarjetas": {
+     "l": 2.4,
+     "v": 2.5,
+     "total": 4.9,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.818,
+      "3.5": 0.672,
+      "4.5": 0.513,
+      "5.5": 0.365
+     }
+    },
+    "faltas": {
+     "l": 12.1,
+     "v": 13.5
+    }
+   },
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "401915282",
+   "f": "2026-12-09T17:45:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "pendiente",
+   "l": {
+    "n": "S Bratislava",
+    "c": "SLB",
+    "col": "#81c0ff",
+    "forma": "LLLLL",
+    "forma_todas": true,
+    "loc": [
+     0,
+     0,
+     2
+    ],
+    "vis": [
+     0,
+     0,
+     3
+    ],
+    "ultimo": {
+     "rival": "Real Betis",
+     "gf": 0,
+     "gc": 2,
+     "local": true,
+     "r": "L",
+     "fecha": "2026-11-24T20:00:00+00:00",
+     "liga": "UEFA Champions League"
+    },
+    "descanso": 14,
+    "gf_pp": 0.2,
+    "gc_pp": 3.8,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Shakhtar",
+    "c": "SHK",
+    "col": "#ff5900",
+    "forma": "WWLLL",
+    "forma_todas": true,
+    "loc": [
+     1,
+     0,
+     2
+    ],
+    "vis": [
+     0,
+     1,
+     1
+    ],
+    "ultimo": {
+     "rival": "Fenerbahce",
+     "gf": 0,
+     "gc": 1,
+     "local": true,
+     "r": "L",
+     "fecha": "2026-11-25T20:00:00+00:00",
+     "liga": "UEFA Champions League"
+    },
+    "descanso": 13,
+    "gf_pp": 0.8,
+    "gc_pp": 1.0,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.231,
+   "pD": 0.239,
+   "pA": 0.53,
+   "modelo": [
+    0.271,
+    0.251,
+    0.478
+   ],
+   "mercado": [
+    0.191,
+    0.228,
+    0.581
+   ],
+   "over": 0.477,
+   "btts": 0.507,
+   "xg": [
+    0.99,
+    1.59
+   ],
+   "marcadores": [
+    [
+     1,
+     1,
+     0.125
+    ],
+    [
+     0,
+     1,
+     0.114
+    ],
+    [
+     0,
+     2,
+     0.096
+    ]
+   ],
+   "confianza": "media",
+   "cautela": 0.15,
+   "claves": [
+    "S Bratislava suma 0 de 15 puntos en sus últimos 5 partidos (todas las competiciones)."
+   ],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [],
+   "combinadas": {
+    "segura": {
+     "p": 0.67,
+     "cuota": 1.49,
+     "patas": [
+      {
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.81
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.828
+      }
+     ]
+    },
+    "media": {
+     "p": 0.458,
+     "cuota": 2.18,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.737
+      },
+      {
+       "tipo": "goles",
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.735
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.828
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.253,
+     "cuota": 3.94,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.737
+      },
+      {
+       "tipo": "goles",
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.735
+      },
+      {
+       "tipo": "corners",
+       "cod": "-9.5",
+       "txt": "Menos de 9,5 corners",
+       "p": 0.724
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.632
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.33,
+      0.7
+     ],
+     "gol": 0.644,
+     "mas15": 0.277,
+     "local_marca": 0.284,
+     "visita_marca": 0.503,
+     "resultado": [
+      0.157,
+      0.444,
+      0.399
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [],
+    "mas15": 0.735,
+    "mas35": 0.26,
+    "valla_l": 0.204,
+    "valla_v": 0.371,
+    "corners": {
+     "l": 2.3,
+     "v": 5.4,
+     "total": 7.8,
+     "lineas": {
+      "7.5": 0.503,
+      "8.5": 0.381,
+      "9.5": 0.275,
+      "10.5": 0.19,
+      "11.5": 0.125
+     }
+    },
+    "remates": {
+     "l": 10.8,
+     "v": 15.6
+    },
+    "al_arco": {
+     "l": 3.1,
+     "v": 5.3
+    },
+    "tarjetas": {
+     "l": 1.8,
+     "v": 1.7,
+     "total": 3.5,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.636,
+      "3.5": 0.448,
+      "4.5": 0.29,
+      "5.5": 0.175
+     }
+    },
+    "faltas": {
+     "l": 11.6,
+     "v": 10.8
+    }
+   },
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "401915367",
+   "f": "2026-12-09T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "pendiente",
+   "l": {
+    "n": "Arsenal",
+    "c": "ARS",
+    "col": "#e20520",
+    "forma": "DDDDD",
+    "forma_todas": true,
+    "loc": [
+     1,
+     1,
+     0
+    ],
+    "vis": [
+     2,
+     1,
+     0
+    ],
+    "ultimo": {
+     "rival": "Tottenham Hotspur",
+     "gf": 1,
+     "gc": 1,
+     "local": false,
+     "r": "D",
+     "fecha": "2026-12-06T16:30:00+00:00",
+     "liga": "English Premier League"
+    },
+    "descanso": 3,
+    "gf_pp": 1.8,
+    "gc_pp": 0.8,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Real Madrid",
+    "c": "RMA",
+    "col": "#ffffff",
+    "forma": "WWLWD",
+    "forma_todas": true,
+    "loc": [
+     3,
+     0,
+     0
+    ],
+    "vis": [
+     2,
+     0,
+     0
+    ],
+    "ultimo": {
+     "rival": "Athletic Club",
+     "gf": 1,
+     "gc": 1,
+     "local": false,
+     "r": "D",
+     "fecha": "2026-12-06T15:15:00+00:00",
+     "liga": "Spanish LALIGA"
+    },
+    "descanso": 3,
+    "gf_pp": 3.6,
+    "gc_pp": 1.6,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.441,
+   "pD": 0.228,
+   "pA": 0.331,
+   "modelo": [
+    0.448,
+    0.214,
+    0.339
+   ],
+   "mercado": [
+    0.434,
+    0.242,
+    0.324
+   ],
+   "over": 0.731,
+   "btts": 0.725,
+   "xg": [
+    2.02,
+    1.78
+   ],
+   "marcadores": [
+    [
+     1,
+     1,
+     0.085
+    ],
+    [
+     2,
+     1,
+     0.081
+    ],
+    [
+     2,
+     2,
+     0.072
+    ]
+   ],
+   "confianza": "baja",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [
+    {
+     "titulo": "Arteta aiming to 'replicate feeling' of 2025 UCL fixture vs. Real Madrid",
+     "url": "https://www.espn.com/video/clip/_/id/50724628/arteta-aiming-replicate-feeling-2025-ucl-fixture-vs-real-madrid",
+     "hace_h": 5
+    },
+    {
+     "titulo": "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+     "url": "https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal",
+     "hace_h": 5
+    },
+    {
+     "titulo": "Declan Rice: Arsenal's Champions League final defeat still 'hurts'",
+     "url": "https://www.espn.com/soccer/story/_/id/50721289/arsenal-declan-rice-new-contract-champions-league",
+     "hace_h": 14
+    },
+    {
+     "titulo": "Arteta aiming to 'replicate feeling' of 2025 UCL fixture vs. Real Madrid",
+     "url": "https://www.espn.com/video/clip/_/id/50724628/arteta-aiming-replicate-feeling-2025-ucl-fixture-vs-real-madrid",
+     "hace_h": 5
+    },
+    {
+     "titulo": "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+     "url": "https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal",
+     "hace_h": 5
+    }
+   ],
+   "combinadas": {
+    "segura": {
+     "p": 0.668,
+     "cuota": 1.5,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.896
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.725
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.921
+      }
+     ]
+    },
+    "media": {
+     "p": 0.451,
+     "cuota": 2.22,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.78
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.731
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.725
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-4.5",
+       "txt": "Menos de 4,5 tarjetas",
+       "p": 0.848
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.253,
+     "cuota": 3.95,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.78
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.731
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.725
+      },
+      {
+       "tipo": "corners",
+       "cod": "-9.5",
+       "txt": "Menos de 9,5 corners",
+       "p": 0.657
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-3.5",
+       "txt": "Menos de 3,5 tarjetas",
+       "p": 0.725
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.86,
+      0.55
+     ],
+     "gol": 0.755,
+     "mas15": 0.41,
+     "local_marca": 0.577,
+     "visita_marca": 0.42,
+     "resultado": [
+      0.407,
+      0.375,
+      0.219
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [],
+    "mas15": 0.896,
+    "mas35": 0.526,
+    "valla_l": 0.169,
+    "valla_v": 0.133,
+    "corners": {
+     "l": 4.8,
+     "v": 3.6,
+     "total": 8.4,
+     "lineas": {
+      "7.5": 0.583,
+      "8.5": 0.461,
+      "9.5": 0.348,
+      "10.5": 0.251,
+      "11.5": 0.173
+     }
+    },
+    "remates": {
+     "l": 18.3,
+     "v": 13.1
+    },
+    "al_arco": {
+     "l": 6.3,
+     "v": 5.3
+    },
+    "tarjetas": {
+     "l": 1.4,
+     "v": 1.2,
+     "total": 2.6,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.448,
+      "3.5": 0.269,
+      "4.5": 0.148,
+      "5.5": 0.076
+     }
+    },
+    "faltas": {
+     "l": 9.9,
+     "v": 12.5
+    }
+   },
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "401915368",
+   "f": "2026-12-09T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "pendiente",
+   "l": {
+    "n": "Dortmund",
+    "c": "DOR",
+    "col": "#ffee00",
+    "forma": "WDLLW",
+    "forma_todas": true,
+    "loc": [
+     2,
+     0,
+     0
+    ],
+    "vis": [
+     1,
+     1,
+     1
+    ],
+    "ultimo": {
+     "rival": "Schalke 04",
+     "gf": 1,
+     "gc": 0,
+     "local": false,
+     "r": "W",
+     "fecha": "2026-12-06T14:30:00+00:00",
+     "liga": "German Bundesliga"
+    },
+    "descanso": 3,
+    "gf_pp": 1.6,
+    "gc_pp": 1.2,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Inter Milan",
+    "c": "INT",
+    "col": "#00239c",
+    "forma": "DWWWD",
+    "forma_todas": true,
+    "loc": [
+     2,
+     0,
+     1
+    ],
+    "vis": [
+     1,
+     0,
+     1
+    ],
+    "ultimo": {
+     "rival": "Frosinone",
+     "gf": 4,
+     "gc": 4,
+     "local": false,
+     "r": "D",
+     "fecha": "2026-12-05T17:00:00+00:00",
+     "liga": "Italian Serie A"
+    },
+    "descanso": 4,
+    "gf_pp": 2.0,
+    "gc_pp": 1.2,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.405,
+   "pD": 0.244,
+   "pA": 0.351,
+   "modelo": [
+    0.427,
+    0.24,
+    0.333
+   ],
+   "mercado": [
+    0.383,
+    0.249,
+    0.368
+   ],
+   "over": 0.59,
+   "btts": 0.618,
+   "xg": [
+    1.62,
+    1.44
+   ],
+   "marcadores": [
+    [
+     1,
+     1,
+     0.115
+    ],
+    [
+     2,
+     1,
+     0.089
+    ],
+    [
+     1,
+     2,
+     0.079
+    ]
+   ],
+   "confianza": "baja",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [],
+   "combinadas": {
+    "segura": {
+     "p": 0.656,
+     "cuota": 1.52,
+     "patas": [
+      {
+       "tipo": "corners",
+       "cod": "+8.5",
+       "txt": "Más de 8,5 corners",
+       "p": 0.858
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.765
+      }
+     ]
+    },
+    "media": {
+     "p": 0.459,
+     "cuota": 2.18,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.59
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.618
+      },
+      {
+       "tipo": "corners",
+       "cod": "+7.5",
+       "txt": "Más de 7,5 corners",
+       "p": 0.914
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.252,
+     "cuota": 3.97,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.75
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.59
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.618
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 tarjetas",
+       "p": 0.6
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.49,
+      0.48
+     ],
+     "gol": 0.621,
+     "mas15": 0.253,
+     "local_marca": 0.385,
+     "visita_marca": 0.383,
+     "resultado": [
+      0.264,
+      0.474,
+      0.262
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [],
+    "mas15": 0.815,
+    "mas35": 0.366,
+    "valla_l": 0.237,
+    "valla_v": 0.198,
+    "corners": {
+     "l": 6.5,
+     "v": 6.3,
+     "total": 12.8,
+     "lineas": {
+      "7.5": 0.915,
+      "8.5": 0.86,
+      "9.5": 0.787,
+      "10.5": 0.701,
+      "11.5": 0.605
+     }
+    },
+    "remates": {
+     "l": 16.3,
+     "v": 16.1
+    },
+    "al_arco": {
+     "l": 5.9,
+     "v": 4.9
+    },
+    "tarjetas": {
+     "l": 1.4,
+     "v": 3.0,
+     "total": 4.4,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.762,
+      "3.5": 0.596,
+      "4.5": 0.431,
+      "5.5": 0.291
+     }
+    },
+    "faltas": {
+     "l": 11.2,
+     "v": 9.1
+    }
+   },
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "401915281",
+   "f": "2026-12-09T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "pendiente",
+   "l": {
+    "n": "LASK Linz",
+    "c": "LAS",
+    "col": "#ffffff",
+    "forma": "WWLDW",
+    "forma_todas": true,
+    "loc": [
+     1,
+     0,
+     1
+    ],
+    "vis": [
+     1,
+     0,
+     2
+    ],
+    "ultimo": {
+     "rival": "Rapid Vienna",
+     "gf": 1,
+     "gc": 0,
+     "local": false,
+     "r": "W",
+     "fecha": "2026-12-05T18:30:00+00:00",
+     "liga": "Austrian Bundesliga"
+    },
+    "descanso": 4,
+    "gf_pp": 2.0,
+    "gc_pp": 2.0,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Fenerbahce",
+    "c": "FEN",
+    "col": "#ffff00",
+    "forma": "WDWWD",
+    "forma_todas": true,
+    "loc": [
+     1,
+     2,
+     0
+    ],
+    "vis": [
+     1,
+     0,
+     1
+    ],
+    "ultimo": {
+     "rival": "Istanbul Basaksehir",
+     "gf": 2,
+     "gc": 2,
+     "local": false,
+     "r": "D",
+     "fecha": "2026-12-05T16:00:00+00:00",
+     "liga": "Turkish Super Lig"
+    },
+    "descanso": 4,
+    "gf_pp": 1.4,
+    "gc_pp": 2.2,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.436,
+   "pD": 0.228,
+   "pA": 0.336,
+   "modelo": [
+    0.536,
+    0.2,
+    0.264
+   ],
+   "mercado": [
+    0.336,
+    0.256,
+    0.408
+   ],
+   "over": 0.75,
+   "btts": 0.722,
+   "xg": [
+    2.34,
+    1.59
+   ],
+   "marcadores": [
+    [
+     2,
+     1,
+     0.086
+    ],
+    [
+     1,
+     1,
+     0.077
+    ],
+    [
+     2,
+     2,
+     0.068
+    ]
+   ],
+   "confianza": "baja",
+   "cautela": 0.15,
+   "claves": [
+    "El modelo y el mercado no coinciden en LASK Linz (54% vs 34%): más incertidumbre de lo normal."
+   ],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [],
+   "combinadas": {
+    "segura": {
+     "p": 0.722,
+     "cuota": 1.39,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.906
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.722
+      }
+     ]
+    },
+    "media": {
+     "p": 0.46,
+     "cuota": 2.18,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.75
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.722
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-4.5",
+       "txt": "Menos de 4,5 tarjetas",
+       "p": 0.713
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.251,
+     "cuota": 3.98,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.796
+      },
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.551
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.722
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.632
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.93,
+      0.66
+     ],
+     "gol": 0.796,
+     "mas15": 0.471,
+     "local_marca": 0.606,
+     "visita_marca": 0.482,
+     "resultado": [
+      0.403,
+      0.35,
+      0.247
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [],
+    "mas15": 0.906,
+    "mas35": 0.551,
+    "valla_l": 0.205,
+    "valla_v": 0.097,
+    "corners": {
+     "l": 5.3,
+     "v": 4.7,
+     "total": 10.0,
+     "lineas": {
+      "7.5": 0.744,
+      "8.5": 0.638,
+      "9.5": 0.526,
+      "10.5": 0.416,
+      "11.5": 0.317
+     }
+    },
+    "remates": {
+     "l": 15.5,
+     "v": 13.1
+    },
+    "al_arco": {
+     "l": 5.5,
+     "v": 4.1
+    },
+    "tarjetas": {
+     "l": 1.3,
+     "v": 2.2,
+     "total": 3.5,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.624,
+      "3.5": 0.436,
+      "4.5": 0.279,
+      "5.5": 0.166
+     }
+    },
+    "faltas": {
+     "l": 13.5,
+     "v": 9.0
+    }
+   },
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "401915370",
+   "f": "2026-12-09T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "pendiente",
+   "l": {
+    "n": "Lens",
+    "c": "RCL",
+    "col": "#E91514",
+    "forma": "LDLWL",
+    "forma_todas": true,
+    "loc": [
+     0,
+     0,
+     2
+    ],
+    "vis": [
+     1,
+     0,
+     2
+    ],
+    "ultimo": {
+     "rival": "Le Havre AC",
+     "gf": 0,
+     "gc": 1,
+     "local": true,
+     "r": "L",
+     "fecha": "2026-12-05T19:45:00+00:00",
+     "liga": "French Ligue 1"
+    },
+    "descanso": 4,
+    "gf_pp": 1.0,
+    "gc_pp": 3.8,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Bodo/Glimt",
+    "c": "BODO",
+    "col": "#FCEE33",
+    "forma": "WWWWW",
+    "forma_todas": true,
+    "loc": [
+     2,
+     1,
+     0
+    ],
+    "vis": [
+     0,
+     0,
+     2
+    ],
+    "ultimo": {
+     "rival": "Aalesund",
+     "gf": 4,
+     "gc": 1,
+     "local": false,
+     "r": "W",
+     "fecha": "2026-12-05T15:00:00+00:00",
+     "liga": "Norwegian Eliteserien"
+    },
+    "descanso": 4,
+    "gf_pp": 1.0,
+    "gc_pp": 1.8,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.372,
+   "pD": 0.235,
+   "pA": 0.393,
+   "modelo": [
+    0.348,
+    0.225,
+    0.427
+   ],
+   "mercado": [
+    0.397,
+    0.244,
+    0.359
+   ],
+   "over": 0.661,
+   "btts": 0.669,
+   "xg": [
+    1.55,
+    1.85
+   ],
+   "marcadores": [
+    [
+     1,
+     1,
+     0.1
+    ],
+    [
+     1,
+     2,
+     0.089
+    ],
+    [
+     2,
+     1,
+     0.074
+    ]
+   ],
+   "confianza": "baja",
+   "cautela": 0.15,
+   "claves": [
+    "Lens suma 4 de 15 puntos en sus últimos 5 partidos (todas las competiciones).",
+    "Bodo/Glimt suma 15 de 15 puntos en sus últimos 5 partidos (todas las competiciones)."
+   ],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [],
+   "combinadas": {
+    "segura": {
+     "p": 0.669,
+     "cuota": 1.49,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.858
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.669
+      }
+     ]
+    },
+    "media": {
+     "p": 0.474,
+     "cuota": 2.11,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.767
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.661
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.669
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.257,
+     "cuota": 3.89,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.767
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.661
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.669
+      },
+      {
+       "tipo": "corners",
+       "cod": "+8.5",
+       "txt": "Más de 8,5 corners",
+       "p": 0.584
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.929
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.47,
+      0.56
+     ],
+     "gol": 0.643,
+     "mas15": 0.275,
+     "local_marca": 0.372,
+     "visita_marca": 0.432,
+     "resultado": [
+      0.238,
+      0.457,
+      0.305
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [],
+    "mas15": 0.858,
+    "mas35": 0.442,
+    "valla_l": 0.157,
+    "valla_v": 0.212,
+    "corners": {
+     "l": 5.5,
+     "v": 4.0,
+     "total": 9.5,
+     "lineas": {
+      "7.5": 0.7,
+      "8.5": 0.587,
+      "9.5": 0.472,
+      "10.5": 0.364,
+      "11.5": 0.27
+     }
+    },
+    "remates": {
+     "l": 17.0,
+     "v": 9.6
+    },
+    "al_arco": {
+     "l": 5.9,
+     "v": 4.0
+    },
+    "tarjetas": {
+     "l": 1.5,
+     "v": 1.0,
+     "total": 2.5,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.427,
+      "3.5": 0.251,
+      "4.5": 0.135,
+      "5.5": 0.068
+     }
+    },
+    "faltas": {
+     "l": 8.6,
+     "v": 8.4
+    }
+   },
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "401915369",
+   "f": "2026-12-09T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "pendiente",
+   "l": {
+    "n": "Liverpool",
+    "c": "LIV",
+    "col": "#d11317",
+    "forma": "WWDWL",
+    "forma_todas": true,
+    "loc": [
+     2,
+     0,
+     0
+    ],
+    "vis": [
+     2,
+     0,
+     1
+    ],
+    "ultimo": {
+     "rival": "Chelsea",
+     "gf": 0,
+     "gc": 3,
+     "local": false,
+     "r": "L",
+     "fecha": "2026-12-05T12:30:00+00:00",
+     "liga": "English Premier League"
+    },
+    "descanso": 4,
+    "gf_pp": 3.4,
+    "gc_pp": 2.0,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "FC Porto",
+    "c": "FCP",
+    "col": "#0000dd",
+    "forma": "WWWWD",
+    "forma_todas": true,
+    "loc": [
+     1,
+     0,
+     2
+    ],
+    "vis": [
+     1,
+     0,
+     1
+    ],
+    "ultimo": {
+     "rival": "Santa Clara",
+     "gf": 2,
+     "gc": 2,
+     "local": false,
+     "r": "D",
+     "fecha": "2026-12-05T18:00:00+00:00",
+     "liga": "Portuguese Primeira Liga"
+    },
+    "descanso": 4,
+    "gf_pp": 1.4,
+    "gc_pp": 1.4,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.625,
+   "pD": 0.19,
+   "pA": 0.185,
+   "modelo": [
+    0.609,
+    0.18,
+    0.211
+   ],
+   "mercado": [
+    0.642,
+    0.199,
+    0.159
+   ],
+   "over": 0.781,
+   "btts": 0.719,
+   "xg": [
+    2.67,
+    1.47
+   ],
+   "marcadores": [
+    [
+     2,
+     1,
+     0.084
+    ],
+    [
+     3,
+     1,
+     0.074
+    ],
+    [
+     1,
+     1,
+     0.066
+    ]
+   ],
+   "confianza": "alta",
+   "cautela": 0.15,
+   "claves": [
+    "FC Porto suma 13 de 15 puntos en sus últimos 5 partidos (todas las competiciones)."
+   ],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [
+    {
+     "titulo": "Iraola and Alisson preview 'emotional' Jota tribute ahead of Liverpool vs. Porto",
+     "url": "https://www.espn.com/video/clip/_/id/50722498/iraola-alisson-preview-emotional-jota-tribute-ahead-liverpool-vs-porto",
+     "hace_h": 10
+    }
+   ],
+   "combinadas": {
+    "segura": {
+     "p": 0.654,
+     "cuota": 1.53,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.781
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.719
+      }
+     ]
+    },
+    "media": {
+     "p": 0.452,
+     "cuota": 2.21,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.593
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.719
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.863
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.253,
+     "cuota": 3.95,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "1",
+       "txt": "Gana Liverpool",
+       "p": 0.628
+      },
+      {
+       "tipo": "goles",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 goles",
+       "p": 0.593
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.719
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-4.5",
+       "txt": "Menos de 4,5 tarjetas",
+       "p": 0.76
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      1.21,
+      0.49
+     ],
+     "gol": 0.817,
+     "mas15": 0.506,
+     "local_marca": 0.7,
+     "visita_marca": 0.389,
+     "resultado": [
+      0.539,
+      0.309,
+      0.152
+     ],
+     "marcador": [
+      1,
+      0
+     ]
+    },
+    "h2h": [],
+    "mas15": 0.921,
+    "mas35": 0.593,
+    "valla_l": 0.23,
+    "valla_v": 0.069,
+    "corners": {
+     "l": 8.0,
+     "v": 3.2,
+     "total": 11.2,
+     "lineas": {
+      "7.5": 0.837,
+      "8.5": 0.753,
+      "9.5": 0.655,
+      "10.5": 0.55,
+      "11.5": 0.446
+     }
+    },
+    "remates": {
+     "l": 21.9,
+     "v": 10.9
+    },
+    "al_arco": {
+     "l": 7.5,
+     "v": 3.7
+    },
+    "tarjetas": {
+     "l": 1.3,
+     "v": 1.9,
+     "total": 3.2,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.575,
+      "3.5": 0.385,
+      "4.5": 0.237,
+      "5.5": 0.136
+     }
+    },
+    "faltas": {
+     "l": 10.9,
+     "v": 10.3
+    }
+   },
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "401915366",
+   "f": "2026-12-09T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "pendiente",
+   "l": {
+    "n": "PSV",
+    "c": "PSV",
+    "col": "#ef2f24",
+    "forma": "WWLWW",
+    "forma_todas": true,
+    "loc": [
+     0,
+     1,
+     1
+    ],
+    "vis": [
+     1,
+     0,
+     2
+    ],
+    "ultimo": {
+     "rival": "AZ Alkmaar",
+     "gf": 2,
+     "gc": 1,
+     "local": false,
+     "r": "W",
+     "fecha": "2026-12-05T19:00:00+00:00",
+     "liga": "Dutch Eredivisie"
+    },
+    "descanso": 4,
+    "gf_pp": 0.8,
+    "gc_pp": 1.8,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Atlético",
+    "c": "ATM",
+    "col": "#ca3624",
+    "forma": "WWWLL",
+    "forma_todas": true,
+    "loc": [
+     2,
+     0,
+     1
+    ],
+    "vis": [
+     0,
+     1,
+     1
+    ],
+    "ultimo": {
+     "rival": "Real Betis",
+     "gf": 5,
+     "gc": 6,
+     "local": true,
+     "r": "L",
+     "fecha": "2026-12-06T20:00:00+00:00",
+     "liga": "Spanish LALIGA"
+    },
+    "descanso": 3,
+    "gf_pp": 1.2,
+    "gc_pp": 1.0,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.314,
+   "pD": 0.253,
+   "pA": 0.433,
+   "modelo": [
+    0.355,
+    0.271,
+    0.374
+   ],
+   "mercado": [
+    0.274,
+    0.234,
+    0.492
+   ],
+   "over": 0.436,
+   "btts": 0.498,
+   "xg": [
+    1.15,
+    1.27
+   ],
+   "marcadores": [
+    [
+     1,
+     1,
+     0.136
+    ],
+    [
+     0,
+     1,
+     0.106
+    ],
+    [
+     1,
+     0,
+     0.096
+    ]
+   ],
+   "confianza": "baja",
+   "cautela": 0.15,
+   "claves": [
+    "PSV suma 12 de 15 puntos en sus últimos 5 partidos (todas las competiciones)."
+   ],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [],
+   "combinadas": {
+    "media": {
+     "p": 0.451,
+     "cuota": 2.22,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.712
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.632
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.252,
+     "cuota": 3.96,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "X2",
+       "txt": "Atlético gana o empata",
+       "p": 0.672
+      },
+      {
+       "tipo": "goles",
+       "cod": "-2.5",
+       "txt": "Menos de 2,5 goles",
+       "p": 0.564
+      },
+      {
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.617
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.39,
+      0.68
+     ],
+     "gol": 0.656,
+     "mas15": 0.289,
+     "local_marca": 0.321,
+     "visita_marca": 0.494,
+     "resultado": [
+      0.183,
+      0.44,
+      0.376
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "h2h": [],
+    "mas15": 0.703,
+    "mas35": 0.226,
+    "valla_l": 0.281,
+    "valla_v": 0.316,
+    "corners": {
+     "l": 6.0,
+     "v": 3.7,
+     "total": 9.7,
+     "lineas": {
+      "7.5": 0.717,
+      "8.5": 0.606,
+      "9.5": 0.492,
+      "10.5": 0.383,
+      "11.5": 0.286
+     }
+    },
+    "remates": {
+     "l": 16.1,
+     "v": 11.6
+    },
+    "al_arco": {
+     "l": 4.2,
+     "v": 4.3
+    },
+    "tarjetas": {
+     "l": 1.3,
+     "v": 2.2,
+     "total": 3.5,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.635,
+      "3.5": 0.447,
+      "4.5": 0.289,
+      "5.5": 0.174
+     }
+    },
+    "faltas": {
+     "l": 10.0,
+     "v": 10.0
+    }
+   },
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "401915365",
+   "f": "2026-12-09T20:00:00+00:00",
+   "fecha": null,
+   "ronda": "Jornada 6",
+   "estado": "pendiente",
+   "l": {
+    "n": "Stuttgart",
+    "c": "VFB",
+    "col": "#ffffff",
+    "forma": "DLDWL",
+    "forma_todas": true,
+    "loc": [
+     1,
+     1,
+     0
+    ],
+    "vis": [
+     1,
+     0,
+     2
+    ],
+    "ultimo": {
+     "rival": "SV Elversberg",
+     "gf": 2,
+     "gc": 5,
+     "local": false,
+     "r": "L",
+     "fecha": "2026-12-06T16:30:00+00:00",
+     "liga": "German Bundesliga"
+    },
+    "descanso": 3,
+    "gf_pp": 1.4,
+    "gc_pp": 1.2,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "v": {
+    "n": "Lille",
+    "c": "LILL",
+    "col": "#c2051b",
+    "forma": "WLWLD",
+    "forma_todas": true,
+    "loc": [
+     1,
+     0,
+     2
+    ],
+    "vis": [
+     0,
+     1,
+     1
+    ],
+    "ultimo": {
+     "rival": "AJ Auxerre",
+     "gf": 1,
+     "gc": 1,
+     "local": true,
+     "r": "D",
+     "fecha": "2026-12-05T16:15:00+00:00",
+     "liga": "French Ligue 1"
+    },
+    "descanso": 4,
+    "gf_pp": 1.2,
+    "gc_pp": 2.2,
+    "xg_pp": null,
+    "xga_pp": null,
+    "elo": null,
+    "xi": null
+   },
+   "pH": 0.519,
+   "pD": 0.233,
+   "pA": 0.248,
+   "modelo": [
+    0.539,
+    0.226,
+    0.235
+   ],
+   "mercado": [
+    0.498,
+    0.241,
+    0.261
+   ],
+   "over": 0.583,
+   "btts": 0.582,
+   "xg": [
+    1.89,
+    1.14
+   ],
+   "marcadores": [
+    [
+     1,
+     1,
+     0.109
+    ],
+    [
+     2,
+     1,
+     0.098
+    ],
+    [
+     2,
+     0,
+     0.087
+    ]
+   ],
+   "confianza": "media",
+   "cautela": 0.15,
+   "claves": [],
+   "bajas_l": null,
+   "bajas_v": null,
+   "ultima_hora": [],
+   "noticias": [],
+   "combinadas": {
+    "segura": {
+     "p": 0.65,
+     "cuota": 1.54,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.81
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.802
+      }
+     ]
+    },
+    "media": {
+     "p": 0.473,
+     "cuota": 2.12,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.583
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.582
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.256,
+     "cuota": 3.9,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.766
+      },
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.583
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.582
+      },
+      {
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.638
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      1.08,
+      0.61
+     ],
+     "gol": 0.816,
+     "mas15": 0.504,
+     "local_marca": 0.661,
+     "visita_marca": 0.456,
+     "resultado": [
+      0.468,
+      0.327,
+      0.205
+     ],
+     "marcador": [
+      1,
+      0
+     ]
+    },
+    "h2h": [],
+    "mas15": 0.81,
+    "mas35": 0.359,
+    "valla_l": 0.321,
+    "valla_v": 0.15,
+    "corners": {
+     "l": 5.8,
+     "v": 3.7,
+     "total": 9.5,
+     "lineas": {
+      "7.5": 0.696,
+      "8.5": 0.582,
+      "9.5": 0.467,
+      "10.5": 0.36,
+      "11.5": 0.265
+     }
+    },
+    "remates": {
+     "l": 15.2,
+     "v": 9.8
+    },
+    "al_arco": {
+     "l": 5.6,
+     "v": 2.3
+    },
+    "tarjetas": {
+     "l": 1.5,
+     "v": 2.2,
+     "total": 3.7,
+     "roja": null,
+     "lineas": {
+      "2.5": 0.664,
+      "3.5": 0.479,
+      "4.5": 0.318,
+      "5.5": 0.196
+     }
+    },
+    "faltas": {
+     "l": 12.8,
+     "v": 9.1
+    }
+   },
+   "score": [
+    null,
+    null
+   ]
+  }
+ ],
+ "rendimiento": {
+  "n": 0,
+  "aciertos": 0,
+  "exactos": 0,
+  "combinadas": {
+   "segura": {
+    "ok": 0,
+    "n": 0
+   },
+   "media": {
+    "ok": 0,
+    "n": 0
+   },
+   "arriesgada": {
+    "ok": 0,
+    "n": 0
+   }
+  },
+  "brier": null,
+  "ultimos": []
+ },
+ "prueba": {},
+ "combinada_dia": {
+  "2026-12-09": {
+   "segura": {
+    "p": 0.676,
+    "cuota": 1.48,
+    "patas": [
+     {
+      "partido": "Arsenal - Real Madrid",
+      "id": "401915367",
+      "tipo": "goles",
+      "cod": "+1.5",
+      "txt": "Más de 1,5 goles",
+      "p": 0.896
+     },
+     {
+      "partido": "S Bratislava - Shakhtar",
+      "id": "401915282",
+      "tipo": "corners",
+      "cod": "-11.5",
+      "txt": "Menos de 11,5 corners",
+      "p": 0.874
+     },
+     {
+      "partido": "Liverpool - FC Porto",
+      "id": "401915369",
+      "tipo": "tarjetas",
+      "cod": "-5.5",
+      "txt": "Menos de 5,5 tarjetas",
+      "p": 0.863
+     }
+    ]
+   },
+   "arriesgada": {
+    "p": 0.499,
+    "cuota": 2.0,
+    "patas": [
+     {
+      "partido": "Arsenal - Real Madrid",
+      "id": "401915367",
+      "tipo": "goles",
+      "cod": "+1.5",
+      "txt": "Más de 1,5 goles",
+      "p": 0.896
+     },
+     {
+      "partido": "S Bratislava - Shakhtar",
+      "id": "401915282",
+      "tipo": "corners",
+      "cod": "-11.5",
+      "txt": "Menos de 11,5 corners",
+      "p": 0.874
+     },
+     {
+      "partido": "Liverpool - FC Porto",
+      "id": "401915369",
+      "tipo": "tarjetas",
+      "cod": "-5.5",
+      "txt": "Menos de 5,5 tarjetas",
+      "p": 0.863
+     },
+     {
+      "partido": "Lens - Bodo/Glimt",
+      "id": "401915370",
+      "tipo": "tarjetas",
+      "cod": "-4.5",
+      "txt": "Menos de 4,5 tarjetas",
+      "p": 0.861
+     },
+     {
+      "partido": "Dortmund - Inter Milan",
+      "id": "401915368",
+      "tipo": "corners",
+      "cod": "+8.5",
+      "txt": "Más de 8,5 corners",
+      "p": 0.858
+     }
+    ]
+   }
+  }
+ },
+ "liga": {
+  "prom_local": 2.01,
+  "prom_visita": 1.55,
+  "base": [
+   0.504,
+   0.18,
+   0.317
+  ],
+  "partidos": 99,
+  "con_elo": 0,
+  "equipos": 36
+ },
+ "metodo": [
+  "<b>Fuerza de cada equipo.</b> Se mezcla su nivel en todas sus competiciones (ClubElo, que permite comparar clubes de ligas distintas) con lo que ha hecho en esta competición, ajustado por la fuerza de cada rival.",
+  "<b>Momento.</b> Últimos 5 partidos en todas las competiciones, incluida su liga, y días de descanso (si jugó hace menos de 3 días baja un poco).",
+  "<b>Mercado.</b> Cuando hay cuotas publicadas, el resultado mezcla mitad modelo y mitad mercado (sin el margen de las casas). La línea de goles del mercado también ajusta cuántos goles se esperan.",
+  "<b>Corners, remates y tarjetas.</b> Lo que hace cada equipo y lo que le hacen sus rivales en esta competición. Con pocos partidos jugados, se acercan al promedio.",
+  "<b>Combinadas.</b> Igual que en la Premier: se prueban miles de combinaciones por partido y se elige la que tiene más patas manteniendo la probabilidad sobre el mínimo de cada nivel.",
+  "<b>Cautela.</b> Todo se mezcla con los promedios de la competición. Los lesionados se muestran cuando ESPN los publica, pero no se descuentan como en la Premier porque no hay datos de minutos por jugador.",
+  "<span style=\"font-size:13px\">Datos: ESPN y ClubElo. Se actualiza cada hora. Es un análisis estadístico, no una apuesta segura.</span>"
+ ]
+}
