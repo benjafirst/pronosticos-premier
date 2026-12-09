@@ -29,6 +29,10 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Entrenar modelo (una vez por semana)
+        continue-on-error: true
+        run: python scripts/entrenar.py
+
       - name: Premier League
         continue-on-error: true
         run: python scripts/update.py
@@ -42,9 +46,9 @@ jobs:
         run: |
           git config user.name "pronosticos-bot"
           git config user.email "pronosticos-bot@users.noreply.github.com"
-          for f in data*.json history*.json cache_*.json competiciones.json; do [ -e "$f" ] && git add "$f"; done
+          for f in data*.json history*.json cache_*.json competiciones.json modelo_params.json; do [ -e "$f" ] && git add "$f"; done
           git diff --staged --quiet || git commit -m "Actualizar pronosticos"
-          git pull --rebase -X theirs origin main || (git rebase --abort; git reset --hard origin/main; git checkout HEAD@{1} -- $(ls data*.json history*.json cache_*.json competiciones.json 2>/dev/null); git commit -am "Actualizar pronosticos")
+          git pull --rebase -X theirs origin main || (git rebase --abort; git reset --hard origin/main; git checkout HEAD@{1} -- $(ls data*.json history*.json cache_*.json competiciones.json modelo_params.json 2>/dev/null); git commit -am "Actualizar pronosticos")
           git push
 
       - name: Preparar pagina
