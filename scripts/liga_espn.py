@@ -666,6 +666,8 @@ def run(L, NOW):
             rec.update(pH=hist[fid]["pH"], pD=hist[fid]["pD"], pA=hist[fid]["pA"])
             if hist[fid].get("comb"):
                 rec["combinadas"] = hist[fid]["comb"]
+        else:
+            rec["sin_previo"] = True  # no había pronóstico guardado antes del partido: no se califica
         out.append(rec)
 
     del_dia = combinada_dia(out)
