@@ -136,12 +136,21 @@ def rolling(ms, half_life, prior_games, stats=False):
     return out
 
 
-def probs(e, rho, gs, shrink, mw):
+def calib(p, df, t):
+    p = [p[0], p[1] * df, p[2]]
+    p = [max(x, 1e-9) ** (1 / t) for x in p]
+    s = sum(p)
+    return [x / s for x in p]
+
+
+def probs(e, rho, gs, shrink, mw, df=1.0, t=1.0):
     g = U.score_grid(e["lh"] * gs, e["la"] * gs, rho=rho, n=10)
     p = U.outcome(g)
     p = [(1 - shrink) * x + shrink * b for x, b in zip(p, e["base"])]
     if e["mk"] and mw:
         p = [mw * m + (1 - mw) * x for m, x in zip(e["mk"], p)]
+    if df != 1.0 or t != 1.0:
+        p = calib(p, df, t)
     over = sum(q for x, y, q in g if x + y > 2)
     btts = sum(q for x, y, q in g if x and y)
     return p, over, btts
@@ -151,10 +160,10 @@ def ll(p):
     return -math.log(max(p, 1e-6))
 
 
-def score(ev, rho=U.RHO, gs=1.0, shrink=U.SHRINK_MIN, mw=U.MARKET_WEIGHT):
+def score(ev, rho=U.RHO, gs=1.0, shrink=U.SHRINK_MIN, mw=U.MARKET_WEIGHT, df=1.0, t=1.0):
     tot = br = hits = 0.0
     for e in ev:
-        p, _, _ = probs(e, rho, gs, shrink, mw)
+        p, _, _ = probs(e, rho, gs, shrink, mw, df, t)
         tot += ll(p[e["o"]])
         br += sum((x - (i == e["o"])) ** 2 for i, x in enumerate(p))
         hits += p.index(max(p)) == e["o"]
@@ -181,11 +190,12 @@ def main():
         print("Muy pocos partidos para entrenar; se mantiene el modelo anterior.")
         return
 
-    antes = dict(half_life=U.HALF_LIFE_DAYS, prior_games=U.PRIOR_GAMES, rho=U.RHO, shrink=U.SHRINK_MIN, mw=U.MARKET_WEIGHT)
+    antes = dict(half_life=U.HALF_LIFE_DAYS, prior_games=U.PRIOR_GAMES, rho=U.RHO, shrink=U.SHRINK_MIN, mw=U.MARKET_WEIGHT,
+                 gs=U.GOAL_SCALE, df=U.DRAW_FACTOR, t=U.TEMP)
     # 1) Memoria del modelo: cuánto pesan los partidos recientes y cuánto se acerca al promedio
     best = None
     cache = {}
-    for hl in (45, 90, 150, 270, 400):
+    for hl in (45, 90, 150, 270, 400, 650, 1000):
         for pg in (2, 4, 8, 12):
             ev = rolling(ms, hl, pg)
             cache[(hl, pg)] = ev
@@ -195,7 +205,7 @@ def main():
                 best = (s, hl, pg)
     _, hl, pg = best
     ev = rolling(ms, hl, pg, stats=True)
-    ev_old = cache.get((min((45, 90, 150, 270, 400), key=lambda x: abs(x - antes["half_life"])),
+    ev_old = cache.get((min((45, 90, 150, 270, 400, 650, 1000), key=lambda x: abs(x - antes["half_life"])),
                         min((2, 4, 8, 12), key=lambda x: abs(x - antes["prior_games"]))))
     # Partimos en dos: se ajusta con lo antiguo y se comprueba con lo más reciente (sin trampa)
     cut = int(len(ev) * 0.7)
@@ -208,22 +218,31 @@ def main():
     rho = min((-0.15, -0.10, -0.05, 0.0, 0.05), key=lambda r: score(fit, r, gs, 0, 0)[0])
     best = None
     for sh in (0.0, 0.05, 0.10, 0.15, 0.20, 0.30):
-        for mw in (0.0, 0.2, 0.35, 0.5, 0.65, 0.8):
+        for mw in (0.0, 0.2, 0.35, 0.5, 0.65, 0.8, 0.9, 1.0):
             s = score(fit, rho, gs, sh, mw)[0]
             if not best or s < best[0]:
                 best = (s, sh, mw)
     _, sh, mw = best
+    # Calibración final: empates (el modelo de goles suele subestimarlos) y "temperatura"
+    best = None
+    for df in (0.9, 1.0, 1.05, 1.1, 1.15, 1.2, 1.3):
+        for t in (0.85, 0.9, 0.95, 1.0, 1.05, 1.1, 1.2):
+            s = score(fit, rho, gs, sh, mw, df, t)[0]
+            if not best or s < best[0]:
+                best = (s, df, t)
+    _, df, t = best
 
     # Seguridad: si lo nuevo no es mejor en partidos que no usó para ajustar, se queda lo anterior
-    new_t = score(test, rho, gs, sh, mw)
+    new_t = score(test, rho, gs, sh, mw, df, t)
     old_test = (ev_old or ev)[cut:] if ev_old and len(ev_old) == len(ev) else test
-    old_t = score(old_test, antes["rho"], 1.0, antes["shrink"], antes["mw"])
+    old_t = score(old_test, antes["rho"], antes["gs"], antes["shrink"], antes["mw"], antes["df"], antes["t"])
     mk_only = [e for e in test if e["mk"]]
     mk_t = score(mk_only, rho, gs, 0, 1.0) if mk_only else None
     print(f"prueba (partidos más recientes, {len(test)}): antes {old_t}, ahora {new_t}, solo mercado {mk_t}")
     if new_t[0] > old_t[0]:
         print("El ajuste no mejoró en la prueba: se mantienen los valores anteriores.")
-        hl, pg, rho, gs, sh, mw = antes["half_life"], antes["prior_games"], antes["rho"], 1.0, antes["shrink"], antes["mw"]
+        hl, pg, rho, gs, sh, mw = antes["half_life"], antes["prior_games"], antes["rho"], antes["gs"], antes["shrink"], antes["mw"]
+        df, t = antes["df"], antes["t"]
         new_t = old_t
 
     # 3) Corners y tarjetas: escala y dispersión
@@ -243,7 +262,7 @@ def main():
     # 4) Confiabilidad: cuando el modelo dice X%, ¿cuántas veces pasó?
     cal = {}
     for e in test:
-        p, over, btts = probs(e, rho, gs, sh, mw)
+        p, over, btts = probs(e, rho, gs, sh, mw, df, t)
         for i, x in enumerate(p):
             b = min(int(x * 10), 8) * 10
             c = cal.setdefault(b, [0, 0, 0.0])
@@ -254,7 +273,7 @@ def main():
 
     res = dict(
         version=ver, entrenado=now.isoformat(), partidos=len(ms), evaluados=len(ev), prueba_n=len(test),
-        half_life=hl, prior_games=pg, rho=rho, goal_scale=gs, shrink_min=sh, market_weight=mw,
+        half_life=hl, prior_games=pg, rho=rho, goal_scale=gs, shrink_min=sh, market_weight=mw, draw_factor=df, temp=t,
         corners=extra.get("corners"), tarjetas=extra.get("tarjetas"),
         metricas=dict(antes=dict(logloss=round(old_t[0], 4), brier=round(old_t[1], 4), aciertos=round(old_t[2], 3)),
                       ahora=dict(logloss=round(new_t[0], 4), brier=round(new_t[1], 4), aciertos=round(new_t[2], 3)),

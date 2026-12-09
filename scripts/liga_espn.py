@@ -552,7 +552,7 @@ def run(L, NOW):
         model = [(1 - s) * p + s * b for p, b in zip((mH, mD, mA), base)]
         mk = e.get("mercado")
         mw = MARKET_WEIGHT if elo_txt else max(MARKET_WEIGHT, 0.7)  # sin ClubElo el modelo sabe menos: pesa más el mercado
-        final = [mw * m + (1 - mw) * x for m, x in zip(mk, model)] if mk else model
+        final = U.calibrar([mw * m + (1 - mw) * x for m, x in zip(mk, model)] if mk else model)
         pH, pD, pA = final
         mx = max(final)
         gap = abs(model[final.index(mx)] - mk[final.index(mx)]) if mk else 0

@@ -43,6 +43,7 @@ DAYS_AHEAD = 10
 GOAL_SCALE = 1.0      # ajuste general de goles esperados
 CORNERS_VAR, CORNERS_SCALE = 1.3, 1.0   # dispersión y escala de corners
 CARDS_VAR, CARDS_SCALE = 1.4, 1.0       # dispersión y escala de tarjetas
+DRAW_FACTOR, TEMP = 1.0, 1.0            # calibración final del 1X2
 
 # Valores aprendidos por scripts/entrenar.py con las últimas temporadas (si existen)
 PARAMS = {}
@@ -55,6 +56,8 @@ try:
     SHRINK_MIN = PARAMS.get("shrink_min", SHRINK_MIN)
     MARKET_WEIGHT = PARAMS.get("market_weight", MARKET_WEIGHT)
     GOAL_SCALE = PARAMS.get("goal_scale", GOAL_SCALE)
+    DRAW_FACTOR = PARAMS.get("draw_factor", DRAW_FACTOR)
+    TEMP = PARAMS.get("temp", TEMP)
     if PARAMS.get("corners"):
         CORNERS_VAR, CORNERS_SCALE = PARAMS["corners"]["dispersion"], PARAMS["corners"]["escala"]
     if PARAMS.get("tarjetas"):
@@ -179,6 +182,14 @@ def num(x):
 
 def norm(s):
     return re.sub(r"[^a-z]", "", (s or "").lower())
+
+
+def calibrar(p):
+    """Ajuste final aprendido en el entrenamiento (empates y exceso de confianza)."""
+    p = [p[0], p[1] * DRAW_FACTOR, p[2]]
+    p = [max(x, 1e-9) ** (1 / TEMP) for x in p]
+    s = sum(p)
+    return [x / s for x in p]
 
 
 def score_grid(lh, la, rho=RHO, n=11):
@@ -715,6 +726,7 @@ def main():
         model = [(1 - s) * p + s * b for p, b in zip((mH, mD, mA), base)]
         mk = market_for(f)
         final = [MARKET_WEIGHT * m + (1 - MARKET_WEIGHT) * x for m, x in zip(mk, model)] if mk else model
+        final = calibrar(final)
         pH, pD, pA = final
         mx = max(final)
         gap = abs(model[final.index(mx)] - mk[final.index(mx)]) if mk else 0
