@@ -542,7 +542,7 @@ def run(L, NOW):
         rh, ra = rest(h), rest(a)
         if rh is not None and rh < 3: lh *= 0.97; la *= 1.02
         if ra is not None and ra < 3: la *= 0.97; lh *= 1.02
-        lh, la = max(lh, 0.15), max(la, 0.15)
+        lh, la = max(lh * U.GOAL_SCALE, 0.15), max(la * U.GOAL_SCALE, 0.15)
 
         grid = U.score_grid(lh, la)
         mH, mD, mA = U.outcome(grid)
@@ -551,7 +551,7 @@ def run(L, NOW):
         s = SHRINK_MIN + 0.12 * unc
         model = [(1 - s) * p + s * b for p, b in zip((mH, mD, mA), base)]
         mk = e.get("mercado")
-        mw = MARKET_WEIGHT if elo_txt else 0.7  # sin ClubElo el modelo sabe menos: pesa más el mercado
+        mw = MARKET_WEIGHT if elo_txt else max(MARKET_WEIGHT, 0.7)  # sin ClubElo el modelo sabe menos: pesa más el mercado
         final = [mw * m + (1 - mw) * x for m, x in zip(mk, model)] if mk else model
         pH, pD, pA = final
         mx = max(final)
@@ -575,9 +575,10 @@ def run(L, NOW):
         extra = {}
         c = exp_stat("corners", h, a)
         if c:
+            c = (c[0] * U.CORNERS_SCALE, c[1] * U.CORNERS_SCALE)
             tot = c[0] + c[1]
             extra["corners"] = dict(l=round(c[0], 1), v=round(c[1], 1), total=round(tot, 1),
-                                    lineas={str(Lx): round(U.nb_over(tot, 1.3, Lx), 3) for Lx in (7.5, 8.5, 9.5, 10.5, 11.5)})
+                                    lineas={str(Lx): round(U.nb_over(tot, U.CORNERS_VAR, Lx), 3) for Lx in (7.5, 8.5, 9.5, 10.5, 11.5)})
         sh, st = exp_stat("remates", h, a), exp_stat("al_arco", h, a)
         if sh:
             extra["remates"] = dict(l=round(sh[0], 1), v=round(sh[1], 1))
@@ -585,9 +586,10 @@ def run(L, NOW):
             extra["al_arco"] = dict(l=round(st[0], 1), v=round(st[1], 1))
         y = exp_stat("tarjetas", h, a)
         if y:
+            y = (y[0] * U.CARDS_SCALE, y[1] * U.CARDS_SCALE)
             tot = y[0] + y[1]
             extra["tarjetas"] = dict(l=round(y[0], 1), v=round(y[1], 1), total=round(tot, 1), roja=None,
-                                     lineas={str(Lx): round(U.nb_over(tot, 1.4, Lx), 3) for Lx in (2.5, 3.5, 4.5, 5.5)})
+                                     lineas={str(Lx): round(U.nb_over(tot, U.CARDS_VAR, Lx), 3) for Lx in (2.5, 3.5, 4.5, 5.5)})
         fo = exp_stat("faltas", h, a)
         if fo:
             extra["faltas"] = dict(l=round(fo[0], 1), v=round(fo[1], 1))

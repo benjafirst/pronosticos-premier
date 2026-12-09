@@ -40,6 +40,27 @@ SHRINK_MIN = 0.15     # cautela: mezcla mínima con los promedios de la liga
 XG_WEIGHT = 0.5       # peso del xG (calidad de ocasiones) frente a los goles reales
 MARKET_WEIGHT = 0.5   # peso de las probabilidades del mercado cuando existen
 DAYS_AHEAD = 10
+GOAL_SCALE = 1.0      # ajuste general de goles esperados
+CORNERS_VAR, CORNERS_SCALE = 1.3, 1.0   # dispersión y escala de corners
+CARDS_VAR, CARDS_SCALE = 1.4, 1.0       # dispersión y escala de tarjetas
+
+# Valores aprendidos por scripts/entrenar.py con las últimas temporadas (si existen)
+PARAMS = {}
+try:
+    with open(os.path.join(ROOT, "modelo_params.json"), encoding="utf-8") as _f:
+        PARAMS = json.load(_f)
+    HALF_LIFE_DAYS = PARAMS.get("half_life", HALF_LIFE_DAYS)
+    PRIOR_GAMES = PARAMS.get("prior_games", PRIOR_GAMES)
+    RHO = PARAMS.get("rho", RHO)
+    SHRINK_MIN = PARAMS.get("shrink_min", SHRINK_MIN)
+    MARKET_WEIGHT = PARAMS.get("market_weight", MARKET_WEIGHT)
+    GOAL_SCALE = PARAMS.get("goal_scale", GOAL_SCALE)
+    if PARAMS.get("corners"):
+        CORNERS_VAR, CORNERS_SCALE = PARAMS["corners"]["dispersion"], PARAMS["corners"]["escala"]
+    if PARAMS.get("tarjetas"):
+        CARDS_VAR, CARDS_SCALE = PARAMS["tarjetas"]["dispersion"], PARAMS["tarjetas"]["escala"]
+except Exception:
+    PARAMS = {}
 
 NICE = {
     "Man City": "Manchester City", "Man Utd": "Manchester United", "Spurs": "Tottenham",
@@ -237,11 +258,11 @@ def build_combos(grid, hname, aname, corners_tot, cards_tot):
     side = {"corners": [], "tarjetas": []}
     if corners_tot:
         for L in (7.5, 8.5, 9.5, 10.5, 11.5):
-            po = nb_over(corners_tot, 1.3, L)
+            po = nb_over(corners_tot, CORNERS_VAR, L)
             side["corners"] += [("corners", f"+{L}", f"Más de {fmt(L)} corners", po), ("corners", f"-{L}", f"Menos de {fmt(L)} corners", 1 - po)]
     if cards_tot:
         for L in (2.5, 3.5, 4.5, 5.5):
-            po = nb_over(cards_tot, 1.4, L)
+            po = nb_over(cards_tot, CARDS_VAR, L)
             side["tarjetas"] += [("tarjetas", f"+{L}", f"Más de {fmt(L)} tarjetas", po), ("tarjetas", f"-{L}", f"Menos de {fmt(L)} tarjetas", 1 - po)]
 
     ok = lambda p: 0.55 <= p <= 0.95  # sin patas casi seguras (no aportan) ni flojas
@@ -679,7 +700,7 @@ def main():
         DH = de[h] * (1 - mh) * (1 + dhh) / fh
         AA = att[a] * (1 + ma) * (1 - aha) * fa
         DA = de[a] * (1 - ma) * (1 + dha) / fa
-        lh, la = avg_h * AH * DA, avg_a * AA * DH
+        lh, la = avg_h * AH * DA * GOAL_SCALE, avg_a * AA * DH * GOAL_SCALE
 
         grid = score_grid(lh, la)
         mH, mD, mA = outcome(grid)
@@ -718,9 +739,10 @@ def main():
         extra = {}
         c = exp_stat("corners", h, a)
         if c:
+            c = (c[0] * CORNERS_SCALE, c[1] * CORNERS_SCALE)
             tot = c[0] + c[1]
             extra["corners"] = dict(l=round(c[0], 1), v=round(c[1], 1), total=round(tot, 1),
-                                    lineas={str(L): round(nb_over(tot, 1.3, L), 3) for L in (7.5, 8.5, 9.5, 10.5, 11.5)})
+                                    lineas={str(L): round(nb_over(tot, CORNERS_VAR, L), 3) for L in (7.5, 8.5, 9.5, 10.5, 11.5)})
         sh = exp_stat("remates", h, a)
         st = exp_stat("al_arco", h, a)
         if sh:
@@ -732,11 +754,11 @@ def main():
         y = exp_stat("amarillas", h, a)
         rr = exp_stat("rojas", h, a)
         if y:
-            ch, ca = y[0] + (rr[0] if rr else 0), y[1] + (rr[1] if rr else 0)
+            ch, ca = (y[0] + (rr[0] if rr else 0)) * CARDS_SCALE, (y[1] + (rr[1] if rr else 0)) * CARDS_SCALE
             tot = ch + ca
             extra["tarjetas"] = dict(l=round(ch, 1), v=round(ca, 1), total=round(tot, 1),
                                      roja=round(1 - math.exp(-((rr[0] + rr[1]) if rr else 0)), 3),
-                                     lineas={str(L): round(nb_over(tot, 1.4, L), 3) for L in (2.5, 3.5, 4.5, 5.5)})
+                                     lineas={str(L): round(nb_over(tot, CARDS_VAR, L), 3) for L in (2.5, 3.5, 4.5, 5.5)})
         fo = exp_stat("faltas", h, a)
         if fo:
             extra["faltas"] = dict(l=round(fo[0], 1), v=round(fo[1], 1))
@@ -887,6 +909,7 @@ def main():
                     gc=tab[t]["gc"], pts=3 * tab[t]["g"] + tab[t]["e"], forma="".join(tab[t]["forma"][-5:]))
                for t in standings],
         partidos=out, rendimiento=rend, prueba=bt, combinada_dia=del_dia,
+        entrenamiento={k: PARAMS.get(k) for k in ("entrenado", "partidos", "prueba_n", "metricas", "confiabilidad")} if PARAMS else None,
         liga=dict(prom_local=round(avg_h, 2), prom_visita=round(avg_a, 2), base=[round(b, 3) for b in base],
                   partidos_fd=len(fd_cur), primer_tiempo=round(first_half_share, 3)),
     )
