@@ -575,7 +575,7 @@ def run(L, NOW):
         extra = {}
         c = exp_stat("corners", h, a)
         if c:
-            c = (c[0] * U.CORNERS_SCALE, c[1] * U.CORNERS_SCALE)
+            c = (c[0] * U.CORNERS_SCALE * math.exp(U.CORNERS_DOM * (lh - la)), c[1] * U.CORNERS_SCALE * math.exp(-U.CORNERS_DOM * (lh - la)))
             tot = c[0] + c[1]
             extra["corners"] = dict(l=round(c[0], 1), v=round(c[1], 1), total=round(tot, 1),
                                     lineas={str(Lx): round(U.nb_over(tot, U.CORNERS_VAR, Lx), 3) for Lx in (7.5, 8.5, 9.5, 10.5, 11.5)})
@@ -586,7 +586,8 @@ def run(L, NOW):
             extra["al_arco"] = dict(l=round(st[0], 1), v=round(st[1], 1))
         y = exp_stat("tarjetas", h, a)
         if y:
-            y = (y[0] * U.CARDS_SCALE, y[1] * U.CARDS_SCALE)
+            kf = U.CARDS_SCALE * math.exp(-U.CARDS_CLOSE * abs(lh - la))
+            y = (y[0] * kf, y[1] * kf)
             tot = y[0] + y[1]
             extra["tarjetas"] = dict(l=round(y[0], 1), v=round(y[1], 1), total=round(tot, 1), roja=None,
                                      lineas={str(Lx): round(U.nb_over(tot, U.CARDS_VAR, Lx), 3) for Lx in (2.5, 3.5, 4.5, 5.5)})

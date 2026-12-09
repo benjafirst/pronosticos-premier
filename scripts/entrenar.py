@@ -60,7 +60,7 @@ def load_matches(now):
                 continue
             n = lambda *ks: next((U.num(r.get(x)) for x in ks if U.num(r.get(x)) is not None), None)
             m = dict(d=d, h=r["HomeTeam"].strip(), a=r["AwayTeam"].strip(), hg=int(n("FTHG")), ag=int(n("FTAG")),
-                     mk=U.market_probs(r), c=None, k=None)
+                     mk=U.market_probs(r), c=None, k=None, ref=(r.get("Referee") or "").strip())
             o, u = n("Avg>2.5", "B365>2.5"), n("Avg<2.5", "B365<2.5")
             m["ov"] = (1 / o) / (1 / o + 1 / u) if o and u and o > 1 and u > 1 else None
             c = [n("HC"), n("AC")]
@@ -122,16 +122,20 @@ def rolling(ms, half_life, prior_games, stats=False):
                 ah = [m[key][1] for m in ok if m["h"] == t] + [m[key][0] * ma / mh for m in ok if m["a"] == t]
                 r_[t] = ((sum(fh) + 5 * mh) / (len(fh) + 5) / mh, (sum(ah) + 5 * ma) / (len(ah) + 5) / ma)
             st[key] = (mh, ma, r_)
+        refs = ref_factors(past, cut) if stats else {}
         for i in idx:
             m = ms[i]
             e = dict(lh=avg_h * att[m["h"]] * de[m["a"]], la=avg_a * att[m["a"]] * de[m["h"]], base=base,
                      o=0 if m["hg"] > m["ag"] else 1 if m["hg"] == m["ag"] else 2, g=m["hg"] + m["ag"],
                      bt=m["hg"] > 0 and m["ag"] > 0, mk=m["mk"], ov=m["ov"], d=m["d"])
+            e["sup"] = e["lh"] - e["la"]
             for key in ("c", "k"):
                 if key in st and m[key]:
                     mh, ma, r_ = st[key]
-                    e[key + "_exp"] = mh * r_[m["h"]][0] * r_[m["a"]][1] + ma * r_[m["a"]][0] * r_[m["h"]][1]
-                    e[key + "_real"] = sum(m[key])
+                    e[key + "_exp"] = (mh * r_[m["h"]][0] * r_[m["a"]][1], ma * r_[m["a"]][0] * r_[m["h"]][1])
+                    e[key + "_real"] = m[key]
+            if "k" in st and m["ref"]:
+                e["ref_f"] = refs.get(m["ref"], 1.0)
             out.append(e)
     return out
 
@@ -141,6 +145,18 @@ def calib(p, df, t):
     p = [max(x, 1e-9) ** (1 / t) for x in p]
     s = sum(p)
     return [x / s for x in p]
+
+
+def ref_factors(past, cut, k=8):
+    """Tarjetas por partido de cada árbitro en el último año, comparado con el promedio (con cautela)."""
+    ok = [m for m in past if m["k"] and m["ref"] and (cut - m["d"]).days <= 365]
+    if not ok:
+        return {}
+    avg = sum(sum(m["k"]) for m in ok) / len(ok)
+    by = {}
+    for m in ok:
+        by.setdefault(m["ref"], []).append(sum(m["k"]))
+    return {r: (sum(v) + k * avg) / (len(v) + k) / avg for r, v in by.items()}
 
 
 def probs(e, rho, gs, shrink, mw, df=1.0, t=1.0):
@@ -245,19 +261,54 @@ def main():
         df, t = antes["df"], antes["t"]
         new_t = old_t
 
-    # 3) Corners y tarjetas: escala y dispersión
+    # 3) Corners y tarjetas. Además de lo que hace cada equipo se prueba:
+    #    - dominio: el favorito suele sacar más corners y el rival menos
+    #    - partido parejo: en partidos igualados hay más tarjetas
+    #    - árbitro: algunos sacan muchas más tarjetas que otros
+    #    Cada efecto se queda solo si mejora en los partidos de prueba.
     extra = {}
+
+    def nb_side(xs, sc, v, a):
+        return sum(nb_ll(int(r[0]), max(m[0] * sc * math.exp(a * s_), 0.1), v) +
+                   nb_ll(int(r[1]), max(m[1] * sc * math.exp(-a * s_), 0.1), v) for m, r, s_, _ in xs) / len(xs)
+
+    def nb_tot(xs, sc, v, b_ref, b_close):
+        return sum(nb_ll(int(sum(r)), max(sum(m) * sc * (rf ** b_ref) * math.exp(-b_close * abs(s_)), 0.1), v)
+                   for m, r, s_, rf in xs) / len(xs)
+
     for key, nm in (("c", "corners"), ("k", "tarjetas")):
-        xs = [(e[key + "_exp"], e[key + "_real"]) for e in ev if key + "_exp" in e]
+        xs = [(e[key + "_exp"], e[key + "_real"], e["sup"], e.get("ref_f", 1.0)) for e in ev if key + "_exp" in e]
         if len(xs) < 200:
             continue
+        cutk = int(len(xs) * 0.7)
+        fx, tx = xs[:cutk], xs[cutk:]
+        if key == "c":
+            f = lambda q, sc, v, a: nb_side(q, sc, v, a)
+            grid2 = [(a,) for a in (0.0, 0.05, 0.1, 0.15, 0.2, 0.3)]
+        else:
+            f = lambda q, sc, v, br, bc: nb_tot(q, sc, v, br, bc)
+            grid2 = [(br, bc) for br in (0.0, 0.25, 0.5, 0.75, 1.0) for bc in (0.0, 0.05, 0.1, 0.15, 0.2)]
         best = None
         for sc in (0.92, 0.96, 1.0, 1.04, 1.08):
             for v in (1.0, 1.15, 1.3, 1.45, 1.6, 1.8, 2.0):
-                s = sum(nb_ll(int(r), m * sc, v) for m, r in xs) / len(xs)
-                if not best or s < best[0]:
-                    best = (s, sc, v)
-        extra[nm] = dict(escala=best[1], dispersion=max(best[2], 1.05), n=len(xs))
+                for g2 in grid2:
+                    s = f(fx, sc, v, *g2)
+                    if not best or s < best[0]:
+                        best = (s, sc, v, g2)
+        _, sc, v, g2 = best
+        # Prueba: ¿los efectos extra mejoran en partidos que no se usaron para ajustar?
+        base_t = f(tx, sc, v, *([0] * len(g2)))
+        new_t2 = f(tx, sc, v, *g2)
+        if new_t2 > base_t:
+            g2 = tuple(0 for _ in g2)
+        d = dict(escala=sc, dispersion=max(v, 1.05), n=len(xs), mejora_prueba=round(base_t - min(new_t2, base_t), 4))
+        if key == "c":
+            d["dominio"] = g2[0]
+        else:
+            d["arbitro"], d["parejo"] = g2
+        extra[nm] = d
+    if extra.get("tarjetas", {}).get("arbitro"):
+        extra["tarjetas"]["arbitros"] = {r: round(x, 3) for r, x in ref_factors(ms, ms[-1]["d"] + dt.timedelta(days=1)).items()}
 
     # 4) Confiabilidad: cuando el modelo dice X%, ¿cuántas veces pasó?
     cal = {}

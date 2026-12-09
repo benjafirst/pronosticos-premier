@@ -19,6 +19,7 @@ import math
 import os
 import re
 import time
+import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -44,6 +45,10 @@ GOAL_SCALE = 1.0      # ajuste general de goles esperados
 CORNERS_VAR, CORNERS_SCALE = 1.3, 1.0   # dispersión y escala de corners
 CARDS_VAR, CARDS_SCALE = 1.4, 1.0       # dispersión y escala de tarjetas
 DRAW_FACTOR, TEMP = 1.0, 1.0            # calibración final del 1X2
+CORNERS_DOM = 0.0       # el favorito saca más corners (aprendido)
+CARDS_REF, CARDS_CLOSE = 0.0, 0.0       # efecto del árbitro y de partido parejo en tarjetas
+ARBITROS = {}           # tarjetas de cada árbitro vs el promedio
+ESPN_EPL = "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/"
 
 # Valores aprendidos por scripts/entrenar.py con las últimas temporadas (si existen)
 PARAMS = {}
@@ -60,8 +65,11 @@ try:
     TEMP = PARAMS.get("temp", TEMP)
     if PARAMS.get("corners"):
         CORNERS_VAR, CORNERS_SCALE = PARAMS["corners"]["dispersion"], PARAMS["corners"]["escala"]
+        CORNERS_DOM = PARAMS["corners"].get("dominio", 0.0)
     if PARAMS.get("tarjetas"):
         CARDS_VAR, CARDS_SCALE = PARAMS["tarjetas"]["dispersion"], PARAMS["tarjetas"]["escala"]
+        CARDS_REF, CARDS_CLOSE = PARAMS["tarjetas"].get("arbitro", 0.0), PARAMS["tarjetas"].get("parejo", 0.0)
+        ARBITROS = PARAMS["tarjetas"].get("arbitros") or {}
 except Exception:
     PARAMS = {}
 
@@ -182,6 +190,51 @@ def num(x):
 
 def norm(s):
     return re.sub(r"[^a-z]", "", (s or "").lower())
+
+
+def ref_key(nm):
+    """'Michael Oliver' y 'M Oliver' -> 'm oliver' para comparar nombres de árbitros."""
+    w = re.findall(r"[a-z]+", unicodedata.normalize("NFKD", nm or "").encode("ascii", "ignore").decode().lower())
+    return f"{w[0][0]} {w[-1]}" if len(w) >= 2 else ""
+
+
+def ref_factor(nm):
+    if not nm or not ARBITROS:
+        return None
+    k = ref_key(nm)
+    for r, x in ARBITROS.items():
+        if ref_key(r) == k:
+            return x
+    return None
+
+
+def espn_referees(upcoming, team_id):
+    """Árbitro designado de cada partido, si ESPN ya lo publicó (suele salir 2-3 días antes)."""
+    out = {}
+    try:
+        months = sorted({f["_k"].strftime("%Y%m") for f in upcoming})
+        evs = []
+        for mth in months:
+            evs += json.loads(get(ESPN_EPL + f"scoreboard?dates={mth}&limit=500", f"espn_epl_{mth}.json")).get("events") or []
+        want = {(f["team_h"], f["team_a"]): f["id"] for f in upcoming}
+        for ev in evs:
+            cs = (ev.get("competitions") or [{}])[0].get("competitors") or []
+            hh = next((c for c in cs if c.get("homeAway") == "home"), None)
+            aa = next((c for c in cs if c.get("homeAway") == "away"), None)
+            if not hh or not aa:
+                continue
+            key = (team_id(hh["team"].get("displayName", "")), team_id(aa["team"].get("displayName", "")))
+            if key not in want:
+                continue
+            sm = json.loads(get(ESPN_EPL + f"summary?event={ev['id']}", f"espn_sum_{ev['id']}.json"))
+            offs = (sm.get("gameInfo") or {}).get("officials") or []
+            ref = next((o for o in offs if "referee" in str((o.get("position") or {}).get("name", "")).lower()
+                        and "assistant" not in str((o.get("position") or {}).get("name", "")).lower()), offs[0] if offs else None)
+            if ref:
+                out[want[key]] = ref.get("displayName") or ref.get("fullName") or ""
+    except Exception as e:
+        print("árbitros no disponibles:", e)
+    return out
 
 
 def calibrar(p):
@@ -697,6 +750,7 @@ def main():
     end = NOW + dt.timedelta(days=DAYS_AHEAD)
     upcoming = [f for f in fixtures if f["_k"] and start <= f["_k"] <= end]
     upcoming.sort(key=lambda f: f["_k"])
+    refs = espn_referees(upcoming, team_id) if ARBITROS else {}
     out = []
     for f in upcoming:
         h, a = f["team_h"], f["team_a"]
@@ -751,7 +805,8 @@ def main():
         extra = {}
         c = exp_stat("corners", h, a)
         if c:
-            c = (c[0] * CORNERS_SCALE, c[1] * CORNERS_SCALE)
+            sup = lh - la  # el favorito suele sacar más corners
+            c = (c[0] * CORNERS_SCALE * math.exp(CORNERS_DOM * sup), c[1] * CORNERS_SCALE * math.exp(-CORNERS_DOM * sup))
             tot = c[0] + c[1]
             extra["corners"] = dict(l=round(c[0], 1), v=round(c[1], 1), total=round(tot, 1),
                                     lineas={str(L): round(nb_over(tot, CORNERS_VAR, L), 3) for L in (7.5, 8.5, 9.5, 10.5, 11.5)})
@@ -766,9 +821,13 @@ def main():
         y = exp_stat("amarillas", h, a)
         rr = exp_stat("rojas", h, a)
         if y:
-            ch, ca = (y[0] + (rr[0] if rr else 0)) * CARDS_SCALE, (y[1] + (rr[1] if rr else 0)) * CARDS_SCALE
+            arb = refs.get(f["id"])
+            rf = ref_factor(arb)
+            kf = CARDS_SCALE * math.exp(-CARDS_CLOSE * abs(lh - la)) * ((rf ** CARDS_REF) if rf else 1.0)
+            ch, ca = (y[0] + (rr[0] if rr else 0)) * kf, (y[1] + (rr[1] if rr else 0)) * kf
             tot = ch + ca
             extra["tarjetas"] = dict(l=round(ch, 1), v=round(ca, 1), total=round(tot, 1),
+                                     arbitro=arb or None, arbitro_factor=round(rf, 2) if rf else None,
                                      roja=round(1 - math.exp(-((rr[0] + rr[1]) if rr else 0)), 3),
                                      lineas={str(L): round(nb_over(tot, CARDS_VAR, L), 3) for L in (2.5, 3.5, 4.5, 5.5)})
         fo = exp_stat("faltas", h, a)
@@ -784,6 +843,9 @@ def main():
             if ka: ka["esperadas"] = round(max(st[0] - lh * 0.9, 0), 1)
 
         claves = []
+        rfx = extra.get("tarjetas", {}).get("arbitro_factor")
+        if rfx and abs(rfx - 1) >= 0.12:
+            claves.append(f"Árbitro {extra['tarjetas']['arbitro']}: saca {'más' if rfx > 1 else 'menos'} tarjetas que el promedio ({'+' if rfx > 1 else ''}{round((rfx - 1) * 100)}%).")
         if mk and abs(model[0] - mk[0]) >= 0.1:
             claves.append(f"El modelo y el mercado no coinciden en {name[h]} ({round(model[0]*100)}% vs {round(mk[0]*100)}%): más incertidumbre de lo normal.")
         for t, mom in ((h, mh), (a, ma)):
