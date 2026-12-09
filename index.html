@@ -216,7 +216,7 @@ function matchCard(m){
   const w=[pct(m.pH),pct(m.pD),pct(m.pA)],v=verdict(m),c=m.completo||{};
   let mid=`<b>${esc(hr)}</b>${m.ronda?esc(m.ronda):'Fecha '+esc(m.fecha)}`;
   if(m.estado!=='pendiente'&&m.score[0]!=null){
-    let tag='';if(m.estado==='final'){const o=m.score[0]>m.score[1]?0:m.score[0]===m.score[1]?1:2,p=[m.pH,m.pD,m.pA];tag=p.indexOf(Math.max(...p))===o?'<span class="ok">Acertado</span>':'<span class="no">Fallado</span>'}
+    let tag='';if(m.estado==='final'&&!m.sin_previo){const o=m.score[0]>m.score[1]?0:m.score[0]===m.score[1]?1:2,p=[m.pH,m.pD,m.pA];tag=p.indexOf(Math.max(...p))===o?'<span class="ok">Acertado</span>':'<span class="no">Fallado</span>'}
     mid=`<b>${m.score[0]} - ${m.score[1]}</b>${m.estado==='final'?'Final · '+tag:'<span class="live">En juego</span>'}`;
   }
   const seg=(k,x)=>`<div class="${k}" style="width:${Math.max(x,4)}%">${x>=13?x+'%':''}</div>`;
