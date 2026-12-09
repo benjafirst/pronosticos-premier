@@ -287,9 +287,11 @@ function load(c){
   if(!r.n)pl.push(`<div class="pill"><b>—</b>aciertos reales: se miden desde la próxima fecha</div>`);
   if(r.n)pl.push(`<div class="pill"><b>${pct(r.aciertos/r.n)}%</b>aciertos en vivo (${r.aciertos}/${r.n})</div>`);
   const cs=r.combinadas&&r.combinadas.segura;if(cs&&cs.n)pl.push(`<div class="pill"><b>${cs.ok}/${cs.n}</b>combinadas seguras</div>`);
+  const en=d.entrenamiento;if(en&&en.partidos)pl.push(`<div class="pill"><b>${en.partidos.toLocaleString('es-CL')}</b>partidos usados para entrenar el modelo</div>`);
   $('#pills').innerHTML=pl.join('');
   $('#tabla tbody').innerHTML=d.tabla.map((t,i)=>{const dg=t.gf-t.gc;return`<tr><td>${i+1}. ${esc(t.n)}</td><td>${t.pj}</td><td>${dg>0?'+':''}${dg}</td><td><b>${t.pts}</b></td><td>${fm(t.forma)}</td></tr>`}).join('');
   if(r.ultimos.length)$('#hist').innerHTML=`<h2>Últimos pronósticos</h2><div class="card scroll" style="padding:8px 12px"><table><thead><tr><th>Partido</th><th>Pronóstico</th><th>Resultado</th><th></th></tr></thead><tbody>${r.ultimos.map(v=>{const p=[v.pH,v.pD,v.pA],i=p.indexOf(Math.max(...p)),o=v.res[0]>v.res[1]?0:v.res[0]===v.res[1]?1:2;return`<tr><td>${esc(v.l)} - ${esc(v.v)}</td><td>${['Local','Empate','Visita'][i]} ${pct(p[i])}%</td><td>${v.res[0]}-${v.res[1]}</td><td>${i===o?'<span class="ok">✓</span>':'<span class="no">✗</span>'}</td></tr>`}).join('')}</tbody></table></div>`;
+  if(en&&en.confiabilidad&&en.confiabilidad.length)$('#hist').insertAdjacentHTML('beforeend',`<h2>¿Qué tan confiable es?</h2><div class="card scroll" style="padding:8px 12px"><table><thead><tr><th>Cuando el modelo dice</th><th>Pasó</th><th>Casos</th></tr></thead><tbody>${en.confiabilidad.map(c=>`<tr><td>${esc(c.rango)} <span class="sub">(prom. ${pct(c.dice)}%)</span></td><td><b>${pct(c.paso)}%</b></td><td>${c.n}</td></tr>`).join('')}</tbody></table><p class="sub">Prueba con los ${en.prueba_n} partidos más recientes, que el modelo no usó para entrenarse. Mientras más se parezcan las dos columnas, más confiables son los porcentajes.</p></div>`);
   const today=dk(new Date());
   days=[...new Set(d.partidos.map(m=>dk(new Date(m.f))))].sort();
   sel=days.includes(today)?today:days.find(k=>k>today)||days[days.length-1];
