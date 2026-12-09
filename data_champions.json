@@ -4,7 +4,7 @@
   "nombre": "Champions League",
   "corto": "Champions"
  },
- "actualizado": "2026-12-09T15:05:10.340475+00:00",
+ "actualizado": "2026-12-09T15:22:15.947602+00:00",
  "tabla_titulo": "Tabla de la fase liga",
  "tabla": [
   {
@@ -544,8 +544,8 @@
      ]
     },
     "arriesgada": {
-     "p": 0.252,
-     "cuota": 3.96,
+     "p": 0.255,
+     "cuota": 3.92,
      "patas": [
       {
        "tipo": "res",
@@ -566,10 +566,10 @@
        "p": 0.689
       },
       {
-       "tipo": "corners",
-       "cod": "+8.5",
-       "txt": "Más de 8,5 corners",
-       "p": 0.713
+       "tipo": "tarjetas",
+       "cod": "-4.5",
+       "txt": "Menos de 4,5 tarjetas",
+       "p": 0.719
       }
      ]
     }
@@ -611,14 +611,14 @@
     "valla_v": 0.101,
     "corners": {
      "l": 4.6,
-     "v": 6.0,
-     "total": 10.6,
+     "v": 5.5,
+     "total": 10.1,
      "lineas": {
-      "7.5": 0.81,
-      "8.5": 0.713,
-      "9.5": 0.602,
-      "10.5": 0.487,
-      "11.5": 0.377
+      "7.5": 0.727,
+      "8.5": 0.628,
+      "9.5": 0.527,
+      "10.5": 0.428,
+      "11.5": 0.337
      }
     },
     "remates": {
@@ -630,15 +630,15 @@
      "v": 4.7
     },
     "tarjetas": {
-     "l": 1.5,
-     "v": 1.8,
-     "total": 3.4,
+     "l": 1.6,
+     "v": 1.9,
+     "total": 3.5,
      "roja": null,
      "lineas": {
-      "2.5": 0.633,
-      "3.5": 0.427,
-      "4.5": 0.256,
-      "5.5": 0.138
+      "2.5": 0.659,
+      "3.5": 0.455,
+      "4.5": 0.28,
+      "5.5": 0.155
      }
     },
     "faltas": {
@@ -791,14 +791,14 @@
      ]
     },
     "arriesgada": {
-     "p": 0.253,
-     "cuota": 3.96,
+     "p": 0.251,
+     "cuota": 3.98,
      "patas": [
       {
        "tipo": "res",
-       "cod": "1",
-       "txt": "Gana Villarreal",
-       "p": 0.652
+       "cod": "1X",
+       "txt": "Villarreal gana o empata",
+       "p": 0.823
       },
       {
        "tipo": "goles",
@@ -814,15 +814,9 @@
       },
       {
        "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.874
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.804
+       "cod": "-11.5",
+       "txt": "Menos de 11,5 corners",
+       "p": 0.553
       }
      ]
     }
@@ -863,15 +857,15 @@
     "valla_l": 0.229,
     "valla_v": 0.06,
     "corners": {
-     "l": 6.2,
-     "v": 5.4,
-     "total": 11.6,
+     "l": 6.4,
+     "v": 4.8,
+     "total": 11.3,
      "lineas": {
-      "7.5": 0.876,
-      "8.5": 0.801,
-      "9.5": 0.707,
-      "10.5": 0.601,
-      "11.5": 0.491
+      "7.5": 0.809,
+      "8.5": 0.726,
+      "9.5": 0.633,
+      "10.5": 0.537,
+      "11.5": 0.442
      }
     },
     "remates": {
@@ -883,15 +877,15 @@
      "v": 4.2
     },
     "tarjetas": {
-     "l": 2.0,
-     "v": 1.8,
-     "total": 3.8,
+     "l": 2.1,
+     "v": 1.9,
+     "total": 3.9,
      "roja": null,
      "lineas": {
-      "2.5": 0.707,
-      "3.5": 0.511,
-      "4.5": 0.331,
-      "5.5": 0.193
+      "2.5": 0.732,
+      "3.5": 0.541,
+      "4.5": 0.359,
+      "5.5": 0.216
      }
     },
     "faltas": {
@@ -1008,7 +1002,7 @@
     {
      "titulo": "Champions League recap: Barça defeat Man City, Bayern fall at home to Slavia",
      "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
-     "hace_h": 16
+     "hace_h": 17
     },
     {
      "titulo": "Bayern allow five goals at home in UCL for first time in stunning loss to Slavia",
@@ -1023,7 +1017,7 @@
     {
      "titulo": "Champions League recap: Barça defeat Man City, Bayern fall at home to Slavia",
      "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
-     "hace_h": 16
+     "hace_h": 17
     },
     {
      "titulo": "Bayern allow five goals at home in UCL for first time in stunning loss to Slavia",
@@ -1033,8 +1027,8 @@
    ],
    "combinadas": {
     "segura": {
-     "p": 0.655,
-     "cuota": 1.53,
+     "p": 0.698,
+     "cuota": 1.43,
      "patas": [
       {
        "tipo": "goles",
@@ -1047,12 +1041,6 @@
        "cod": "BTTS",
        "txt": "Ambos marcan",
        "p": 0.758
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.939
       }
      ]
     },
@@ -1081,14 +1069,14 @@
      ]
     },
     "arriesgada": {
-     "p": 0.252,
-     "cuota": 3.96,
+     "p": 0.255,
+     "cuota": 3.92,
      "patas": [
       {
        "tipo": "res",
-       "cod": "1",
-       "txt": "Gana Bayern",
-       "p": 0.598
+       "cod": "1X",
+       "txt": "Bayern gana o empata",
+       "p": 0.78
       },
       {
        "tipo": "goles",
@@ -1103,10 +1091,16 @@
        "p": 0.758
       },
       {
+       "tipo": "corners",
+       "cod": "+9.5",
+       "txt": "Más de 9,5 corners",
+       "p": 0.663
+      },
+      {
        "tipo": "tarjetas",
-       "cod": "-3.5",
-       "txt": "Menos de 3,5 tarjetas",
-       "p": 0.731
+       "cod": "-4.5",
+       "txt": "Menos de 4,5 tarjetas",
+       "p": 0.85
       }
      ]
     }
@@ -1147,15 +1141,15 @@
     "valla_l": 0.191,
     "valla_v": 0.066,
     "corners": {
-     "l": 7.4,
-     "v": 4.5,
-     "total": 11.9,
+     "l": 7.5,
+     "v": 4.1,
+     "total": 11.6,
      "lineas": {
-      "7.5": 0.888,
-      "8.5": 0.817,
-      "9.5": 0.728,
-      "10.5": 0.625,
-      "11.5": 0.516
+      "7.5": 0.828,
+      "8.5": 0.749,
+      "9.5": 0.66,
+      "10.5": 0.565,
+      "11.5": 0.471
      }
     },
     "remates": {
@@ -1168,14 +1162,14 @@
     },
     "tarjetas": {
      "l": 1.3,
-     "v": 1.3,
-     "total": 2.6,
+     "v": 1.4,
+     "total": 2.7,
      "roja": null,
      "lineas": {
-      "2.5": 0.474,
-      "3.5": 0.272,
-      "4.5": 0.138,
-      "5.5": 0.062
+      "2.5": 0.499,
+      "3.5": 0.294,
+      "4.5": 0.153,
+      "5.5": 0.072
      }
     },
     "faltas": {
@@ -1287,7 +1281,7 @@
     {
      "titulo": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
      "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
-     "hace_h": 15
+     "hace_h": 16
     },
     {
      "titulo": "Enzo Maresca: Elliot Anderson's early sub vs. Barcelona due to red card fears",
@@ -1307,12 +1301,12 @@
     {
      "titulo": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
      "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
-     "hace_h": 15
+     "hace_h": 16
     },
     {
      "titulo": "Rodri calls Barça win over former team Man City 'special' and 'emotional'",
      "url": "https://www.espn.com/soccer/story/_/id/50726043/rodri-barcelona-manchester-city-champions-league",
-     "hace_h": 15
+     "hace_h": 16
     }
    ],
    "combinadas": {
@@ -1335,8 +1329,8 @@
      ]
     },
     "media": {
-     "p": 0.458,
-     "cuota": 2.18,
+     "p": 0.467,
+     "cuota": 2.14,
      "patas": [
       {
        "tipo": "res",
@@ -1357,17 +1351,23 @@
        "p": 0.724
       },
       {
-       "tipo": "tarjetas",
-       "cod": "-3.5",
-       "txt": "Menos de 3,5 tarjetas",
-       "p": 0.809
+       "tipo": "corners",
+       "cod": "-11.5",
+       "txt": "Menos de 11,5 corners",
+       "p": 0.826
       }
      ]
     },
     "arriesgada": {
-     "p": 0.252,
+     "p": 0.253,
      "cuota": 3.96,
      "patas": [
+      {
+       "tipo": "res",
+       "cod": "1X",
+       "txt": "Barcelona gana o empata",
+       "p": 0.815
+      },
       {
        "tipo": "goles",
        "cod": "+3.5",
@@ -1382,15 +1382,9 @@
       },
       {
        "tipo": "corners",
-       "cod": "-10.5",
-       "txt": "Menos de 10,5 corners",
-       "p": 0.752
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "-2.5",
-       "txt": "Menos de 2,5 tarjetas",
-       "p": 0.627
+       "cod": "-8.5",
+       "txt": "Menos de 8,5 corners",
+       "p": 0.573
       }
      ]
     }
@@ -1431,15 +1425,15 @@
     "valla_l": 0.229,
     "valla_v": 0.065,
     "corners": {
-     "l": 4.0,
-     "v": 4.5,
-     "total": 8.5,
+     "l": 4.1,
+     "v": 4.1,
+     "total": 8.2,
      "lineas": {
-      "7.5": 0.604,
-      "8.5": 0.476,
-      "9.5": 0.355,
-      "10.5": 0.251,
-      "11.5": 0.168
+      "7.5": 0.534,
+      "8.5": 0.424,
+      "9.5": 0.324,
+      "10.5": 0.24,
+      "11.5": 0.172
      }
     },
     "remates": {
@@ -1452,14 +1446,14 @@
     },
     "tarjetas": {
      "l": 0.6,
-     "v": 1.6,
-     "total": 2.2,
+     "v": 1.7,
+     "total": 2.3,
      "roja": null,
      "lineas": {
-      "2.5": 0.379,
-      "3.5": 0.196,
-      "4.5": 0.089,
-      "5.5": 0.036
+      "2.5": 0.403,
+      "3.5": 0.213,
+      "4.5": 0.099,
+      "5.5": 0.042
      }
     },
     "faltas": {
@@ -1571,7 +1565,7 @@
     {
      "titulo": "Unai Emery 'confused' by Aston Villa's form after matching European champs PSG",
      "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league",
-     "hace_h": 15
+     "hace_h": 16
     },
     {
      "titulo": "PSG stun Aston Villa with late Pacho goal to rescue draw",
@@ -1586,7 +1580,7 @@
     {
      "titulo": "Unai Emery 'confused' by Aston Villa's form after matching European champs PSG",
      "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league",
-     "hace_h": 15
+     "hace_h": 16
     },
     {
      "titulo": "PSG stun Aston Villa with late Pacho goal to rescue draw",
@@ -1619,15 +1613,9 @@
      ]
     },
     "media": {
-     "p": 0.454,
-     "cuota": 2.2,
+     "p": 0.453,
+     "cuota": 2.21,
      "patas": [
-      {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.769
-      },
       {
        "tipo": "goles",
        "cod": "+2.5",
@@ -1641,16 +1629,16 @@
        "p": 0.689
       },
       {
-       "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.922
+       "tipo": "corners",
+       "cod": "+7.5",
+       "txt": "Más de 7,5 corners",
+       "p": 0.764
       }
      ]
     },
     "arriesgada": {
-     "p": 0.257,
-     "cuota": 3.89,
+     "p": 0.251,
+     "cuota": 3.98,
      "patas": [
       {
        "tipo": "res",
@@ -1672,15 +1660,15 @@
       },
       {
        "tipo": "corners",
-       "cod": "+8.5",
-       "txt": "Más de 8,5 corners",
-       "p": 0.758
+       "cod": "+7.5",
+       "txt": "Más de 7,5 corners",
+       "p": 0.764
       },
       {
        "tipo": "tarjetas",
        "cod": "-3.5",
        "txt": "Menos de 3,5 tarjetas",
-       "p": 0.689
+       "p": 0.668
       }
      ]
     }
@@ -1721,15 +1709,15 @@
     "valla_l": 0.162,
     "valla_v": 0.184,
     "corners": {
-     "l": 6.5,
-     "v": 4.6,
-     "total": 11.1,
+     "l": 6.2,
+     "v": 4.4,
+     "total": 10.6,
      "lineas": {
-      "7.5": 0.843,
-      "8.5": 0.756,
-      "9.5": 0.652,
-      "10.5": 0.54,
-      "11.5": 0.429
+      "7.5": 0.765,
+      "8.5": 0.673,
+      "9.5": 0.575,
+      "10.5": 0.476,
+      "11.5": 0.383
      }
     },
     "remates": {
@@ -1741,15 +1729,15 @@
      "v": 6.1
     },
     "tarjetas": {
-     "l": 1.7,
+     "l": 1.8,
      "v": 1.1,
-     "total": 2.8,
+     "total": 2.9,
      "roja": null,
      "lineas": {
-      "2.5": 0.511,
-      "3.5": 0.305,
-      "4.5": 0.16,
-      "5.5": 0.076
+      "2.5": 0.537,
+      "3.5": 0.329,
+      "4.5": 0.178,
+      "5.5": 0.086
      }
     },
     "faltas": {
@@ -1889,8 +1877,8 @@
      ]
     },
     "media": {
-     "p": 0.481,
-     "cuota": 2.08,
+     "p": 0.454,
+     "cuota": 2.2,
      "patas": [
       {
        "tipo": "goles",
@@ -1905,16 +1893,16 @@
        "p": 0.722
       },
       {
-       "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.755
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.712
       }
      ]
     },
     "arriesgada": {
      "p": 0.253,
-     "cuota": 3.96,
+     "cuota": 3.95,
      "patas": [
       {
        "tipo": "res",
@@ -1936,15 +1924,15 @@
       },
       {
        "tipo": "corners",
-       "cod": "-11.5",
-       "txt": "Menos de 11,5 corners",
-       "p": 0.781
+       "cod": "-9.5",
+       "txt": "Menos de 9,5 corners",
+       "p": 0.621
       },
       {
        "tipo": "tarjetas",
-       "cod": "-4.5",
-       "txt": "Menos de 4,5 tarjetas",
-       "p": 0.611
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.769
       }
      ]
     }
@@ -1985,15 +1973,15 @@
     "valla_l": 0.178,
     "valla_v": 0.127,
     "corners": {
-     "l": 3.9,
-     "v": 5.2,
-     "total": 9.1,
+     "l": 3.8,
+     "v": 4.9,
+     "total": 8.7,
      "lineas": {
-      "7.5": 0.673,
-      "8.5": 0.55,
-      "9.5": 0.427,
-      "10.5": 0.315,
-      "11.5": 0.221
+      "7.5": 0.595,
+      "8.5": 0.486,
+      "9.5": 0.383,
+      "10.5": 0.292,
+      "11.5": 0.215
      }
     },
     "remates": {
@@ -2005,15 +1993,15 @@
      "v": 6.0
     },
     "tarjetas": {
-     "l": 2.0,
-     "v": 2.1,
-     "total": 4.1,
+     "l": 2.1,
+     "v": 2.2,
+     "total": 4.2,
      "roja": null,
      "lineas": {
-      "2.5": 0.75,
-      "3.5": 0.565,
-      "4.5": 0.382,
-      "5.5": 0.235
+      "2.5": 0.774,
+      "3.5": 0.595,
+      "4.5": 0.413,
+      "5.5": 0.261
      }
     },
     "faltas": {
@@ -2124,26 +2112,26 @@
    "noticias": [],
    "combinadas": {
     "segura": {
-     "p": 0.651,
-     "cuota": 1.54,
+     "p": 0.655,
+     "cuota": 1.53,
      "patas": [
       {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.74
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.808
       },
       {
-       "tipo": "corners",
-       "cod": "-11.5",
-       "txt": "Menos de 11,5 corners",
-       "p": 0.88
+       "tipo": "tarjetas",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 tarjetas",
+       "p": 0.81
       }
      ]
     },
     "media": {
-     "p": 0.459,
-     "cuota": 2.18,
+     "p": 0.457,
+     "cuota": 2.19,
      "patas": [
       {
        "tipo": "goles",
@@ -2161,13 +2149,13 @@
        "tipo": "corners",
        "cod": "-10.5",
        "txt": "Menos de 10,5 corners",
-       "p": 0.812
+       "p": 0.808
       }
      ]
     },
     "arriesgada": {
-     "p": 0.252,
-     "cuota": 3.97,
+     "p": 0.266,
+     "cuota": 3.76,
      "patas": [
       {
        "tipo": "res",
@@ -2191,7 +2179,7 @@
        "tipo": "corners",
        "cod": "-8.5",
        "txt": "Menos de 8,5 corners",
-       "p": 0.606
+       "p": 0.639
       }
      ]
     }
@@ -2204,7 +2192,7 @@
      ],
      "gol": 0.731,
      "mas15": 0.378,
-     "local_marca": 0.562,
+     "local_marca": 0.563,
      "visita_marca": 0.385,
      "resultado": [
       0.41,
@@ -2232,15 +2220,15 @@
     "valla_l": 0.295,
     "valla_v": 0.206,
     "corners": {
-     "l": 4.9,
-     "v": 3.0,
-     "total": 7.9,
+     "l": 4.8,
+     "v": 2.8,
+     "total": 7.6,
      "lineas": {
-      "7.5": 0.52,
-      "8.5": 0.39,
-      "9.5": 0.276,
-      "10.5": 0.185,
-      "11.5": 0.117
+      "7.5": 0.467,
+      "8.5": 0.359,
+      "9.5": 0.266,
+      "10.5": 0.191,
+      "11.5": 0.132
      }
     },
     "remates": {
@@ -2252,15 +2240,15 @@
      "v": 3.7
     },
     "tarjetas": {
-     "l": 2.6,
-     "v": 3.0,
-     "total": 5.6,
+     "l": 2.8,
+     "v": 3.1,
+     "total": 5.8,
      "roja": null,
      "lineas": {
-      "2.5": 0.902,
-      "3.5": 0.789,
-      "4.5": 0.641,
-      "5.5": 0.481
+      "2.5": 0.916,
+      "3.5": 0.814,
+      "4.5": 0.674,
+      "5.5": 0.518
      }
     },
     "faltas": {
@@ -2371,8 +2359,8 @@
    "noticias": [],
    "combinadas": {
     "segura": {
-     "p": 0.653,
-     "cuota": 1.53,
+     "p": 0.657,
+     "cuota": 1.52,
      "patas": [
       {
        "tipo": "goles",
@@ -2387,16 +2375,16 @@
        "p": 0.724
       },
       {
-       "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.902
+       "tipo": "corners",
+       "cod": "-11.5",
+       "txt": "Menos de 11,5 corners",
+       "p": 0.907
       }
      ]
     },
     "media": {
-     "p": 0.462,
-     "cuota": 2.17,
+     "p": 0.456,
+     "cuota": 2.19,
      "patas": [
       {
        "tipo": "res",
@@ -2420,13 +2408,13 @@
        "tipo": "corners",
        "cod": "-10.5",
        "txt": "Menos de 10,5 corners",
-       "p": 0.872
+       "p": 0.861
       }
      ]
     },
     "arriesgada": {
-     "p": 0.271,
-     "cuota": 3.7,
+     "p": 0.253,
+     "cuota": 3.95,
      "patas": [
       {
        "tipo": "res",
@@ -2448,15 +2436,15 @@
       },
       {
        "tipo": "corners",
-       "cod": "-9.5",
-       "txt": "Menos de 9,5 corners",
-       "p": 0.797
+       "cod": "-8.5",
+       "txt": "Menos de 8,5 corners",
+       "p": 0.715
       },
       {
        "tipo": "tarjetas",
        "cod": "+4.5",
        "txt": "Más de 4,5 tarjetas",
-       "p": 0.641
+       "p": 0.669
       }
      ]
     }
@@ -2497,15 +2485,15 @@
     "valla_l": 0.144,
     "valla_v": 0.158,
     "corners": {
-     "l": 3.0,
-     "v": 4.1,
-     "total": 7.2,
+     "l": 2.9,
+     "v": 4.0,
+     "total": 6.9,
      "lineas": {
-      "7.5": 0.426,
-      "8.5": 0.302,
-      "9.5": 0.201,
-      "10.5": 0.127,
-      "11.5": 0.075
+      "7.5": 0.386,
+      "8.5": 0.285,
+      "9.5": 0.202,
+      "10.5": 0.139,
+      "11.5": 0.093
      }
     },
     "remates": {
@@ -2517,15 +2505,15 @@
      "v": 3.8
     },
     "tarjetas": {
-     "l": 2.8,
-     "v": 2.8,
-     "total": 5.6,
+     "l": 2.9,
+     "v": 2.9,
+     "total": 5.8,
      "roja": null,
      "lineas": {
-      "2.5": 0.903,
-      "3.5": 0.79,
-      "4.5": 0.642,
-      "5.5": 0.483
+      "2.5": 0.917,
+      "3.5": 0.815,
+      "4.5": 0.675,
+      "5.5": 0.519
      }
     },
     "faltas": {
@@ -2667,20 +2655,20 @@
    ],
    "combinadas": {
     "segura": {
-     "p": 0.67,
-     "cuota": 1.49,
+     "p": 0.653,
+     "cuota": 1.53,
      "patas": [
       {
        "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.776
+       "cod": "1X",
+       "txt": "Man Utd gana o empata",
+       "p": 0.748
       },
       {
-       "tipo": "goles",
-       "cod": "+1.5",
-       "txt": "Más de 1,5 goles",
-       "p": 0.856
+       "tipo": "corners",
+       "cod": "-11.5",
+       "txt": "Menos de 11,5 corners",
+       "p": 0.873
       }
      ]
     },
@@ -2710,7 +2698,7 @@
     },
     "arriesgada": {
      "p": 0.256,
-     "cuota": 3.9,
+     "cuota": 3.91,
      "patas": [
       {
        "tipo": "res",
@@ -2732,15 +2720,15 @@
       },
       {
        "tipo": "corners",
-       "cod": "-10.5",
-       "txt": "Menos de 10,5 corners",
-       "p": 0.83
+       "cod": "-8.5",
+       "txt": "Menos de 8,5 corners",
+       "p": 0.65
       },
       {
        "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.665
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.848
       }
      ]
     }
@@ -2782,14 +2770,14 @@
     "valla_v": 0.132,
     "corners": {
      "l": 4.5,
-     "v": 3.2,
-     "total": 7.7,
+     "v": 3.0,
+     "total": 7.5,
      "lineas": {
-      "7.5": 0.502,
-      "8.5": 0.373,
-      "9.5": 0.261,
-      "10.5": 0.173,
-      "11.5": 0.108
+      "7.5": 0.454,
+      "8.5": 0.347,
+      "9.5": 0.255,
+      "10.5": 0.181,
+      "11.5": 0.125
      }
     },
     "remates": {
@@ -2801,15 +2789,15 @@
      "v": 4.9
     },
     "tarjetas": {
-     "l": 2.2,
-     "v": 2.5,
-     "total": 4.7,
+     "l": 2.3,
+     "v": 2.6,
+     "total": 4.9,
      "roja": null,
      "lineas": {
-      "2.5": 0.824,
-      "3.5": 0.666,
-      "4.5": 0.49,
-      "5.5": 0.329
+      "2.5": 0.844,
+      "3.5": 0.695,
+      "4.5": 0.523,
+      "5.5": 0.36
      }
     },
     "faltas": {
@@ -2942,8 +2930,8 @@
    "noticias": [],
    "combinadas": {
     "segura": {
-     "p": 0.661,
-     "cuota": 1.51,
+     "p": 0.65,
+     "cuota": 1.54,
      "patas": [
       {
        "tipo": "goles",
@@ -2961,13 +2949,13 @@
        "tipo": "corners",
        "cod": "-10.5",
        "txt": "Menos de 10,5 corners",
-       "p": 0.919
+       "p": 0.905
       }
      ]
     },
     "media": {
-     "p": 0.454,
-     "cuota": 2.2,
+     "p": 0.476,
+     "cuota": 2.1,
      "patas": [
       {
        "tipo": "res",
@@ -2989,15 +2977,15 @@
       },
       {
        "tipo": "corners",
-       "cod": "-9.5",
-       "txt": "Menos de 9,5 corners",
-       "p": 0.863
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.905
       }
      ]
     },
     "arriesgada": {
-     "p": 0.273,
-     "cuota": 3.66,
+     "p": 0.257,
+     "cuota": 3.9,
      "patas": [
       {
        "tipo": "res",
@@ -3019,15 +3007,15 @@
       },
       {
        "tipo": "corners",
-       "cod": "-8.5",
-       "txt": "Menos de 8,5 corners",
-       "p": 0.78
+       "cod": "-7.5",
+       "txt": "Menos de 7,5 corners",
+       "p": 0.695
       },
       {
        "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.665
+       "cod": "+3.5",
+       "txt": "Más de 3,5 tarjetas",
+       "p": 0.701
       }
      ]
     }
@@ -3058,15 +3046,15 @@
     "valla_l": 0.131,
     "valla_v": 0.177,
     "corners": {
-     "l": 4.5,
+     "l": 4.3,
      "v": 2.0,
-     "total": 6.5,
+     "total": 6.2,
      "lineas": {
-      "7.5": 0.336,
-      "8.5": 0.224,
-      "9.5": 0.14,
-      "10.5": 0.082,
-      "11.5": 0.046
+      "7.5": 0.309,
+      "8.5": 0.218,
+      "9.5": 0.148,
+      "10.5": 0.097,
+      "11.5": 0.062
      }
     },
     "remates": {
@@ -3078,15 +3066,15 @@
      "v": 4.4
     },
     "tarjetas": {
-     "l": 2.3,
-     "v": 2.4,
-     "total": 4.7,
+     "l": 2.4,
+     "v": 2.5,
+     "total": 4.9,
      "roja": null,
      "lineas": {
-      "2.5": 0.827,
-      "3.5": 0.67,
-      "4.5": 0.495,
-      "5.5": 0.333
+      "2.5": 0.847,
+      "3.5": 0.699,
+      "4.5": 0.528,
+      "5.5": 0.365
      }
     },
     "faltas": {
@@ -3218,26 +3206,26 @@
    "noticias": [],
    "combinadas": {
     "segura": {
-     "p": 0.653,
-     "cuota": 1.53,
+     "p": 0.65,
+     "cuota": 1.54,
      "patas": [
       {
-       "tipo": "goles",
-       "cod": "-3.5",
-       "txt": "Menos de 3,5 goles",
-       "p": 0.762
+       "tipo": "res",
+       "cod": "X2",
+       "txt": "Shakhtar gana o empata",
+       "p": 0.77
       },
       {
        "tipo": "tarjetas",
        "cod": "-5.5",
        "txt": "Menos de 5,5 tarjetas",
-       "p": 0.857
+       "p": 0.844
       }
      ]
     },
     "media": {
-     "p": 0.458,
-     "cuota": 2.18,
+     "p": 0.451,
+     "cuota": 2.22,
      "patas": [
       {
        "tipo": "res",
@@ -3255,13 +3243,13 @@
        "tipo": "tarjetas",
        "cod": "-5.5",
        "txt": "Menos de 5,5 tarjetas",
-       "p": 0.857
+       "p": 0.844
       }
      ]
     },
     "arriesgada": {
-     "p": 0.251,
-     "cuota": 3.99,
+     "p": 0.258,
+     "cuota": 3.87,
      "patas": [
       {
        "tipo": "res",
@@ -3279,13 +3267,13 @@
        "tipo": "corners",
        "cod": "-9.5",
        "txt": "Menos de 9,5 corners",
-       "p": 0.732
+       "p": 0.733
       },
       {
        "tipo": "tarjetas",
        "cod": "+2.5",
        "txt": "Más de 2,5 tarjetas",
-       "p": 0.641
+       "p": 0.66
       }
      ]
     }
@@ -3316,15 +3304,15 @@
     "valla_l": 0.217,
     "valla_v": 0.385,
     "corners": {
-     "l": 2.3,
+     "l": 2.2,
      "v": 5.4,
-     "total": 7.8,
+     "total": 7.6,
      "lineas": {
-      "7.5": 0.51,
-      "8.5": 0.38,
-      "9.5": 0.268,
-      "10.5": 0.178,
-      "11.5": 0.112
+      "7.5": 0.465,
+      "8.5": 0.357,
+      "9.5": 0.264,
+      "10.5": 0.189,
+      "11.5": 0.131
      }
     },
     "remates": {
@@ -3336,15 +3324,15 @@
      "v": 5.3
     },
     "tarjetas": {
-     "l": 1.7,
+     "l": 1.8,
      "v": 1.7,
-     "total": 3.4,
+     "total": 3.5,
      "roja": null,
      "lineas": {
-      "2.5": 0.637,
-      "3.5": 0.431,
-      "4.5": 0.259,
-      "5.5": 0.14
+      "2.5": 0.663,
+      "3.5": 0.459,
+      "4.5": 0.284,
+      "5.5": 0.158
      }
     },
     "faltas": {
@@ -3500,8 +3488,8 @@
    ],
    "combinadas": {
     "segura": {
-     "p": 0.667,
-     "cuota": 1.5,
+     "p": 0.662,
+     "cuota": 1.51,
      "patas": [
       {
        "tipo": "goles",
@@ -3519,13 +3507,13 @@
        "tipo": "tarjetas",
        "cod": "-5.5",
        "txt": "Menos de 5,5 tarjetas",
-       "p": 0.946
+       "p": 0.939
       }
      ]
     },
     "media": {
-     "p": 0.483,
-     "cuota": 2.07,
+     "p": 0.479,
+     "cuota": 2.09,
      "patas": [
       {
        "tipo": "res",
@@ -3549,13 +3537,13 @@
        "tipo": "tarjetas",
        "cod": "-5.5",
        "txt": "Menos de 5,5 tarjetas",
-       "p": 0.946
+       "p": 0.939
       }
      ]
     },
     "arriesgada": {
-     "p": 0.253,
-     "cuota": 3.95,
+     "p": 0.255,
+     "cuota": 3.93,
      "patas": [
       {
        "tipo": "res",
@@ -3579,13 +3567,13 @@
        "tipo": "corners",
        "cod": "-9.5",
        "txt": "Menos de 9,5 corners",
-       "p": 0.661
+       "p": 0.683
       },
       {
        "tipo": "tarjetas",
        "cod": "-3.5",
        "txt": "Menos de 3,5 tarjetas",
-       "p": 0.751
+       "p": 0.731
       }
      ]
     }
@@ -3616,15 +3604,15 @@
     "valla_l": 0.181,
     "valla_v": 0.144,
     "corners": {
-     "l": 4.8,
-     "v": 3.6,
-     "total": 8.4,
+     "l": 4.7,
+     "v": 3.4,
+     "total": 8.1,
      "lineas": {
-      "7.5": 0.594,
-      "8.5": 0.465,
-      "9.5": 0.344,
-      "10.5": 0.242,
-      "11.5": 0.161
+      "7.5": 0.528,
+      "8.5": 0.418,
+      "9.5": 0.319,
+      "10.5": 0.235,
+      "11.5": 0.168
      }
     },
     "remates": {
@@ -3636,15 +3624,15 @@
      "v": 5.3
     },
     "tarjetas": {
-     "l": 1.3,
-     "v": 1.1,
-     "total": 2.5,
+     "l": 1.4,
+     "v": 1.2,
+     "total": 2.6,
      "roja": null,
      "lineas": {
-      "2.5": 0.438,
-      "3.5": 0.242,
-      "4.5": 0.117,
-      "5.5": 0.051
+      "2.5": 0.463,
+      "3.5": 0.262,
+      "4.5": 0.131,
+      "5.5": 0.059
      }
     },
     "faltas": {
@@ -3774,20 +3762,20 @@
    "noticias": [],
    "combinadas": {
     "segura": {
-     "p": 0.651,
-     "cuota": 1.54,
+     "p": 0.689,
+     "cuota": 1.45,
      "patas": [
       {
        "tipo": "corners",
-       "cod": "+8.5",
-       "txt": "Más de 8,5 corners",
-       "p": 0.874
+       "cod": "+7.5",
+       "txt": "Más de 7,5 corners",
+       "p": 0.867
       },
       {
        "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.745
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.795
       }
      ]
     },
@@ -3810,8 +3798,8 @@
      ]
     },
     "arriesgada": {
-     "p": 0.26,
-     "cuota": 3.85,
+     "p": 0.252,
+     "cuota": 3.97,
      "patas": [
       {
        "tipo": "res",
@@ -3833,15 +3821,9 @@
       },
       {
        "tipo": "corners",
-       "cod": "+8.5",
-       "txt": "Más de 8,5 corners",
-       "p": 0.874
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.745
+       "cod": "+10.5",
+       "txt": "Más de 10,5 corners",
+       "p": 0.631
       }
      ]
     }
@@ -3872,15 +3854,15 @@
     "valla_l": 0.251,
     "valla_v": 0.211,
     "corners": {
-     "l": 6.5,
-     "v": 6.3,
-     "total": 12.8,
+     "l": 6.3,
+     "v": 6.0,
+     "total": 12.3,
      "lineas": {
-      "7.5": 0.928,
-      "8.5": 0.875,
-      "9.5": 0.804,
-      "10.5": 0.716,
-      "11.5": 0.617
+      "7.5": 0.868,
+      "8.5": 0.801,
+      "9.5": 0.722,
+      "10.5": 0.633,
+      "11.5": 0.542
      }
     },
     "remates": {
@@ -3892,15 +3874,15 @@
      "v": 4.9
     },
     "tarjetas": {
-     "l": 1.3,
-     "v": 2.9,
-     "total": 4.2,
+     "l": 1.4,
+     "v": 3.0,
+     "total": 4.4,
      "roja": null,
      "lineas": {
-      "2.5": 0.769,
-      "3.5": 0.59,
-      "4.5": 0.408,
-      "5.5": 0.256
+      "2.5": 0.792,
+      "3.5": 0.62,
+      "4.5": 0.439,
+      "5.5": 0.283
      }
     },
     "faltas": {
@@ -4050,8 +4032,8 @@
      ]
     },
     "media": {
-     "p": 0.452,
-     "cuota": 2.21,
+     "p": 0.52,
+     "cuota": 1.92,
      "patas": [
       {
        "tipo": "res",
@@ -4070,18 +4052,12 @@
        "cod": "BTTS",
        "txt": "Ambos marcan",
        "p": 0.703
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.869
       }
      ]
     },
     "arriesgada": {
-     "p": 0.256,
-     "cuota": 3.91,
+     "p": 0.253,
+     "cuota": 3.95,
      "patas": [
       {
        "tipo": "res",
@@ -4105,13 +4081,13 @@
        "tipo": "corners",
        "cod": "+8.5",
        "txt": "Más de 8,5 corners",
-       "p": 0.652
+       "p": 0.576
       },
       {
        "tipo": "tarjetas",
-       "cod": "-4.5",
-       "txt": "Menos de 4,5 tarjetas",
-       "p": 0.754
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.844
       }
      ]
     }
@@ -4143,14 +4119,14 @@
     "valla_v": 0.106,
     "corners": {
      "l": 5.3,
-     "v": 4.7,
-     "total": 10.0,
+     "v": 4.4,
+     "total": 9.6,
      "lineas": {
-      "7.5": 0.761,
-      "8.5": 0.652,
-      "9.5": 0.534,
-      "10.5": 0.417,
-      "11.5": 0.311
+      "7.5": 0.683,
+      "8.5": 0.579,
+      "9.5": 0.475,
+      "10.5": 0.378,
+      "11.5": 0.291
      }
     },
     "remates": {
@@ -4162,15 +4138,15 @@
      "v": 4.1
     },
     "tarjetas": {
-     "l": 1.2,
-     "v": 2.1,
-     "total": 3.3,
+     "l": 1.3,
+     "v": 2.2,
+     "total": 3.5,
      "roja": null,
      "lineas": {
-      "2.5": 0.625,
-      "3.5": 0.417,
-      "4.5": 0.248,
-      "5.5": 0.132
+      "2.5": 0.651,
+      "3.5": 0.446,
+      "4.5": 0.272,
+      "5.5": 0.149
      }
     },
     "faltas": {
@@ -4303,20 +4279,20 @@
    "noticias": [],
    "combinadas": {
     "segura": {
-     "p": 0.66,
+     "p": 0.662,
      "cuota": 1.51,
      "patas": [
       {
        "tipo": "corners",
        "cod": "-11.5",
        "txt": "Menos de 11,5 corners",
-       "p": 0.741
+       "p": 0.755
       },
       {
        "tipo": "tarjetas",
        "cod": "-4.5",
        "txt": "Menos de 4,5 tarjetas",
-       "p": 0.891
+       "p": 0.878
       }
      ]
     },
@@ -4345,8 +4321,8 @@
      ]
     },
     "arriesgada": {
-     "p": 0.259,
-     "cuota": 3.87,
+     "p": 0.25,
+     "cuota": 4.0,
      "patas": [
       {
        "tipo": "res",
@@ -4367,16 +4343,10 @@
        "p": 0.649
       },
       {
-       "tipo": "corners",
-       "cod": "-10.5",
-       "txt": "Menos de 10,5 corners",
-       "p": 0.641
-      },
-      {
        "tipo": "tarjetas",
-       "cod": "-4.5",
-       "txt": "Menos de 4,5 tarjetas",
-       "p": 0.891
+       "cod": "-2.5",
+       "txt": "Menos de 2,5 tarjetas",
+       "p": 0.553
       }
      ]
     }
@@ -4407,15 +4377,15 @@
     "valla_l": 0.169,
     "valla_v": 0.226,
     "corners": {
-     "l": 5.5,
-     "v": 4.0,
-     "total": 9.5,
+     "l": 5.2,
+     "v": 3.9,
+     "total": 9.1,
      "lineas": {
-      "7.5": 0.716,
-      "8.5": 0.598,
-      "9.5": 0.477,
-      "10.5": 0.362,
-      "11.5": 0.261
+      "7.5": 0.635,
+      "8.5": 0.527,
+      "9.5": 0.423,
+      "10.5": 0.329,
+      "11.5": 0.247
      }
     },
     "remates": {
@@ -4427,15 +4397,15 @@
      "v": 4.0
     },
     "tarjetas": {
-     "l": 1.4,
+     "l": 1.5,
      "v": 1.0,
-     "total": 2.4,
+     "total": 2.5,
      "roja": null,
      "lineas": {
-      "2.5": 0.415,
-      "3.5": 0.223,
-      "4.5": 0.106,
-      "5.5": 0.045
+      "2.5": 0.439,
+      "3.5": 0.243,
+      "4.5": 0.118,
+      "5.5": 0.052
      }
     },
     "faltas": {
@@ -4591,8 +4561,8 @@
      ]
     },
     "media": {
-     "p": 0.457,
-     "cuota": 2.19,
+     "p": 0.473,
+     "cuota": 2.12,
      "patas": [
       {
        "tipo": "res",
@@ -4613,16 +4583,16 @@
        "p": 0.701
       },
       {
-       "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.851
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.881
       }
      ]
     },
     "arriesgada": {
-     "p": 0.253,
-     "cuota": 3.95,
+     "p": 0.25,
+     "cuota": 4.0,
      "patas": [
       {
        "tipo": "res",
@@ -4643,10 +4613,10 @@
        "p": 0.701
       },
       {
-       "tipo": "tarjetas",
-       "cod": "-3.5",
-       "txt": "Menos de 3,5 tarjetas",
-       "p": 0.627
+       "tipo": "corners",
+       "cod": "+9.5",
+       "txt": "Más de 9,5 corners",
+       "p": 0.619
       }
      ]
     }
@@ -4677,15 +4647,15 @@
     "valla_l": 0.244,
     "valla_v": 0.077,
     "corners": {
-     "l": 8.0,
-     "v": 3.2,
-     "total": 11.2,
+     "l": 8.1,
+     "v": 2.9,
+     "total": 11.1,
      "lineas": {
-      "7.5": 0.854,
-      "8.5": 0.77,
-      "9.5": 0.669,
-      "10.5": 0.559,
-      "11.5": 0.448
+      "7.5": 0.797,
+      "8.5": 0.712,
+      "9.5": 0.617,
+      "10.5": 0.52,
+      "11.5": 0.426
      }
     },
     "remates": {
@@ -4698,14 +4668,14 @@
     },
     "tarjetas": {
      "l": 1.3,
-     "v": 1.8,
-     "total": 3.1,
+     "v": 1.9,
+     "total": 3.2,
      "roja": null,
      "lineas": {
-      "2.5": 0.573,
-      "3.5": 0.364,
-      "4.5": 0.205,
-      "5.5": 0.104
+      "2.5": 0.599,
+      "3.5": 0.391,
+      "4.5": 0.226,
+      "5.5": 0.117
      }
     },
     "faltas": {
@@ -4837,8 +4807,8 @@
    "noticias": [],
    "combinadas": {
     "segura": {
-     "p": 0.68,
-     "cuota": 1.47,
+     "p": 0.67,
+     "cuota": 1.49,
      "patas": [
       {
        "tipo": "goles",
@@ -4850,31 +4820,37 @@
        "tipo": "tarjetas",
        "cod": "-5.5",
        "txt": "Menos de 5,5 tarjetas",
-       "p": 0.857
+       "p": 0.844
       }
      ]
     },
     "media": {
-     "p": 0.453,
-     "cuota": 2.21,
+     "p": 0.454,
+     "cuota": 2.2,
      "patas": [
       {
        "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.706
+       "cod": "X2",
+       "txt": "Atlético gana o empata",
+       "p": 0.674
+      },
+      {
+       "tipo": "goles",
+       "cod": "-3.5",
+       "txt": "Menos de 3,5 goles",
+       "p": 0.794
       },
       {
        "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.641
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.844
       }
      ]
     },
     "arriesgada": {
-     "p": 0.254,
-     "cuota": 3.94,
+     "p": 0.252,
+     "cuota": 3.97,
      "patas": [
       {
        "tipo": "res",
@@ -4890,15 +4866,15 @@
       },
       {
        "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.733
+       "cod": "-11.5",
+       "txt": "Menos de 11,5 corners",
+       "p": 0.738
       },
       {
        "tipo": "tarjetas",
        "cod": "-5.5",
        "txt": "Menos de 5,5 tarjetas",
-       "p": 0.857
+       "p": 0.844
       }
      ]
     }
@@ -4929,15 +4905,15 @@
     "valla_l": 0.296,
     "valla_v": 0.33,
     "corners": {
-     "l": 6.0,
-     "v": 3.7,
-     "total": 9.7,
+     "l": 5.7,
+     "v": 3.6,
+     "total": 9.3,
      "lineas": {
-      "7.5": 0.733,
-      "8.5": 0.618,
-      "9.5": 0.497,
-      "10.5": 0.382,
-      "11.5": 0.279
+      "7.5": 0.652,
+      "8.5": 0.545,
+      "9.5": 0.441,
+      "10.5": 0.345,
+      "11.5": 0.262
      }
     },
     "remates": {
@@ -4950,14 +4926,14 @@
     },
     "tarjetas": {
      "l": 1.3,
-     "v": 2.1,
-     "total": 3.4,
+     "v": 2.2,
+     "total": 3.5,
      "roja": null,
      "lineas": {
-      "2.5": 0.636,
-      "3.5": 0.43,
-      "4.5": 0.258,
-      "5.5": 0.14
+      "2.5": 0.662,
+      "3.5": 0.458,
+      "4.5": 0.283,
+      "5.5": 0.157
      }
     },
     "faltas": {
@@ -5086,27 +5062,9 @@
    "ultima_hora": [],
    "noticias": [],
    "combinadas": {
-    "segura": {
-     "p": 0.658,
-     "cuota": 1.52,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "1X",
-       "txt": "Stuttgart gana o empata",
-       "p": 0.779
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.844
-      }
-     ]
-    },
     "media": {
-     "p": 0.474,
-     "cuota": 2.11,
+     "p": 0.459,
+     "cuota": 2.18,
      "patas": [
       {
        "tipo": "goles",
@@ -5124,13 +5082,13 @@
        "tipo": "tarjetas",
        "cod": "-5.5",
        "txt": "Menos de 5,5 tarjetas",
-       "p": 0.844
+       "p": 0.818
       }
      ]
     },
     "arriesgada": {
-     "p": 0.251,
-     "cuota": 3.98,
+     "p": 0.253,
+     "cuota": 3.95,
      "patas": [
       {
        "tipo": "res",
@@ -5151,10 +5109,10 @@
        "p": 0.562
       },
       {
-       "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.66
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.664
       }
      ]
     }
@@ -5186,14 +5144,14 @@
     "valla_v": 0.162,
     "corners": {
      "l": 5.8,
-     "v": 3.7,
-     "total": 9.5,
+     "v": 3.4,
+     "total": 9.2,
      "lineas": {
-      "7.5": 0.711,
-      "8.5": 0.593,
-      "9.5": 0.471,
-      "10.5": 0.357,
-      "11.5": 0.257
+      "7.5": 0.641,
+      "8.5": 0.533,
+      "9.5": 0.429,
+      "10.5": 0.334,
+      "11.5": 0.252
      }
     },
     "remates": {
@@ -5205,15 +5163,15 @@
      "v": 2.3
     },
     "tarjetas": {
-     "l": 1.4,
-     "v": 2.1,
-     "total": 3.5,
+     "l": 1.5,
+     "v": 2.2,
+     "total": 3.7,
      "roja": null,
      "lineas": {
-      "2.5": 0.667,
-      "3.5": 0.464,
-      "4.5": 0.287,
-      "5.5": 0.161
+      "2.5": 0.692,
+      "3.5": 0.493,
+      "4.5": 0.314,
+      "5.5": 0.18
      }
     },
     "faltas": {
@@ -5252,8 +5210,8 @@
  "combinada_dia": {
   "2026-12-09": {
    "segura": {
-    "p": 0.712,
-    "cuota": 1.4,
+    "p": 0.705,
+    "cuota": 1.42,
     "patas": [
      {
       "partido": "Betis - Como",
@@ -5272,18 +5230,18 @@
       "p": 0.893
      },
      {
-      "partido": "Liverpool - FC Porto",
-      "id": "401915369",
-      "tipo": "tarjetas",
-      "cod": "-5.5",
-      "txt": "Menos de 5,5 tarjetas",
-      "p": 0.892
+      "partido": "Arsenal - Real Madrid",
+      "id": "401915367",
+      "tipo": "goles",
+      "cod": "+1.5",
+      "txt": "Más de 1,5 goles",
+      "p": 0.883
      }
     ]
    },
    "arriesgada": {
-    "p": 0.563,
-    "cuota": 1.78,
+    "p": 0.545,
+    "cuota": 1.83,
     "patas": [
      {
       "partido": "Betis - Como",
@@ -5302,12 +5260,20 @@
       "p": 0.893
      },
      {
+      "partido": "Arsenal - Real Madrid",
+      "id": "401915367",
+      "tipo": "goles",
+      "cod": "+1.5",
+      "txt": "Más de 1,5 goles",
+      "p": 0.883
+     },
+     {
       "partido": "Liverpool - FC Porto",
       "id": "401915369",
       "tipo": "tarjetas",
       "cod": "-5.5",
       "txt": "Menos de 5,5 tarjetas",
-      "p": 0.892
+      "p": 0.881
      },
      {
       "partido": "Lens - Bodo/Glimt",
@@ -5315,15 +5281,7 @@
       "tipo": "tarjetas",
       "cod": "-4.5",
       "txt": "Menos de 4,5 tarjetas",
-      "p": 0.891
-     },
-     {
-      "partido": "S Bratislava - Shakhtar",
-      "id": "401915282",
-      "tipo": "corners",
-      "cod": "-11.5",
-      "txt": "Menos de 11,5 corners",
-      "p": 0.887
+      "p": 0.878
      }
     ]
    }
