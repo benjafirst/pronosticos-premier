@@ -4,7 +4,7 @@
   "nombre": "Champions League",
   "corto": "Champions"
  },
- "actualizado": "2026-12-09T18:30:01.163677+00:00",
+ "actualizado": "2026-12-09T20:34:58.706387+00:00",
  "tabla_titulo": "Tabla de la fase liga",
  "tabla": [
   {
@@ -42,14 +42,25 @@
   },
   {
    "n": "Como",
-   "pj": 5,
+   "pj": 6,
    "g": 4,
-   "e": 0,
+   "e": 1,
    "p": 1,
    "gf": 20.0,
    "gc": 6.0,
-   "pts": 12,
-   "forma": "WLWWW"
+   "pts": 13,
+   "forma": "LWWWD"
+  },
+  {
+   "n": "Betis",
+   "pj": 6,
+   "g": 4,
+   "e": 1,
+   "p": 1,
+   "gf": 10.0,
+   "gc": 6.0,
+   "pts": 13,
+   "forma": "WWLWD"
   },
   {
    "n": "Liverpool",
@@ -59,17 +70,6 @@
    "p": 1,
    "gf": 17.0,
    "gc": 10.0,
-   "pts": 12,
-   "forma": "WWWLW"
-  },
-  {
-   "n": "Betis",
-   "pj": 5,
-   "g": 4,
-   "e": 0,
-   "p": 1,
-   "gf": 10.0,
-   "gc": 6.0,
    "pts": 12,
    "forma": "WWWLW"
   },
@@ -206,6 +206,17 @@
    "forma": "DLDWW"
   },
   {
+   "n": "Shakhtar",
+   "pj": 6,
+   "g": 2,
+   "e": 1,
+   "p": 3,
+   "gf": 7.0,
+   "gc": 5.0,
+   "pts": 7,
+   "forma": "WLLLW"
+  },
+  {
    "n": "Stuttgart",
    "pj": 5,
    "g": 2,
@@ -305,17 +316,6 @@
    "forma": "LLLWW"
   },
   {
-   "n": "Shakhtar",
-   "pj": 5,
-   "g": 1,
-   "e": 1,
-   "p": 3,
-   "gf": 4.0,
-   "gc": 5.0,
-   "pts": 4,
-   "forma": "DWLLL"
-  },
-  {
    "n": "Slavia Prague",
    "pj": 6,
    "g": 1,
@@ -394,12 +394,12 @@
   },
   {
    "n": "S Bratislava",
-   "pj": 5,
+   "pj": 6,
    "g": 0,
    "e": 0,
-   "p": 5,
+   "p": 6,
    "gf": 1.0,
-   "gc": 19.0,
+   "gc": 22.0,
    "pts": 0,
    "forma": "LLLLL"
   }
@@ -461,31 +461,31 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.564,
-   "pD": 0.205,
-   "pA": 0.23,
+   "pH": 0.561,
+   "pD": 0.204,
+   "pA": 0.235,
    "modelo": [
-    0.564,
-    0.205,
-    0.23
+    0.561,
+    0.204,
+    0.235
    ],
    "mercado": null,
-   "over": 0.72,
-   "btts": 0.689,
+   "over": 0.731,
+   "btts": 0.7,
    "xg": [
-    2.29,
-    1.44
+    2.32,
+    1.48
    ],
    "marcadores": [
     [
      2,
      1,
-     0.091
+     0.089
     ],
     [
      1,
      1,
-     0.083
+     0.081
     ],
     [
      3,
@@ -502,80 +502,80 @@
    "noticias": [],
    "combinadas": {
     "segura": {
-     "p": 0.689,
-     "cuota": 1.45,
+     "p": 0.7,
+     "cuota": 1.43,
      "patas": [
       {
        "tipo": "goles",
        "cod": "+1.5",
        "txt": "Más de 1,5 goles",
-       "p": 0.89
+       "p": 0.896
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.689
+       "p": 0.7
       }
      ]
     },
     "media": {
-     "p": 0.466,
-     "cuota": 2.14,
+     "p": 0.456,
+     "cuota": 2.19,
      "patas": [
+      {
+       "tipo": "res",
+       "cod": "1X",
+       "txt": "Viking FK gana o empata",
+       "p": 0.765
+      },
       {
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.72
+       "p": 0.731
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.689
-      },
-      {
-       "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.77
+       "p": 0.7
       }
      ]
     },
     "arriesgada": {
-     "p": 0.26,
-     "cuota": 3.85,
+     "p": 0.252,
+     "cuota": 3.97,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.795
+       "p": 0.796
       },
       {
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.72
+       "p": 0.731
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.689
+       "p": 0.7
       },
       {
        "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.77
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.572
       },
       {
        "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.66
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.844
       }
      ]
     }
@@ -583,17 +583,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      1.07,
-      0.52
+      1.08,
+      0.54
      ],
-     "gol": 0.797,
-     "mas15": 0.473,
-     "local_marca": 0.657,
-     "visita_marca": 0.407,
+     "gol": 0.802,
+     "mas15": 0.482,
+     "local_marca": 0.662,
+     "visita_marca": 0.416,
      "resultado": [
       0.488,
-      0.334,
-      0.178
+      0.331,
+      0.182
      ],
      "marcador": [
       1,
@@ -611,29 +611,29 @@
       ]
      }
     ],
-    "mas15": 0.89,
-    "mas35": 0.512,
-    "valla_l": 0.238,
-    "valla_v": 0.101,
+    "mas15": 0.896,
+    "mas35": 0.527,
+    "valla_l": 0.228,
+    "valla_v": 0.098,
     "corners": {
      "l": 4.6,
      "v": 5.5,
      "total": 10.1,
      "lineas": {
-      "7.5": 0.772,
+      "7.5": 0.773,
       "8.5": 0.666,
       "9.5": 0.549,
-      "10.5": 0.432,
+      "10.5": 0.433,
       "11.5": 0.325
      }
     },
     "remates": {
-     "l": 16.2,
-     "v": 15.8
+     "l": 16.1,
+     "v": 16.0
     },
     "al_arco": {
      "l": 6.3,
-     "v": 4.7
+     "v": 4.8
     },
     "tarjetas": {
      "l": 1.6,
@@ -648,7 +648,7 @@
      }
     },
     "faltas": {
-     "l": 12.1,
+     "l": 12.0,
      "v": 11.0
     }
    },
@@ -714,20 +714,20 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.652,
-   "pD": 0.171,
-   "pA": 0.177,
+   "pH": 0.648,
+   "pD": 0.172,
+   "pA": 0.18,
    "modelo": [
-    0.652,
-    0.171,
-    0.177
+    0.648,
+    0.172,
+    0.18
    ],
    "mercado": null,
    "over": 0.801,
-   "btts": 0.727,
+   "btts": 0.729,
    "xg": [
-    2.82,
-    1.47
+    2.8,
+    1.48
    ],
    "marcadores": [
     [
@@ -755,8 +755,8 @@
    "noticias": [],
    "combinadas": {
     "segura": {
-     "p": 0.668,
-     "cuota": 1.5,
+     "p": 0.669,
+     "cuota": 1.49,
      "patas": [
       {
        "tipo": "goles",
@@ -768,55 +768,55 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.727
+       "p": 0.729
       }
      ]
     },
     "media": {
-     "p": 0.454,
-     "cuota": 2.2,
+     "p": 0.453,
+     "cuota": 2.21,
      "patas": [
       {
        "tipo": "res",
        "cod": "1X",
        "txt": "Villarreal gana o empata",
-       "p": 0.823
+       "p": 0.82
       },
       {
        "tipo": "goles",
        "cod": "+3.5",
        "txt": "Más de 3,5 goles",
-       "p": 0.621
+       "p": 0.62
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.727
+       "p": 0.729
       }
      ]
     },
     "arriesgada": {
-     "p": 0.252,
-     "cuota": 3.97,
+     "p": 0.251,
+     "cuota": 3.98,
      "patas": [
       {
        "tipo": "res",
        "cod": "1X",
        "txt": "Villarreal gana o empata",
-       "p": 0.823
+       "p": 0.82
       },
       {
        "tipo": "goles",
        "cod": "+3.5",
        "txt": "Más de 3,5 goles",
-       "p": 0.621
+       "p": 0.62
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.727
+       "p": 0.729
       },
       {
        "tipo": "corners",
@@ -839,14 +839,14 @@
       1.24,
       0.61
      ],
-     "gol": 0.844,
+     "gol": 0.843,
      "mas15": 0.553,
-     "local_marca": 0.712,
-     "visita_marca": 0.457,
+     "local_marca": 0.71,
+     "visita_marca": 0.459,
      "resultado": [
-      0.518,
-      0.3,
-      0.182
+      0.515,
+      0.301,
+      0.184
      ],
      "marcador": [
       1,
@@ -865,15 +865,15 @@
      }
     ],
     "mas15": 0.93,
-    "mas35": 0.621,
-    "valla_l": 0.229,
-    "valla_v": 0.06,
+    "mas35": 0.62,
+    "valla_l": 0.227,
+    "valla_v": 0.061,
     "corners": {
      "l": 6.4,
-     "v": 4.8,
+     "v": 4.9,
      "total": 11.3,
      "lineas": {
-      "7.5": 0.854,
+      "7.5": 0.855,
       "8.5": 0.771,
       "9.5": 0.67,
       "10.5": 0.56,
@@ -881,8 +881,8 @@
      }
     },
     "remates": {
-     "l": 21.6,
-     "v": 13.1
+     "l": 21.5,
+     "v": 13.2
     },
     "al_arco": {
      "l": 9.1,
@@ -901,7 +901,7 @@
      }
     },
     "faltas": {
-     "l": 11.2,
+     "l": 11.1,
      "v": 11.5
     }
    },
@@ -967,20 +967,20 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.598,
-   "pD": 0.182,
-   "pA": 0.22,
+   "pH": 0.593,
+   "pD": 0.183,
+   "pA": 0.224,
    "modelo": [
-    0.598,
-    0.182,
-    0.22
+    0.593,
+    0.183,
+    0.224
    ],
    "mercado": null,
    "over": 0.811,
-   "btts": 0.758,
+   "btts": 0.76,
    "xg": [
-    2.71,
-    1.66
+    2.7,
+    1.67
    ],
    "marcadores": [
     [
@@ -991,7 +991,7 @@
     [
      3,
      1,
-     0.07
+     0.069
     ],
     [
      2,
@@ -1009,38 +1009,38 @@
     {
      "titulo": "Bayern humiliated 5-3 by Slavia Prague as historic UCL marks crumble",
      "url": "https://www.espn.com/soccer/story/_/id/50726016/bayern-munich-humiliated-home-champions-league-historic",
-     "hace_h": 17
+     "hace_h": 19
     },
     {
      "titulo": "Champions League recap: Barça defeat Man City, Bayern fall at home to Slavia",
      "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
-     "hace_h": 20
+     "hace_h": 22
     },
     {
      "titulo": "Bayern allow five goals at home in UCL for first time in stunning loss to Slavia",
      "url": "",
-     "hace_h": 19
+     "hace_h": 21
     },
     {
      "titulo": "Bayern humiliated 5-3 by Slavia Prague as historic UCL marks crumble",
      "url": "https://www.espn.com/soccer/story/_/id/50726016/bayern-munich-humiliated-home-champions-league-historic",
-     "hace_h": 17
+     "hace_h": 19
     },
     {
      "titulo": "Champions League recap: Barça defeat Man City, Bayern fall at home to Slavia",
      "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
-     "hace_h": 20
+     "hace_h": 22
     },
     {
      "titulo": "Bayern allow five goals at home in UCL for first time in stunning loss to Slavia",
      "url": "",
-     "hace_h": 19
+     "hace_h": 21
     }
    ],
    "combinadas": {
     "segura": {
-     "p": 0.698,
-     "cuota": 1.43,
+     "p": 0.651,
+     "cuota": 1.54,
      "patas": [
       {
        "tipo": "goles",
@@ -1052,19 +1052,25 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.758
+       "p": 0.76
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.93
       }
      ]
     },
     "media": {
-     "p": 0.452,
-     "cuota": 2.21,
+     "p": 0.451,
+     "cuota": 2.22,
      "patas": [
       {
        "tipo": "res",
        "cod": "1X",
        "txt": "Bayern gana o empata",
-       "p": 0.78
+       "p": 0.776
       },
       {
        "tipo": "goles",
@@ -1076,19 +1082,19 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.758
+       "p": 0.76
       }
      ]
     },
     "arriesgada": {
-     "p": 0.251,
-     "cuota": 3.98,
+     "p": 0.25,
+     "cuota": 3.99,
      "patas": [
       {
        "tipo": "res",
        "cod": "1X",
        "txt": "Bayern gana o empata",
-       "p": 0.78
+       "p": 0.776
       },
       {
        "tipo": "goles",
@@ -1100,7 +1106,7 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.758
+       "p": 0.76
       },
       {
        "tipo": "corners",
@@ -1121,16 +1127,16 @@
     "primer_tiempo": {
      "xg": [
       0.81,
-      0.66
+      0.67
      ],
      "gol": 0.771,
-     "mas15": 0.433,
-     "local_marca": 0.557,
-     "visita_marca": 0.483,
+     "mas15": 0.434,
+     "local_marca": 0.555,
+     "visita_marca": 0.486,
      "resultado": [
-      0.36,
+      0.357,
       0.37,
-      0.27
+      0.273
      ],
      "marcador": [
       0,
@@ -1150,8 +1156,8 @@
     ],
     "mas15": 0.935,
     "mas35": 0.635,
-    "valla_l": 0.191,
-    "valla_v": 0.066,
+    "valla_l": 0.188,
+    "valla_v": 0.067,
     "corners": {
      "l": 7.5,
      "v": 4.1,
@@ -1159,27 +1165,27 @@
      "lineas": {
       "7.5": 0.872,
       "8.5": 0.795,
-      "9.5": 0.7,
-      "10.5": 0.593,
+      "9.5": 0.699,
+      "10.5": 0.592,
       "11.5": 0.482
      }
     },
     "remates": {
-     "l": 20.6,
-     "v": 10.2
+     "l": 20.5,
+     "v": 10.3
     },
     "al_arco": {
      "l": 8.3,
      "v": 3.5
     },
     "tarjetas": {
-     "l": 1.3,
+     "l": 1.4,
      "v": 1.4,
      "total": 2.7,
      "roja": null,
      "lineas": {
       "2.5": 0.499,
-      "3.5": 0.294,
+      "3.5": 0.295,
       "4.5": 0.153,
       "5.5": 0.072
      }
@@ -1251,20 +1257,20 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.639,
-   "pD": 0.176,
-   "pA": 0.185,
+   "pH": 0.633,
+   "pD": 0.177,
+   "pA": 0.189,
    "modelo": [
-    0.639,
-    0.176,
-    0.185
+    0.633,
+    0.177,
+    0.189
    ],
    "mercado": null,
    "over": 0.791,
-   "btts": 0.724,
+   "btts": 0.726,
    "xg": [
-    2.74,
-    1.47
+    2.72,
+    1.49
    ],
    "marcadores": [
     [
@@ -1275,7 +1281,7 @@
     [
      3,
      1,
-     0.075
+     0.074
     ],
     [
      1,
@@ -1293,37 +1299,37 @@
     {
      "titulo": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
      "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
-     "hace_h": 19
+     "hace_h": 21
     },
     {
      "titulo": "Enzo Maresca: Elliot Anderson's early sub vs. Barcelona due to red card fears",
      "url": "https://www.espn.com/soccer/story/_/id/50726039/enzo-maresca-elliot-anderson-man-city-barcelona",
-     "hace_h": 19
+     "hace_h": 21
     },
     {
      "titulo": "Leboeuf's advice on how to 'cope' with defending against Raphinha",
      "url": "https://www.espn.com/video/clip/_/id/50726011/leboeuf-advice-how-cope-defending-raphinha",
-     "hace_h": 6
+     "hace_h": 8
     },
     {
      "titulo": "Mourinho addresses Man City title controversy with playful comment",
      "url": "https://www.espn.com/video/clip/_/id/50730224/mourinho-addresses-man-city-title-controversy-playful-comment",
-     "hace_h": 9
+     "hace_h": 11
     },
     {
      "titulo": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
      "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
-     "hace_h": 19
+     "hace_h": 21
     },
     {
      "titulo": "Rodri calls Barça win over former team Man City 'special' and 'emotional'",
      "url": "https://www.espn.com/soccer/story/_/id/50726043/rodri-barcelona-manchester-city-champions-league",
-     "hace_h": 19
+     "hace_h": 21
     }
    ],
    "combinadas": {
     "segura": {
-     "p": 0.661,
+     "p": 0.663,
      "cuota": 1.51,
      "patas": [
       {
@@ -1336,25 +1342,25 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.724
+       "p": 0.726
       }
      ]
     },
     "media": {
-     "p": 0.459,
-     "cuota": 2.18,
+     "p": 0.46,
+     "cuota": 2.17,
      "patas": [
       {
        "tipo": "goles",
        "cod": "+3.5",
        "txt": "Más de 3,5 goles",
-       "p": 0.607
+       "p": 0.606
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.724
+       "p": 0.726
       },
       {
        "tipo": "corners",
@@ -1365,20 +1371,20 @@
      ]
     },
     "arriesgada": {
-     "p": 0.252,
-     "cuota": 3.97,
+     "p": 0.253,
+     "cuota": 3.96,
      "patas": [
       {
        "tipo": "goles",
        "cod": "+3.5",
        "txt": "Más de 3,5 goles",
-       "p": 0.607
+       "p": 0.606
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.724
+       "p": 0.726
       },
       {
        "tipo": "corners",
@@ -1398,17 +1404,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.88,
-      0.44
+      0.87,
+      0.45
      ],
      "gol": 0.733,
-     "mas15": 0.381,
-     "local_marca": 0.585,
-     "visita_marca": 0.357,
+     "mas15": 0.38,
+     "local_marca": 0.583,
+     "visita_marca": 0.36,
      "resultado": [
-      0.443,
-      0.381,
-      0.177
+      0.439,
+      0.382,
+      0.179
      ],
      "marcador": [
       0,
@@ -1426,28 +1432,28 @@
       ]
      }
     ],
-    "mas15": 0.926,
-    "mas35": 0.607,
-    "valla_l": 0.229,
-    "valla_v": 0.065,
+    "mas15": 0.925,
+    "mas35": 0.606,
+    "valla_l": 0.226,
+    "valla_v": 0.066,
     "corners": {
      "l": 4.1,
      "v": 4.1,
      "total": 8.2,
      "lineas": {
-      "7.5": 0.559,
-      "8.5": 0.429,
-      "9.5": 0.311,
+      "7.5": 0.56,
+      "8.5": 0.43,
+      "9.5": 0.312,
       "10.5": 0.214,
-      "11.5": 0.139
+      "11.5": 0.14
      }
     },
     "remates": {
-     "l": 17.2,
-     "v": 11.2
+     "l": 17.1,
+     "v": 11.3
     },
     "al_arco": {
-     "l": 7.7,
+     "l": 7.6,
      "v": 5.7
     },
     "tarjetas": {
@@ -1456,10 +1462,10 @@
      "total": 2.3,
      "roja": null,
      "lineas": {
-      "2.5": 0.403,
+      "2.5": 0.402,
       "3.5": 0.213,
       "4.5": 0.099,
-      "5.5": 0.042
+      "5.5": 0.041
      }
     },
     "faltas": {
@@ -1529,20 +1535,20 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.358,
+   "pH": 0.357,
    "pD": 0.231,
-   "pA": 0.411,
+   "pA": 0.412,
    "modelo": [
-    0.358,
+    0.357,
     0.231,
-    0.411
+    0.412
    ],
    "mercado": null,
-   "over": 0.682,
-   "btts": 0.689,
+   "over": 0.684,
+   "btts": 0.69,
    "xg": [
-    1.69,
-    1.82
+    1.7,
+    1.83
    ],
    "marcadores": [
     [
@@ -1558,7 +1564,7 @@
     [
      2,
      1,
-     0.078
+     0.077
     ]
    ],
    "confianza": "baja",
@@ -1571,37 +1577,37 @@
     {
      "titulo": "Unai Emery 'confused' by Aston Villa's form after matching European champs PSG",
      "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league",
-     "hace_h": 19
+     "hace_h": 21
     },
     {
      "titulo": "PSG stun Aston Villa with late Pacho goal to rescue draw",
      "url": "",
-     "hace_h": 20
+     "hace_h": 22
     },
     {
      "titulo": "Luis Enrique ahead of Aston Villa Champions League clash: 'Pity' to lose Ibrahim Mbaye",
      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
-     "hace_h": 48
+     "hace_h": 50
     },
     {
      "titulo": "Unai Emery 'confused' by Aston Villa's form after matching European champs PSG",
      "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league",
-     "hace_h": 19
+     "hace_h": 21
     },
     {
      "titulo": "PSG stun Aston Villa with late Pacho goal to rescue draw",
      "url": "",
-     "hace_h": 20
+     "hace_h": 22
     },
     {
      "titulo": "Drawbacks for every Champions League favorite: From Arsenal to Barcelona and PSG",
      "url": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern",
-     "hace_h": 34
+     "hace_h": 36
     }
    ],
    "combinadas": {
     "segura": {
-     "p": 0.689,
+     "p": 0.69,
      "cuota": 1.45,
      "patas": [
       {
@@ -1614,13 +1620,13 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.689
+       "p": 0.69
       }
      ]
     },
     "media": {
-     "p": 0.492,
-     "cuota": 2.03,
+     "p": 0.45,
+     "cuota": 2.22,
      "patas": [
       {
        "tipo": "res",
@@ -1632,19 +1638,25 @@
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.682
+       "p": 0.684
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.689
+       "p": 0.69
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.912
       }
      ]
     },
     "arriesgada": {
      "p": 0.252,
-     "cuota": 3.97,
+     "cuota": 3.96,
      "patas": [
       {
        "tipo": "res",
@@ -1656,13 +1668,13 @@
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.682
+       "p": 0.684
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.689
+       "p": 0.69
       },
       {
        "tipo": "corners",
@@ -1686,13 +1698,13 @@
       0.91
      ],
      "gol": 0.854,
-     "mas15": 0.573,
+     "mas15": 0.574,
      "local_marca": 0.638,
-     "visita_marca": 0.596,
+     "visita_marca": 0.597,
      "resultado": [
-      0.372,
+      0.371,
       0.315,
-      0.313
+      0.314
      ],
      "marcador": [
       1,
@@ -1711,8 +1723,8 @@
      }
     ],
     "mas15": 0.871,
-    "mas35": 0.467,
-    "valla_l": 0.162,
+    "mas35": 0.469,
+    "valla_l": 0.161,
     "valla_v": 0.184,
     "corners": {
      "l": 6.2,
@@ -1723,16 +1735,16 @@
       "8.5": 0.715,
       "9.5": 0.604,
       "10.5": 0.489,
-      "11.5": 0.378
+      "11.5": 0.379
      }
     },
     "remates": {
-     "l": 18.4,
-     "v": 15.4
+     "l": 18.3,
+     "v": 15.5
     },
     "al_arco": {
      "l": 6.4,
-     "v": 6.1
+     "v": 6.2
     },
     "tarjetas": {
      "l": 1.8,
@@ -1743,11 +1755,11 @@
       "2.5": 0.537,
       "3.5": 0.329,
       "4.5": 0.178,
-      "5.5": 0.086
+      "5.5": 0.087
      }
     },
     "faltas": {
-     "l": 11.2,
+     "l": 11.1,
      "v": 10.1
     }
    },
@@ -1813,26 +1825,26 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.458,
+   "pH": 0.451,
    "pD": 0.219,
-   "pA": 0.324,
+   "pA": 0.33,
    "modelo": [
-    0.458,
+    0.451,
     0.219,
-    0.324
+    0.33
    ],
    "mercado": null,
    "over": 0.73,
-   "btts": 0.722,
+   "btts": 0.723,
    "xg": [
-    2.06,
-    1.73
+    2.05,
+    1.74
    ],
    "marcadores": [
     [
      1,
      1,
-     0.085
+     0.084
     ],
     [
      2,
@@ -1855,18 +1867,18 @@
     {
      "titulo": "Højlund appears to shush manager Allegri after scoring in Napoli win",
      "url": "https://www.espn.com/soccer/story/_/id/50725514/hojlund-shush-allegri-napoli-win",
-     "hace_h": 19
+     "hace_h": 21
     },
     {
      "titulo": "Højlund appears to shush manager Allegri after scoring in Napoli win",
      "url": "https://www.espn.com/soccer/story/_/id/50725514/hojlund-shush-allegri-napoli-win",
-     "hace_h": 19
+     "hace_h": 21
     }
    ],
    "combinadas": {
     "segura": {
-     "p": 0.722,
-     "cuota": 1.39,
+     "p": 0.723,
+     "cuota": 1.38,
      "patas": [
       {
        "tipo": "goles",
@@ -1878,13 +1890,13 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.722
+       "p": 0.723
       }
      ]
     },
     "media": {
-     "p": 0.466,
-     "cuota": 2.15,
+     "p": 0.467,
+     "cuota": 2.14,
      "patas": [
       {
        "tipo": "goles",
@@ -1896,7 +1908,7 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.722
+       "p": 0.723
       },
       {
        "tipo": "corners",
@@ -1907,8 +1919,8 @@
      ]
     },
     "arriesgada": {
-     "p": 0.254,
-     "cuota": 3.93,
+     "p": 0.255,
+     "cuota": 3.92,
      "patas": [
       {
        "tipo": "res",
@@ -1926,7 +1938,7 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.722
+       "p": 0.723
       },
       {
        "tipo": "corners",
@@ -1946,17 +1958,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.96,
+      0.95,
       0.71
      ],
      "gol": 0.811,
-     "mas15": 0.495,
-     "local_marca": 0.615,
-     "visita_marca": 0.507,
+     "mas15": 0.496,
+     "local_marca": 0.613,
+     "visita_marca": 0.511,
      "resultado": [
-      0.399,
+      0.395,
       0.341,
-      0.26
+      0.263
      ],
      "marcador": [
       0,
@@ -1976,27 +1988,27 @@
     ],
     "mas15": 0.896,
     "mas35": 0.525,
-    "valla_l": 0.178,
-    "valla_v": 0.127,
+    "valla_l": 0.175,
+    "valla_v": 0.129,
     "corners": {
      "l": 3.8,
      "v": 4.9,
      "total": 8.7,
      "lineas": {
       "7.5": 0.63,
-      "8.5": 0.502,
-      "9.5": 0.38,
-      "10.5": 0.273,
-      "11.5": 0.186
+      "8.5": 0.503,
+      "9.5": 0.381,
+      "10.5": 0.274,
+      "11.5": 0.187
      }
     },
     "remates": {
-     "l": 18.1,
-     "v": 16.1
+     "l": 18.0,
+     "v": 16.2
     },
     "al_arco": {
      "l": 7.4,
-     "v": 6.0
+     "v": 6.1
     },
     "tarjetas": {
      "l": 2.1,
@@ -2004,10 +2016,10 @@
      "total": 4.2,
      "roja": null,
      "lineas": {
-      "2.5": 0.774,
+      "2.5": 0.773,
       "3.5": 0.595,
       "4.5": 0.413,
-      "5.5": 0.261
+      "5.5": 0.26
      }
     },
     "faltas": {
@@ -2077,31 +2089,31 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.451,
-   "pD": 0.26,
-   "pA": 0.289,
+   "pH": 0.438,
+   "pD": 0.262,
+   "pA": 0.3,
    "modelo": [
-    0.451,
-    0.26,
-    0.289
+    0.438,
+    0.262,
+    0.3
    ],
    "mercado": null,
-   "over": 0.53,
-   "btts": 0.565,
+   "over": 0.526,
+   "btts": 0.564,
    "xg": [
-    1.58,
-    1.22
+    1.54,
+    1.24
    ],
    "marcadores": [
     [
      1,
      1,
-     0.123
+     0.124
     ],
     [
      2,
      1,
-     0.093
+     0.091
     ],
     [
      1,
@@ -2109,7 +2121,7 @@
      0.09
     ]
    ],
-   "confianza": "media",
+   "confianza": "baja",
    "cautela": 0.0,
    "claves": [],
    "bajas_l": null,
@@ -2118,14 +2130,14 @@
    "noticias": [],
    "combinadas": {
     "segura": {
-     "p": 0.666,
-     "cuota": 1.5,
+     "p": 0.664,
+     "cuota": 1.51,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.74
+       "p": 0.738
       },
       {
        "tipo": "corners",
@@ -2136,20 +2148,20 @@
      ]
     },
     "media": {
-     "p": 0.458,
-     "cuota": 2.18,
+     "p": 0.457,
+     "cuota": 2.19,
      "patas": [
       {
        "tipo": "goles",
        "cod": "+1.5",
        "txt": "Más de 1,5 goles",
-       "p": 0.775
+       "p": 0.772
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.565
+       "p": 0.564
       },
       {
        "tipo": "tarjetas",
@@ -2160,26 +2172,26 @@
      ]
     },
     "arriesgada": {
-     "p": 0.251,
-     "cuota": 3.99,
+     "p": 0.254,
+     "cuota": 3.93,
      "patas": [
       {
        "tipo": "res",
-       "cod": "1X",
-       "txt": "AS Roma gana o empata",
-       "p": 0.711
+       "cod": "X2",
+       "txt": "Sporting gana o empata",
+       "p": 0.562
       },
       {
        "tipo": "goles",
        "cod": "+1.5",
        "txt": "Más de 1,5 goles",
-       "p": 0.775
+       "p": 0.772
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.565
+       "p": 0.564
       },
       {
        "tipo": "corners",
@@ -2189,9 +2201,9 @@
       },
       {
        "tipo": "tarjetas",
-       "cod": "+4.5",
-       "txt": "Más de 4,5 tarjetas",
-       "p": 0.669
+       "cod": "+3.5",
+       "txt": "Más de 3,5 tarjetas",
+       "p": 0.81
       }
      ]
     }
@@ -2199,17 +2211,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.83,
+      0.81,
       0.49
      ],
-     "gol": 0.731,
-     "mas15": 0.378,
-     "local_marca": 0.563,
-     "visita_marca": 0.385,
+     "gol": 0.728,
+     "mas15": 0.374,
+     "local_marca": 0.554,
+     "visita_marca": 0.39,
      "resultado": [
-      0.41,
-      0.388,
-      0.202
+      0.401,
+      0.392,
+      0.208
      ],
      "marcador": [
       0,
@@ -2227,28 +2239,28 @@
       ]
      }
     ],
-    "mas15": 0.775,
-    "mas35": 0.308,
-    "valla_l": 0.295,
-    "valla_v": 0.206,
+    "mas15": 0.772,
+    "mas35": 0.304,
+    "valla_l": 0.29,
+    "valla_v": 0.214,
     "corners": {
      "l": 4.8,
      "v": 2.8,
      "total": 7.6,
      "lineas": {
-      "7.5": 0.482,
+      "7.5": 0.481,
       "8.5": 0.353,
       "9.5": 0.244,
-      "10.5": 0.16,
+      "10.5": 0.159,
       "11.5": 0.099
      }
     },
     "remates": {
-     "l": 13.7,
+     "l": 13.6,
      "v": 10.1
     },
     "al_arco": {
-     "l": 4.9,
+     "l": 4.8,
      "v": 3.7
     },
     "tarjetas": {
@@ -2260,7 +2272,7 @@
       "2.5": 0.916,
       "3.5": 0.814,
       "4.5": 0.674,
-      "5.5": 0.518
+      "5.5": 0.517
      }
     },
     "faltas": {
@@ -2330,36 +2342,36 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.371,
-   "pD": 0.222,
-   "pA": 0.408,
+   "pH": 0.369,
+   "pD": 0.22,
+   "pA": 0.411,
    "modelo": [
-    0.371,
-    0.222,
-    0.408
+    0.369,
+    0.22,
+    0.411
    ],
    "mercado": null,
-   "over": 0.728,
-   "btts": 0.724,
+   "over": 0.735,
+   "btts": 0.73,
    "xg": [
-    1.84,
-    1.94
+    1.86,
+    1.97
    ],
    "marcadores": [
     [
      1,
      1,
-     0.086
+     0.084
     ],
     [
      1,
      2,
-     0.079
+     0.078
     ],
     [
      2,
      1,
-     0.075
+     0.074
     ]
    ],
    "confianza": "baja",
@@ -2371,50 +2383,50 @@
    "noticias": [],
    "combinadas": {
     "segura": {
-     "p": 0.662,
-     "cuota": 1.51,
+     "p": 0.652,
+     "cuota": 1.53,
      "patas": [
       {
        "tipo": "goles",
        "cod": "+1.5",
        "txt": "Más de 1,5 goles",
-       "p": 0.895
+       "p": 0.899
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.724
+       "p": 0.73
       },
       {
-       "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.914
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.894
       }
      ]
     },
     "media": {
-     "p": 0.473,
-     "cuota": 2.11,
+     "p": 0.479,
+     "cuota": 2.09,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.778
+       "p": 0.78
       },
       {
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.728
+       "p": 0.735
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.724
+       "p": 0.73
       },
       {
        "tipo": "corners",
@@ -2425,26 +2437,26 @@
      ]
     },
     "arriesgada": {
-     "p": 0.26,
-     "cuota": 3.85,
+     "p": 0.263,
+     "cuota": 3.8,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.778
+       "p": 0.78
       },
       {
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.728
+       "p": 0.735
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.724
+       "p": 0.73
       },
       {
        "tipo": "corners",
@@ -2464,17 +2476,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.84,
-      1.01
+      0.85,
+      1.03
      ],
-     "gol": 0.844,
-     "mas15": 0.554,
-     "local_marca": 0.57,
-     "visita_marca": 0.637,
+     "gol": 0.847,
+     "mas15": 0.561,
+     "local_marca": 0.573,
+     "visita_marca": 0.643,
      "resultado": [
       0.293,
-      0.321,
-      0.385
+      0.318,
+      0.389
      ],
      "marcador": [
       0,
@@ -2492,29 +2504,29 @@
       ]
      }
     ],
-    "mas15": 0.895,
-    "mas35": 0.522,
-    "valla_l": 0.144,
-    "valla_v": 0.158,
+    "mas15": 0.899,
+    "mas35": 0.532,
+    "valla_l": 0.14,
+    "valla_v": 0.156,
     "corners": {
      "l": 2.9,
      "v": 4.0,
      "total": 6.9,
      "lineas": {
       "7.5": 0.387,
-      "8.5": 0.267,
-      "9.5": 0.173,
+      "8.5": 0.268,
+      "9.5": 0.174,
       "10.5": 0.106,
-      "11.5": 0.061
+      "11.5": 0.062
      }
     },
     "remates": {
      "l": 12.7,
-     "v": 13.1
+     "v": 13.2
     },
     "al_arco": {
      "l": 4.6,
-     "v": 3.8
+     "v": 3.9
     },
     "tarjetas": {
      "l": 2.9,
@@ -2522,7 +2534,7 @@
      "total": 5.8,
      "roja": null,
      "lineas": {
-      "2.5": 0.917,
+      "2.5": 0.916,
       "3.5": 0.815,
       "4.5": 0.675,
       "5.5": 0.519
@@ -2595,36 +2607,36 @@
     "elo": null,
     "xi": null
    },
-   "pH": 0.523,
-   "pD": 0.224,
-   "pA": 0.252,
+   "pH": 0.52,
+   "pD": 0.223,
+   "pA": 0.257,
    "modelo": [
-    0.523,
-    0.224,
-    0.252
+    0.52,
+    0.223,
+    0.257
    ],
    "mercado": null,
-   "over": 0.657,
-   "btts": 0.65,
+   "over": 0.668,
+   "btts": 0.66,
    "xg": [
-    2.02,
-    1.36
+    2.04,
+    1.4
    ],
    "marcadores": [
     [
      1,
      1,
-     0.098
+     0.096
     ],
     [
      2,
      1,
-     0.094
+     0.093
     ],
     [
      2,
      0,
-     0.069
+     0.067
     ]
    ],
    "confianza": "media",
@@ -2637,110 +2649,110 @@
     {
      "titulo": "Klinsmann: Every game is a step closer for Pochettino at Manchester United",
      "url": "https://www.espn.com/video/clip/_/id/50731019/every-game-step-closer-pochettino-manchester-united",
-     "hace_h": 6
+     "hace_h": 8
     },
     {
      "titulo": "Mourinho addresses Man City title controversy with playful comment",
      "url": "https://www.espn.com/video/clip/_/id/50730224/mourinho-addresses-man-city-title-controversy-playful-comment",
-     "hace_h": 9
+     "hace_h": 11
     },
     {
      "titulo": "For Manchester United, Premier League survival trumps European nights",
      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-     "hace_h": 19
+     "hace_h": 21
     },
     {
      "titulo": "Pochettino: Man United draw vs. RB Leipzig 'very positive given the circumstances'",
      "url": "https://www.espn.com/video/clip/_/id/50726144/man-united-draw-vs-rb-leipzig-very-positive-given-circumstances",
-     "hace_h": 19
+     "hace_h": 21
     },
     {
      "titulo": "Man United arrive early for RB Leipzig match in response to fan protests",
      "url": "https://www.espn.com/soccer/story/_/id/50724003/man-united-rb-leipzig-champions-league-fan-protests-delay",
-     "hace_h": 17
+     "hace_h": 19
     },
     {
      "titulo": "Man United's leaky defense strikes again in home draw with Leipzig",
      "url": "",
-     "hace_h": 20
+     "hace_h": 22
     }
    ],
    "combinadas": {
     "segura": {
-     "p": 0.655,
-     "cuota": 1.53,
+     "p": 0.66,
+     "cuota": 1.52,
      "patas": [
       {
        "tipo": "goles",
        "cod": "+1.5",
        "txt": "Más de 1,5 goles",
-       "p": 0.856
+       "p": 0.862
       },
       {
-       "tipo": "corners",
-       "cod": "-9.5",
-       "txt": "Menos de 9,5 corners",
-       "p": 0.765
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.66
       }
      ]
     },
     "media": {
-     "p": 0.464,
-     "cuota": 2.16,
+     "p": 0.474,
+     "cuota": 2.11,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.776
+       "p": 0.777
       },
       {
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.657
+       "p": 0.668
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.65
+       "p": 0.66
       }
      ]
     },
     "arriesgada": {
-     "p": 0.259,
-     "cuota": 3.87,
+     "p": 0.254,
+     "cuota": 3.94,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.776
+       "p": 0.777
       },
       {
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.657
+       "p": 0.668
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.65
+       "p": 0.66
       },
       {
        "tipo": "corners",
-       "cod": "-8.5",
-       "txt": "Menos de 8,5 corners",
-       "p": 0.658
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.848
       },
       {
        "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.848
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.633
       }
      ]
     }
@@ -2748,17 +2760,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.76,
-      0.41
+      0.77,
+      0.42
      ],
-     "gol": 0.688,
-     "mas15": 0.325,
-     "local_marca": 0.531,
-     "visita_marca": 0.335,
+     "gol": 0.694,
+     "mas15": 0.332,
+     "local_marca": 0.535,
+     "visita_marca": 0.343,
      "resultado": [
-      0.403,
-      0.416,
-      0.181
+      0.404,
+      0.412,
+      0.184
      ],
      "marcador": [
       0,
@@ -2776,10 +2788,10 @@
       ]
      }
     ],
-    "mas15": 0.856,
-    "mas35": 0.438,
-    "valla_l": 0.256,
-    "valla_v": 0.132,
+    "mas15": 0.862,
+    "mas35": 0.451,
+    "valla_l": 0.247,
+    "valla_v": 0.129,
     "corners": {
      "l": 4.5,
      "v": 3.0,
@@ -2794,15 +2806,15 @@
     },
     "remates": {
      "l": 12.6,
-     "v": 13.8
+     "v": 13.9
     },
     "al_arco": {
-     "l": 6.1,
-     "v": 4.9
+     "l": 6.0,
+     "v": 5.0
     },
     "tarjetas": {
      "l": 2.3,
-     "v": 2.6,
+     "v": 2.5,
      "total": 4.9,
      "roja": null,
      "lineas": {
@@ -2828,16 +2840,16 @@
    "f": "2026-12-09T17:45:00+00:00",
    "fecha": null,
    "ronda": "Jornada 6",
-   "estado": "en_juego",
+   "estado": "final",
    "l": {
     "n": "Betis",
     "c": "BET",
     "col": "#288A00",
-    "forma": "DWLWW",
-    "forma_todas": true,
+    "forma": "WWLWD",
+    "forma_todas": false,
     "loc": [
      2,
-     0,
+     1,
      0
     ],
     "vis": [
@@ -2845,41 +2857,21 @@
      0,
      1
     ],
-    "ultimo": {
-     "rival": "Atlético Madrid",
-     "gf": 6,
-     "gc": 5,
-     "local": false,
-     "r": "W",
-     "fecha": "2026-12-06T20:00:00+00:00",
-     "liga": "Spanish LALIGA"
-    },
-    "descanso": 2,
-    "gf_pp": 2.0,
-    "gc_pp": 1.2,
+    "ultimo": null,
+    "descanso": 14,
+    "gf_pp": 1.67,
+    "gc_pp": 1.0,
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": [
-     "Álvaro Valles",
-     "Natan",
-     "Diego Llorente",
-     "Fran García",
-     "Aitor Ruibal",
-     "Isco",
-     "Dani Ceballos",
-     "Facundo Bernal",
-     "Troy Parrott",
-     "Abde Ezzalzouli",
-     "Antony"
-    ]
+    "xi": null
    },
    "v": {
     "n": "Como",
     "c": "COMO",
     "col": "#4169E1",
-    "forma": "WWWLL",
-    "forma_todas": true,
+    "forma": "LWWWD",
+    "forma_todas": false,
     "loc": [
      3,
      0,
@@ -2887,80 +2879,53 @@
     ],
     "vis": [
      1,
-     0,
+     1,
      1
     ],
-    "ultimo": {
-     "rival": "Monza",
-     "gf": 0,
-     "gc": 2,
-     "local": false,
-     "r": "L",
-     "fecha": "2026-12-05T14:00:00+00:00",
-     "liga": "Italian Serie A"
-    },
-    "descanso": 4,
-    "gf_pp": 4.0,
-    "gc_pp": 1.2,
+    "ultimo": null,
+    "descanso": 14,
+    "gf_pp": 3.33,
+    "gc_pp": 1.0,
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": [
-     "Jean Butez",
-     "Marc-Oliver Kempf",
-     "Jacobo Ramón",
-     "Álex Valle",
-     "Trevoh Chalobah",
-     "Nico Paz",
-     "Lucas Da Cunha",
-     "Máximo Perrone",
-     "Assane Diao",
-     "Maxence Caqueret",
-     "Yan Couto"
-    ]
+    "xi": null
    },
    "pH": 0.343,
    "pD": 0.25,
    "pA": 0.407,
    "modelo": [
-    0.33,
-    0.22,
-    0.45
+    0.324,
+    0.254,
+    0.422
    ],
-   "mercado": [
-    0.341,
-    0.269,
-    0.39
-   ],
-   "over": 0.725,
-   "btts": 0.719,
+   "mercado": null,
+   "over": 0.569,
+   "btts": 0.6,
    "xg": [
-    1.73,
-    2.03
+    1.37,
+    1.59
    ],
    "marcadores": [
     [
      1,
      1,
-     0.086
+     0.118
     ],
     [
      1,
      2,
-     0.083
+     0.09
     ],
     [
      2,
-     2,
-     0.072
+     1,
+     0.077
     ]
    ],
    "confianza": "baja",
    "cautela": 0.0,
-   "claves": [
-    "Betis jugó hace solo 2 día(s): posible cansancio o rotaciones.",
-    "Alineaciones confirmadas: ya se conocen los titulares."
-   ],
+   "claves": [],
    "bajas_l": null,
    "bajas_v": null,
    "ultima_hora": [],
@@ -3000,7 +2965,8 @@
        "tipo": "tarjetas",
        "txt": "Más de 3,5 tarjetas"
       }
-     ]
+     ],
+     "ok": false
     },
     "media": {
      "cuota": 2.14,
@@ -3030,7 +2996,8 @@
        "tipo": "corners",
        "txt": "Menos de 9,5 corners"
       }
-     ]
+     ],
+     "ok": false
     },
     "segura": {
      "cuota": 1.49,
@@ -3054,69 +3021,80 @@
        "tipo": "corners",
        "txt": "Menos de 10,5 corners"
       }
-     ]
+     ],
+     "ok": false
     }
    },
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.52,
-      0.73
+      0.41,
+      0.57
      ],
-     "gol": 0.714,
-     "mas15": 0.356,
-     "local_marca": 0.405,
-     "visita_marca": 0.52,
+     "gol": 0.627,
+     "mas15": 0.259,
+     "local_marca": 0.337,
+     "visita_marca": 0.437,
      "resultado": [
-      0.23,
-      0.405,
-      0.364
+      0.212,
+      0.467,
+      0.321
      ],
      "marcador": [
       0,
       0
      ]
     },
-    "h2h": [],
-    "mas15": 0.894,
-    "mas35": 0.519,
-    "valla_l": 0.131,
-    "valla_v": 0.177,
+    "h2h": [
+     {
+      "fecha": "2026-12-09",
+      "l": "Betis",
+      "v": "Como",
+      "g": [
+       0,
+       0
+      ]
+     }
+    ],
+    "mas15": 0.801,
+    "mas35": 0.345,
+    "valla_l": 0.203,
+    "valla_v": 0.254,
     "corners": {
-     "l": 4.3,
-     "v": 2.0,
-     "total": 6.2,
+     "l": 4.5,
+     "v": 2.2,
+     "total": 6.8,
      "lineas": {
-      "7.5": 0.296,
-      "8.5": 0.191,
-      "9.5": 0.115,
-      "10.5": 0.066,
-      "11.5": 0.035
+      "7.5": 0.372,
+      "8.5": 0.254,
+      "9.5": 0.163,
+      "10.5": 0.099,
+      "11.5": 0.057
      }
     },
     "remates": {
-     "l": 16.1,
-     "v": 11.1
+     "l": 14.6,
+     "v": 11.5
     },
     "al_arco": {
-     "l": 5.5,
-     "v": 4.4
+     "l": 4.2,
+     "v": 4.1
     },
     "tarjetas": {
-     "l": 2.4,
-     "v": 2.5,
-     "total": 4.9,
+     "l": 2.9,
+     "v": 2.6,
+     "total": 5.6,
      "roja": null,
      "lineas": {
-      "2.5": 0.847,
-      "3.5": 0.699,
-      "4.5": 0.528,
-      "5.5": 0.365
+      "2.5": 0.901,
+      "3.5": 0.787,
+      "4.5": 0.638,
+      "5.5": 0.477
      }
     },
     "faltas": {
-     "l": 12.1,
-     "v": 13.5
+     "l": 12.7,
+     "v": 15.1
     }
    },
    "score": [
@@ -3129,139 +3107,92 @@
    "f": "2026-12-09T17:45:00+00:00",
    "fecha": null,
    "ronda": "Jornada 6",
-   "estado": "en_juego",
+   "estado": "final",
    "l": {
     "n": "S Bratislava",
     "c": "SLB",
     "col": "#81c0ff",
     "forma": "LLLLL",
-    "forma_todas": true,
+    "forma_todas": false,
     "loc": [
      0,
      0,
-     2
+     3
     ],
     "vis": [
      0,
      0,
      3
     ],
-    "ultimo": {
-     "rival": "Real Betis",
-     "gf": 0,
-     "gc": 2,
-     "local": true,
-     "r": "L",
-     "fecha": "2026-11-24T20:00:00+00:00",
-     "liga": "UEFA Champions League"
-    },
+    "ultimo": null,
     "descanso": 14,
-    "gf_pp": 0.2,
-    "gc_pp": 3.8,
+    "gf_pp": 0.17,
+    "gc_pp": 3.67,
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": [
-     "Aleksander Popovic",
-     "Svetozar Markovic",
-     "Kenan Bajric",
-     "Sandro Cruz",
-     "Daiki Matsuoka",
-     "Rahim Ibrahim",
-     "Artur Gajdos",
-     "Peter Pokorny",
-     "Adam Griger",
-     "Nino Marcelli",
-     "Suleiman Camara"
-    ]
+    "xi": null
    },
    "v": {
     "n": "Shakhtar",
     "c": "SHK",
     "col": "#ff5900",
-    "forma": "WWLLL",
-    "forma_todas": true,
+    "forma": "WLLLW",
+    "forma_todas": false,
     "loc": [
      1,
      0,
      2
     ],
     "vis": [
-     0,
+     1,
      1,
      1
     ],
-    "ultimo": {
-     "rival": "Fenerbahce",
-     "gf": 0,
-     "gc": 1,
-     "local": true,
-     "r": "L",
-     "fecha": "2026-11-25T20:00:00+00:00",
-     "liga": "UEFA Champions League"
-    },
+    "ultimo": null,
     "descanso": 13,
-    "gf_pp": 0.8,
-    "gc_pp": 1.0,
+    "gf_pp": 1.17,
+    "gc_pp": 0.83,
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": [
-     "Dmytro Riznyk",
-     "Mykola Matviyenko",
-     "Alaa Ghram",
-     "Yehor Nazaryna",
-     "Pedrinho",
-     "Vinícius Tobias",
-     "Marlon Gomes",
-     "Oleh Ocheretko",
-     "Gleiker Mendoza",
-     "Alisson Santana",
-     "Luca Meirelles"
-    ]
+    "xi": null
    },
    "pH": 0.178,
    "pD": 0.244,
    "pA": 0.578,
    "modelo": [
-    0.23,
-    0.27,
-    0.5
+    0.15,
+    0.232,
+    0.618
    ],
-   "mercado": [
-    0.166,
-    0.245,
-    0.588
-   ],
-   "over": 0.451,
-   "btts": 0.487,
+   "mercado": null,
+   "over": 0.49,
+   "btts": 0.465,
    "xg": [
-    0.95,
-    1.53
+    0.79,
+    1.84
    ],
    "marcadores": [
     [
-     1,
-     1,
-     0.128
-    ],
-    [
      0,
      1,
-     0.122
+     0.127
     ],
     [
      0,
      2,
-     0.098
+     0.122
+    ],
+    [
+     1,
+     1,
+     0.11
     ]
    ],
-   "confianza": "media",
+   "confianza": "alta",
    "cautela": 0.0,
-   "claves": [
-    "S Bratislava suma 0 de 15 puntos en sus últimos 5 partidos (todas las competiciones).",
-    "Alineaciones confirmadas: ya se conocen los titulares."
-   ],
+   "claves": [],
    "bajas_l": null,
    "bajas_v": null,
    "ultima_hora": [],
@@ -3295,7 +3226,8 @@
        "tipo": "tarjetas",
        "txt": "Menos de 4,5 tarjetas"
       }
-     ]
+     ],
+     "ok": true
     },
     "media": {
      "cuota": 2.22,
@@ -3319,7 +3251,8 @@
        "tipo": "tarjetas",
        "txt": "Menos de 5,5 tarjetas"
       }
-     ]
+     ],
+     "ok": true
     },
     "segura": {
      "cuota": 1.54,
@@ -3337,74 +3270,85 @@
        "tipo": "tarjetas",
        "txt": "Menos de 5,5 tarjetas"
       }
-     ]
+     ],
+     "ok": true
     }
    },
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.32,
-      0.67
+      0.27,
+      0.76
      ],
-     "gol": 0.63,
-     "mas15": 0.262,
-     "local_marca": 0.275,
-     "visita_marca": 0.489,
+     "gol": 0.643,
+     "mas15": 0.275,
+     "local_marca": 0.233,
+     "visita_marca": 0.534,
      "resultado": [
-      0.155,
-      0.455,
-      0.39
+      0.12,
+      0.434,
+      0.447
      ],
      "marcador": [
       0,
       0
      ]
     },
-    "h2h": [],
-    "mas15": 0.715,
-    "mas35": 0.238,
-    "valla_l": 0.217,
-    "valla_v": 0.385,
+    "h2h": [
+     {
+      "fecha": "2026-12-09",
+      "l": "S Bratislava",
+      "v": "Shakhtar",
+      "g": [
+       0,
+       3
+      ]
+     }
+    ],
+    "mas15": 0.744,
+    "mas35": 0.271,
+    "valla_l": 0.158,
+    "valla_v": 0.453,
     "corners": {
-     "l": 2.2,
-     "v": 5.4,
-     "total": 7.6,
+     "l": 2.1,
+     "v": 5.3,
+     "total": 7.4,
      "lineas": {
-      "7.5": 0.479,
-      "8.5": 0.351,
-      "9.5": 0.242,
-      "10.5": 0.158,
-      "11.5": 0.098
+      "7.5": 0.455,
+      "8.5": 0.329,
+      "9.5": 0.223,
+      "10.5": 0.143,
+      "11.5": 0.087
      }
     },
     "remates": {
-     "l": 10.8,
-     "v": 15.6
+     "l": 9.8,
+     "v": 17.2
     },
     "al_arco": {
-     "l": 3.1,
-     "v": 5.3
+     "l": 2.5,
+     "v": 5.9
     },
     "tarjetas": {
-     "l": 1.8,
-     "v": 1.7,
-     "total": 3.5,
+     "l": 1.5,
+     "v": 1.5,
+     "total": 3.0,
      "roja": null,
      "lineas": {
-      "2.5": 0.663,
-      "3.5": 0.459,
-      "4.5": 0.284,
-      "5.5": 0.158
+      "2.5": 0.561,
+      "3.5": 0.352,
+      "4.5": 0.195,
+      "5.5": 0.097
      }
     },
     "faltas": {
-     "l": 11.6,
+     "l": 11.1,
      "v": 10.8
     }
    },
    "score": [
     0,
-    1
+    3
    ]
   },
   {
@@ -3412,7 +3356,7 @@
    "f": "2026-12-09T20:00:00+00:00",
    "fecha": null,
    "ronda": "Jornada 6",
-   "estado": "pendiente",
+   "estado": "en_juego",
    "l": {
     "n": "Arsenal",
     "c": "ARS",
@@ -3444,7 +3388,19 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "David Raya",
+     "Gabriel Magalhães",
+     "Ezri Konsa",
+     "Piero Hincapié",
+     "Jurriën Timber",
+     "Martin Ødegaard",
+     "Myles Lewis-Skelly",
+     "Declan Rice",
+     "Viktor Gyökeres",
+     "Christos Tzolis",
+     "Noni Madueke"
+    ]
    },
    "v": {
     "n": "Real Madrid",
@@ -3477,26 +3433,38 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "Thibaut Courtois",
+     "Dean Huijsen",
+     "Ibrahima Konaté",
+     "Marc Cucurella",
+     "Federico Valverde",
+     "Jude Bellingham",
+     "Eduardo Camavinga",
+     "Aurélien Tchouaméni",
+     "Kylian Mbappé",
+     "Yan Diomande",
+     "Arda Güler"
+    ]
    },
    "pH": 0.426,
    "pD": 0.243,
    "pA": 0.331,
    "modelo": [
-    0.434,
-    0.225,
-    0.341
+    0.427,
+    0.226,
+    0.348
    ],
    "mercado": [
-    0.424,
-    0.248,
-    0.329
+    0.416,
+    0.242,
+    0.342
    ],
-   "over": 0.705,
+   "over": 0.704,
    "btts": 0.705,
    "xg": [
-    1.94,
-    1.71
+    1.92,
+    1.72
    ],
    "marcadores": [
     [
@@ -3507,140 +3475,142 @@
     [
      2,
      1,
-     0.084
+     0.083
     ],
     [
      1,
      2,
-     0.074
+     0.075
     ]
    ],
    "confianza": "baja",
    "cautela": 0.0,
-   "claves": [],
+   "claves": [
+    "Alineaciones confirmadas: ya se conocen los titulares."
+   ],
    "bajas_l": null,
    "bajas_v": null,
    "ultima_hora": [],
    "noticias": [
     {
-     "titulo": "Champions League live updates: Arsenal vs. Real Madrid, Liverpool vs. Porto",
+     "titulo": "Champions League live updates: Mbappé brace as Madrid score three vs. Arsenal",
      "url": "https://www.espn.com/soccer/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid",
      "hace_h": 0
     },
     {
      "titulo": "Arteta aiming to 'replicate feeling' of 2025 UCL fixture vs. Real Madrid",
      "url": "https://www.espn.com/video/clip/_/id/50724628/arteta-aiming-replicate-feeling-2025-ucl-fixture-vs-real-madrid",
-     "hace_h": 6
+     "hace_h": 8
     },
     {
      "titulo": "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
      "url": "https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal",
-     "hace_h": 22
+     "hace_h": 24
     },
     {
-     "titulo": "Champions League live updates: Arsenal vs. Real Madrid, Liverpool vs. Porto",
+     "titulo": "Champions League live updates: Mbappé brace as Madrid score three vs. Arsenal",
      "url": "https://www.espn.com/soccer/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid",
      "hace_h": 0
     },
     {
      "titulo": "Arteta aiming to 'replicate feeling' of 2025 UCL fixture vs. Real Madrid",
      "url": "https://www.espn.com/video/clip/_/id/50724628/arteta-aiming-replicate-feeling-2025-ucl-fixture-vs-real-madrid",
-     "hace_h": 6
+     "hace_h": 8
     },
     {
      "titulo": "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
      "url": "https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal",
-     "hace_h": 22
+     "hace_h": 24
     }
    ],
    "combinadas": {
-    "segura": {
-     "p": 0.662,
-     "cuota": 1.51,
+    "arriesgada": {
+     "cuota": 3.91,
+     "p": 0.256,
      "patas": [
       {
+       "cod": "12",
+       "p": 0.775,
+       "tipo": "res",
+       "txt": "No hay empate"
+      },
+      {
+       "cod": "+2.5",
+       "p": 0.705,
        "tipo": "goles",
-       "cod": "+1.5",
-       "txt": "Más de 1,5 goles",
-       "p": 0.883
+       "txt": "Más de 2,5 goles"
       },
       {
-       "tipo": "btts",
        "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.705
+       "p": 0.705,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
       },
       {
+       "cod": "-8.5",
+       "p": 0.58,
+       "tipo": "corners",
+       "txt": "Menos de 8,5 corners"
+      },
+      {
+       "cod": "-4.5",
+       "p": 0.864,
        "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.939
+       "txt": "Menos de 4,5 tarjetas"
       }
      ]
     },
     "media": {
-     "p": 0.479,
      "cuota": 2.09,
+     "p": 0.479,
      "patas": [
       {
-       "tipo": "res",
        "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.775
+       "p": 0.775,
+       "tipo": "res",
+       "txt": "No hay empate"
       },
       {
-       "tipo": "goles",
        "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.705
+       "p": 0.705,
+       "tipo": "goles",
+       "txt": "Más de 2,5 goles"
       },
       {
-       "tipo": "btts",
        "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.705
+       "p": 0.705,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
       },
       {
-       "tipo": "tarjetas",
        "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.939
+       "p": 0.939,
+       "tipo": "tarjetas",
+       "txt": "Menos de 5,5 tarjetas"
       }
      ]
     },
-    "arriesgada": {
-     "p": 0.256,
-     "cuota": 3.91,
+    "segura": {
+     "cuota": 1.51,
+     "p": 0.662,
      "patas": [
       {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.775
-      },
-      {
+       "cod": "+1.5",
+       "p": 0.883,
        "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.705
+       "txt": "Más de 1,5 goles"
       },
       {
-       "tipo": "btts",
        "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.705
+       "p": 0.705,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
       },
       {
-       "tipo": "corners",
-       "cod": "-8.5",
-       "txt": "Menos de 8,5 corners",
-       "p": 0.58
-      },
-      {
+       "cod": "-5.5",
+       "p": 0.939,
        "tipo": "tarjetas",
-       "cod": "-4.5",
-       "txt": "Menos de 4,5 tarjetas",
-       "p": 0.864
+       "txt": "Menos de 5,5 tarjetas"
       }
      ]
     }
@@ -3649,16 +3619,16 @@
     "primer_tiempo": {
      "xg": [
       0.82,
-      0.52
+      0.53
      ],
-     "gol": 0.74,
-     "mas15": 0.39,
-     "local_marca": 0.562,
-     "visita_marca": 0.407,
+     "gol": 0.739,
+     "mas15": 0.389,
+     "local_marca": 0.558,
+     "visita_marca": 0.41,
      "resultado": [
-      0.399,
-      0.384,
-      0.216
+      0.395,
+      0.386,
+      0.219
      ],
      "marcador": [
       0,
@@ -3667,28 +3637,28 @@
     },
     "h2h": [],
     "mas15": 0.883,
-    "mas35": 0.494,
-    "valla_l": 0.181,
-    "valla_v": 0.144,
+    "mas35": 0.493,
+    "valla_l": 0.179,
+    "valla_v": 0.147,
     "corners": {
      "l": 4.7,
      "v": 3.4,
      "total": 8.1,
      "lineas": {
       "7.5": 0.553,
-      "8.5": 0.423,
+      "8.5": 0.422,
       "9.5": 0.305,
       "10.5": 0.209,
-      "11.5": 0.136
+      "11.5": 0.135
      }
     },
     "remates": {
-     "l": 18.3,
-     "v": 13.1
+     "l": 18.2,
+     "v": 13.2
     },
     "al_arco": {
      "l": 6.3,
-     "v": 5.3
+     "v": 5.4
     },
     "tarjetas": {
      "l": 1.4,
@@ -3697,19 +3667,19 @@
      "roja": null,
      "lineas": {
       "2.5": 0.463,
-      "3.5": 0.262,
+      "3.5": 0.263,
       "4.5": 0.131,
       "5.5": 0.059
      }
     },
     "faltas": {
-     "l": 9.9,
+     "l": 9.8,
      "v": 12.5
     }
    },
    "score": [
-    null,
-    null
+    1,
+    3
    ]
   },
   {
@@ -3717,7 +3687,7 @@
    "f": "2026-12-09T20:00:00+00:00",
    "fecha": null,
    "ronda": "Jornada 6",
-   "estado": "pendiente",
+   "estado": "en_juego",
    "l": {
     "n": "Dortmund",
     "c": "DOR",
@@ -3749,7 +3719,19 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "Gregor Kobel",
+     "Filippo Mané",
+     "Nico Schlotterbeck",
+     "Kouakou Gadou",
+     "Felix Nmecha",
+     "Carney Chukwuemeka",
+     "Joey Veerman",
+     "Ramy Bensebaini",
+     "Julian Ryerson",
+     "Serhou Guirassy",
+     "Ethan Nwaneri"
+    ]
    },
    "v": {
     "n": "Inter Milan",
@@ -3782,121 +3764,135 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "Josep Martínez",
+     "Manuel Akanji",
+     "Yann Bisseck",
+     "Benjamin Pavard",
+     "Petar Sucic",
+     "Nicolò Barella",
+     "Piotr Zielinski",
+     "Federico Dimarco",
+     "Andy Diouf",
+     "Marcus Thuram",
+     "Lautaro Martínez"
+    ]
    },
    "pH": 0.359,
    "pD": 0.257,
    "pA": 0.384,
    "modelo": [
-    0.41,
-    0.256,
-    0.334
+    0.401,
+    0.255,
+    0.344
    ],
    "mercado": [
-    0.346,
-    0.257,
-    0.397
+    0.323,
+    0.254,
+    0.423
    ],
-   "over": 0.563,
-   "btts": 0.597,
+   "over": 0.571,
+   "btts": 0.604,
    "xg": [
     1.55,
-    1.38
+    1.42
    ],
    "marcadores": [
     [
      1,
      1,
-     0.12
+     0.118
     ],
     [
      2,
      1,
-     0.089
+     0.088
     ],
     [
      1,
      2,
-     0.079
+     0.08
     ]
    ],
    "confianza": "baja",
    "cautela": 0.0,
-   "claves": [],
+   "claves": [
+    "Alineaciones confirmadas: ya se conocen los titulares."
+   ],
    "bajas_l": null,
    "bajas_v": null,
    "ultima_hora": [],
    "noticias": [],
    "combinadas": {
-    "segura": {
-     "p": 0.672,
-     "cuota": 1.49,
+    "arriesgada": {
+     "cuota": 3.87,
+     "p": 0.258,
      "patas": [
       {
-       "tipo": "corners",
-       "cod": "+8.5",
-       "txt": "Más de 8,5 corners",
-       "p": 0.845
+       "cod": "12",
+       "p": 0.744,
+       "tipo": "res",
+       "txt": "No hay empate"
       },
       {
-       "tipo": "tarjetas",
        "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.795
+       "p": 0.563,
+       "tipo": "goles",
+       "txt": "Más de 2,5 goles"
+      },
+      {
+       "cod": "BTTS",
+       "p": 0.597,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
+      },
+      {
+       "cod": "+7.5",
+       "p": 0.908,
+       "tipo": "corners",
+       "txt": "Más de 7,5 corners"
+      },
+      {
+       "cod": "-5.5",
+       "p": 0.713,
+       "tipo": "tarjetas",
+       "txt": "Menos de 5,5 tarjetas"
       }
      ]
     },
     "media": {
-     "p": 0.477,
      "cuota": 2.1,
+     "p": 0.477,
      "patas": [
       {
-       "tipo": "goles",
        "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.563
+       "p": 0.563,
+       "tipo": "goles",
+       "txt": "Más de 2,5 goles"
       },
       {
-       "tipo": "btts",
        "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.597
+       "p": 0.597,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
       }
      ]
     },
-    "arriesgada": {
-     "p": 0.258,
-     "cuota": 3.87,
+    "segura": {
+     "cuota": 1.49,
+     "p": 0.672,
      "patas": [
       {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.744
-      },
-      {
-       "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.563
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.597
-      },
-      {
+       "cod": "+8.5",
+       "p": 0.845,
        "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.908
+       "txt": "Más de 8,5 corners"
       },
       {
+       "cod": "+2.5",
+       "p": 0.795,
        "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.713
+       "txt": "Más de 2,5 tarjetas"
       }
      ]
     }
@@ -3905,16 +3901,16 @@
     "primer_tiempo": {
      "xg": [
       0.47,
-      0.46
+      0.48
      ],
-     "gol": 0.606,
-     "mas15": 0.239,
+     "gol": 0.61,
+     "mas15": 0.243,
      "local_marca": 0.373,
-     "visita_marca": 0.371,
+     "visita_marca": 0.379,
      "resultado": [
-      0.258,
-      0.484,
-      0.257
+      0.256,
+      0.481,
+      0.263
      ],
      "marcador": [
       0,
@@ -3922,13 +3918,13 @@
      ]
     },
     "h2h": [],
-    "mas15": 0.797,
-    "mas35": 0.339,
-    "valla_l": 0.251,
-    "valla_v": 0.211,
+    "mas15": 0.803,
+    "mas35": 0.347,
+    "valla_l": 0.241,
+    "valla_v": 0.212,
     "corners": {
      "l": 6.3,
-     "v": 6.0,
+     "v": 6.1,
      "total": 12.3,
      "lineas": {
       "7.5": 0.909,
@@ -3939,12 +3935,12 @@
      }
     },
     "remates": {
-     "l": 16.3,
-     "v": 16.1
+     "l": 16.2,
+     "v": 16.3
     },
     "al_arco": {
-     "l": 5.9,
-     "v": 4.9
+     "l": 5.8,
+     "v": 5.0
     },
     "tarjetas": {
      "l": 1.4,
@@ -3952,20 +3948,20 @@
      "total": 4.4,
      "roja": null,
      "lineas": {
-      "2.5": 0.792,
-      "3.5": 0.62,
-      "4.5": 0.439,
-      "5.5": 0.283
+      "2.5": 0.791,
+      "3.5": 0.619,
+      "4.5": 0.438,
+      "5.5": 0.282
      }
     },
     "faltas": {
-     "l": 11.2,
-     "v": 9.1
+     "l": 11.1,
+     "v": 9.2
     }
    },
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -3973,7 +3969,7 @@
    "f": "2026-12-09T20:00:00+00:00",
    "fecha": null,
    "ronda": "Jornada 6",
-   "estado": "pendiente",
+   "estado": "en_juego",
    "l": {
     "n": "LASK Linz",
     "c": "LAS",
@@ -4005,7 +4001,19 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "Tobias Schützenauer",
+     "Alemão",
+     "Miguel Freckleton",
+     "Xavier Mbuyamba",
+     "Yvan Dibango",
+     "Kasper Jørgensen",
+     "Melayro Bogarde",
+     "Sascha Horvath",
+     "Robert Ljubicic",
+     "Samuel Adeniran",
+     "Moses Usor"
+    ]
    },
    "v": {
     "n": "Fenerbahce",
@@ -4038,129 +4046,142 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "Ederson",
+     "Nathan Aké",
+     "Milan Skriniar",
+     "Archie Brown",
+     "Mert Müldür",
+     "Ismail Yüksek",
+     "N'Golo Kanté",
+     "Matteo Guendouzi",
+     "Vedat Muriqi",
+     "Nene Dorgeles",
+     "Mason Greenwood"
+    ]
    },
    "pH": 0.372,
    "pD": 0.244,
    "pA": 0.385,
    "modelo": [
-    0.535,
-    0.21,
-    0.255
+    0.516,
+    0.214,
+    0.27
    ],
    "mercado": [
-    0.331,
-    0.252,
-    0.417
+    0.309,
+    0.255,
+    0.435
    ],
-   "over": 0.725,
-   "btts": 0.703,
+   "over": 0.72,
+   "btts": 0.704,
    "xg": [
-    2.24,
-    1.52
+    2.18,
+    1.56
    ],
    "marcadores": [
     [
      2,
      1,
-     0.089
+     0.088
     ],
     [
      1,
      1,
-     0.083
+     0.085
     ],
     [
      2,
      2,
-     0.068
+     0.069
     ]
    ],
    "confianza": "baja",
    "cautela": 0.0,
    "claves": [
-    "El modelo y el mercado no coinciden en LASK Linz (54% vs 33%): más incertidumbre de lo normal."
+    "El modelo y el mercado no coinciden en LASK Linz (52% vs 31%): más incertidumbre de lo normal.",
+    "Alineaciones confirmadas: ya se conocen los titulares."
    ],
    "bajas_l": null,
    "bajas_v": null,
    "ultima_hora": [],
    "noticias": [],
    "combinadas": {
-    "segura": {
-     "p": 0.703,
-     "cuota": 1.42,
+    "arriesgada": {
+     "cuota": 3.99,
+     "p": 0.251,
      "patas": [
       {
-       "tipo": "goles",
-       "cod": "+1.5",
-       "txt": "Más de 1,5 goles",
-       "p": 0.893
+       "cod": "12",
+       "p": 0.79,
+       "tipo": "res",
+       "txt": "No hay empate"
       },
       {
-       "tipo": "btts",
+       "cod": "+2.5",
+       "p": 0.725,
+       "tipo": "goles",
+       "txt": "Más de 2,5 goles"
+      },
+      {
        "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.703
+       "p": 0.703,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
+      },
+      {
+       "cod": "-11.5",
+       "p": 0.731,
+       "tipo": "corners",
+       "txt": "Menos de 11,5 corners"
+      },
+      {
+       "cod": "+2.5",
+       "p": 0.66,
+       "tipo": "tarjetas",
+       "txt": "Más de 2,5 tarjetas"
       }
      ]
     },
     "media": {
-     "p": 0.453,
      "cuota": 2.21,
+     "p": 0.453,
      "patas": [
       {
-       "tipo": "goles",
        "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.725
+       "p": 0.725,
+       "tipo": "goles",
+       "txt": "Más de 2,5 goles"
       },
       {
-       "tipo": "btts",
        "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.703
+       "p": 0.703,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
       },
       {
-       "tipo": "corners",
        "cod": "-11.5",
-       "txt": "Menos de 11,5 corners",
-       "p": 0.731
+       "p": 0.731,
+       "tipo": "corners",
+       "txt": "Menos de 11,5 corners"
       }
      ]
     },
-    "arriesgada": {
-     "p": 0.251,
-     "cuota": 3.99,
+    "segura": {
+     "cuota": 1.42,
+     "p": 0.703,
      "patas": [
       {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.79
-      },
-      {
+       "cod": "+1.5",
+       "p": 0.893,
        "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.725
+       "txt": "Más de 1,5 goles"
       },
       {
-       "tipo": "btts",
        "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.703
-      },
-      {
-       "tipo": "corners",
-       "cod": "-11.5",
-       "txt": "Menos de 11,5 corners",
-       "p": 0.731
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.66
+       "p": 0.703,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
       }
      ]
     }
@@ -4168,17 +4189,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.89,
-      0.63
+      0.87,
+      0.64
      ],
-     "gol": 0.782,
-     "mas15": 0.45,
-     "local_marca": 0.59,
-     "visita_marca": 0.468,
+     "gol": 0.78,
+     "mas15": 0.446,
+     "local_marca": 0.58,
+     "visita_marca": 0.475,
      "resultado": [
-      0.396,
-      0.359,
-      0.245
+      0.384,
+      0.362,
+      0.254
      ],
      "marcador": [
       0,
@@ -4186,12 +4207,12 @@
      ]
     },
     "h2h": [],
-    "mas15": 0.893,
-    "mas35": 0.519,
-    "valla_l": 0.218,
-    "valla_v": 0.106,
+    "mas15": 0.891,
+    "mas35": 0.513,
+    "valla_l": 0.211,
+    "valla_v": 0.113,
     "corners": {
-     "l": 5.3,
+     "l": 5.2,
      "v": 4.4,
      "total": 9.6,
      "lineas": {
@@ -4199,26 +4220,26 @@
       "8.5": 0.61,
       "9.5": 0.489,
       "10.5": 0.373,
-      "11.5": 0.272
+      "11.5": 0.271
      }
     },
     "remates": {
-     "l": 15.5,
-     "v": 13.1
+     "l": 15.4,
+     "v": 13.2
     },
     "al_arco": {
      "l": 5.5,
-     "v": 4.1
+     "v": 4.2
     },
     "tarjetas": {
      "l": 1.3,
-     "v": 2.2,
-     "total": 3.5,
+     "v": 2.1,
+     "total": 3.4,
      "roja": null,
      "lineas": {
-      "2.5": 0.651,
-      "3.5": 0.446,
-      "4.5": 0.272,
+      "2.5": 0.65,
+      "3.5": 0.445,
+      "4.5": 0.271,
       "5.5": 0.149
      }
     },
@@ -4228,8 +4249,8 @@
     }
    },
    "score": [
-    null,
-    null
+    0,
+    1
    ]
   },
   {
@@ -4237,7 +4258,7 @@
    "f": "2026-12-09T20:00:00+00:00",
    "fecha": null,
    "ronda": "Jornada 6",
-   "estado": "pendiente",
+   "estado": "en_juego",
    "l": {
     "n": "Lens",
     "c": "RCL",
@@ -4269,7 +4290,19 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "Robin Risser",
+     "Samson Baidoo",
+     "Jean-Clair Todibo",
+     "Pierre Ganiou",
+     "Yassine Titraoui",
+     "Andrija Bulatovic",
+     "Matthieu Udol",
+     "Saud Abdulhamid",
+     "Florian Sotoca",
+     "Franjo Ivanovic",
+     "Florian Thauvin"
+    ]
    },
    "v": {
     "n": "Bodo/Glimt",
@@ -4302,32 +4335,44 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "Nikita Haykin",
+     "Haitam Aleesami",
+     "Odin Bjørtuft",
+     "Fredrik André Bjørkan",
+     "Fredrik Sjøvold",
+     "Patrick Berg",
+     "Sondre Brunstad Fet",
+     "Sondre Auklend",
+     "Ola Brynhildsen",
+     "Jens Petter Hauge",
+     "Ole Didrik Blomberg"
+    ]
    },
    "pH": 0.383,
    "pD": 0.25,
    "pA": 0.367,
    "modelo": [
-    0.319,
-    0.239,
-    0.442
+    0.316,
+    0.237,
+    0.448
    ],
    "mercado": [
-    0.399,
-    0.252,
-    0.348
+    0.406,
+    0.254,
+    0.34
    ],
-   "over": 0.634,
-   "btts": 0.649,
+   "over": 0.642,
+   "btts": 0.654,
    "xg": [
-    1.49,
-    1.78
+    1.5,
+    1.81
    ],
    "marcadores": [
     [
      1,
      1,
-     0.106
+     0.104
     ],
     [
      1,
@@ -4337,89 +4382,90 @@
     [
      2,
      1,
-     0.075
+     0.074
     ]
    ],
    "confianza": "baja",
    "cautela": 0.0,
    "claves": [
     "Lens suma 4 de 15 puntos en sus últimos 5 partidos (todas las competiciones).",
-    "Bodo/Glimt suma 15 de 15 puntos en sus últimos 5 partidos (todas las competiciones)."
+    "Bodo/Glimt suma 15 de 15 puntos en sus últimos 5 partidos (todas las competiciones).",
+    "Alineaciones confirmadas: ya se conocen los titulares."
    ],
    "bajas_l": null,
    "bajas_v": null,
    "ultima_hora": [],
    "noticias": [],
    "combinadas": {
-    "segura": {
-     "p": 0.658,
-     "cuota": 1.52,
+    "arriesgada": {
+     "cuota": 4.0,
+     "p": 0.25,
      "patas": [
       {
-       "tipo": "goles",
-       "cod": "+1.5",
-       "txt": "Más de 1,5 goles",
-       "p": 0.843
+       "cod": "12",
+       "p": 0.761,
+       "tipo": "res",
+       "txt": "No hay empate"
       },
       {
-       "tipo": "corners",
-       "cod": "-11.5",
-       "txt": "Menos de 11,5 corners",
-       "p": 0.781
+       "cod": "+2.5",
+       "p": 0.634,
+       "tipo": "goles",
+       "txt": "Más de 2,5 goles"
+      },
+      {
+       "cod": "BTTS",
+       "p": 0.649,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
+      },
+      {
+       "cod": "-2.5",
+       "p": 0.553,
+       "tipo": "tarjetas",
+       "txt": "Menos de 2,5 tarjetas"
       }
      ]
     },
     "media": {
-     "p": 0.453,
      "cuota": 2.21,
+     "p": 0.453,
      "patas": [
       {
-       "tipo": "res",
        "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.761
+       "p": 0.761,
+       "tipo": "res",
+       "txt": "No hay empate"
       },
       {
-       "tipo": "goles",
        "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.634
+       "p": 0.634,
+       "tipo": "goles",
+       "txt": "Más de 2,5 goles"
       },
       {
-       "tipo": "btts",
        "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.649
+       "p": 0.649,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
       }
      ]
     },
-    "arriesgada": {
-     "p": 0.25,
-     "cuota": 4.0,
+    "segura": {
+     "cuota": 1.52,
+     "p": 0.658,
      "patas": [
       {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.761
-      },
-      {
+       "cod": "+1.5",
+       "p": 0.843,
        "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.634
+       "txt": "Más de 1,5 goles"
       },
       {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.649
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "-2.5",
-       "txt": "Menos de 2,5 tarjetas",
-       "p": 0.553
+       "cod": "-11.5",
+       "p": 0.781,
+       "tipo": "corners",
+       "txt": "Menos de 11,5 corners"
       }
      ]
     }
@@ -4428,16 +4474,16 @@
     "primer_tiempo": {
      "xg": [
       0.45,
-      0.54
+      0.55
      ],
-     "gol": 0.628,
-     "mas15": 0.26,
-     "local_marca": 0.36,
-     "visita_marca": 0.419,
+     "gol": 0.632,
+     "mas15": 0.264,
+     "local_marca": 0.362,
+     "visita_marca": 0.423,
      "resultado": [
-      0.234,
-      0.468,
-      0.298
+      0.233,
+      0.465,
+      0.302
      ],
      "marcador": [
       0,
@@ -4445,10 +4491,10 @@
      ]
     },
     "h2h": [],
-    "mas15": 0.843,
-    "mas35": 0.413,
-    "valla_l": 0.169,
-    "valla_v": 0.226,
+    "mas15": 0.848,
+    "mas35": 0.422,
+    "valla_l": 0.163,
+    "valla_v": 0.224,
     "corners": {
      "l": 5.2,
      "v": 3.9,
@@ -4462,12 +4508,12 @@
      }
     },
     "remates": {
-     "l": 17.0,
-     "v": 9.6
+     "l": 16.9,
+     "v": 9.7
     },
     "al_arco": {
      "l": 5.9,
-     "v": 4.0
+     "v": 4.1
     },
     "tarjetas": {
      "l": 1.5,
@@ -4475,7 +4521,7 @@
      "total": 2.5,
      "roja": null,
      "lineas": {
-      "2.5": 0.439,
+      "2.5": 0.44,
       "3.5": 0.243,
       "4.5": 0.118,
       "5.5": 0.052
@@ -4487,8 +4533,8 @@
     }
    },
    "score": [
-    null,
-    null
+    2,
+    0
    ]
   },
   {
@@ -4496,7 +4542,7 @@
    "f": "2026-12-09T20:00:00+00:00",
    "fecha": null,
    "ronda": "Jornada 6",
-   "estado": "pendiente",
+   "estado": "en_juego",
    "l": {
     "n": "Liverpool",
     "c": "LIV",
@@ -4528,7 +4574,19 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "Alisson Becker",
+     "Jérémy Jacquet",
+     "Ronald Araujo",
+     "Kostas Tsimikas",
+     "Joe Gomez",
+     "Florian Wirtz",
+     "Trey Nyoni",
+     "Alexis Mac Allister",
+     "Lewis Koumas",
+     "Bradley Barcola",
+     "Rio Ngumoha"
+    ]
    },
    "v": {
     "n": "FC Porto",
@@ -4561,32 +4619,44 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "Diogo Costa",
+     "Jakub Kiwior",
+     "Jan Bednarek",
+     "Zaidu Sanusi",
+     "Alberto Costa",
+     "Pablo Rosario",
+     "Gabri Veiga",
+     "Victor Froholdt",
+     "Samu Aghehowa",
+     "Pepê",
+     "William Gomes"
+    ]
    },
    "pH": 0.594,
    "pD": 0.215,
    "pA": 0.191,
    "modelo": [
-    0.62,
+    0.617,
     0.186,
-    0.193
+    0.197
    ],
    "mercado": [
-    0.587,
-    0.222,
-    0.191
+    0.575,
+    0.234,
+    0.192
    ],
-   "over": 0.757,
-   "btts": 0.701,
+   "over": 0.764,
+   "btts": 0.708,
    "xg": [
-    2.56,
-    1.41
+    2.57,
+    1.44
    ],
    "marcadores": [
     [
      2,
      1,
-     0.087
+     0.086
     ],
     [
      3,
@@ -4596,105 +4666,106 @@
     [
      1,
      1,
-     0.072
+     0.07
     ]
    ],
    "confianza": "media",
    "cautela": 0.0,
    "claves": [
-    "FC Porto suma 13 de 15 puntos en sus últimos 5 partidos (todas las competiciones)."
+    "FC Porto suma 13 de 15 puntos en sus últimos 5 partidos (todas las competiciones).",
+    "Alineaciones confirmadas: ya se conocen los titulares."
    ],
    "bajas_l": null,
    "bajas_v": null,
    "ultima_hora": [],
    "noticias": [
     {
-     "titulo": "Champions League live updates: Arsenal vs. Real Madrid, Liverpool vs. Porto",
+     "titulo": "Champions League live updates: Mbappé brace as Madrid score three vs. Arsenal",
      "url": "https://www.espn.com/soccer/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid",
      "hace_h": 0
     },
     {
      "titulo": "Iraola and Alisson preview 'emotional' Jota tribute ahead of Liverpool vs. Porto",
      "url": "https://www.espn.com/video/clip/_/id/50722498/iraola-alisson-preview-emotional-jota-tribute-ahead-liverpool-vs-porto",
-     "hace_h": 6
+     "hace_h": 8
     }
    ],
    "combinadas": {
-    "segura": {
-     "p": 0.665,
-     "cuota": 1.5,
+    "arriesgada": {
+     "cuota": 3.98,
+     "p": 0.252,
      "patas": [
       {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.814
+       "cod": "+3.5",
+       "p": 0.561,
+       "tipo": "goles",
+       "txt": "Más de 3,5 goles"
       },
       {
-       "tipo": "goles",
+       "cod": "BTTS",
+       "p": 0.701,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
+      },
+      {
+       "cod": "+7.5",
+       "p": 0.845,
+       "tipo": "corners",
+       "txt": "Más de 7,5 corners"
+      },
+      {
        "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.757
+       "p": 0.603,
+       "tipo": "tarjetas",
+       "txt": "Más de 2,5 tarjetas"
       }
      ]
     },
     "media": {
-     "p": 0.453,
      "cuota": 2.21,
+     "p": 0.453,
      "patas": [
       {
-       "tipo": "res",
        "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.814
+       "p": 0.814,
+       "tipo": "res",
+       "txt": "No hay empate"
       },
       {
-       "tipo": "goles",
        "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.757
+       "p": 0.757,
+       "tipo": "goles",
+       "txt": "Más de 2,5 goles"
       },
       {
-       "tipo": "btts",
        "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.701
+       "p": 0.701,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
       },
       {
-       "tipo": "corners",
        "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.845
+       "p": 0.845,
+       "tipo": "corners",
+       "txt": "Más de 7,5 corners"
       }
      ]
     },
-    "arriesgada": {
-     "p": 0.252,
-     "cuota": 3.98,
+    "segura": {
+     "cuota": 1.5,
+     "p": 0.665,
      "patas": [
       {
-       "tipo": "goles",
-       "cod": "+3.5",
-       "txt": "Más de 3,5 goles",
-       "p": 0.561
+       "cod": "12",
+       "p": 0.814,
+       "tipo": "res",
+       "txt": "No hay empate"
       },
       {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.701
-      },
-      {
-       "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.845
-      },
-      {
-       "tipo": "tarjetas",
        "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.603
+       "p": 0.757,
+       "tipo": "goles",
+       "txt": "Más de 2,5 goles"
       }
      ]
     }
@@ -4703,16 +4774,16 @@
     "primer_tiempo": {
      "xg": [
       1.16,
-      0.47
+      0.48
      ],
-     "gol": 0.804,
-     "mas15": 0.485,
-     "local_marca": 0.685,
-     "visita_marca": 0.377,
+     "gol": 0.807,
+     "mas15": 0.489,
+     "local_marca": 0.687,
+     "visita_marca": 0.383,
      "resultado": [
-      0.53,
-      0.319,
-      0.151
+      0.529,
+      0.317,
+      0.153
      ],
      "marcador": [
       1,
@@ -4720,29 +4791,29 @@
      ]
     },
     "h2h": [],
-    "mas15": 0.91,
-    "mas35": 0.561,
-    "valla_l": 0.244,
-    "valla_v": 0.077,
+    "mas15": 0.913,
+    "mas35": 0.569,
+    "valla_l": 0.237,
+    "valla_v": 0.076,
     "corners": {
      "l": 8.1,
      "v": 2.9,
      "total": 11.1,
      "lineas": {
       "7.5": 0.843,
-      "8.5": 0.756,
+      "8.5": 0.755,
       "9.5": 0.652,
       "10.5": 0.54,
-      "11.5": 0.429
+      "11.5": 0.428
      }
     },
     "remates": {
-     "l": 21.9,
-     "v": 10.9
+     "l": 21.7,
+     "v": 11.1
     },
     "al_arco": {
      "l": 7.5,
-     "v": 3.7
+     "v": 3.8
     },
     "tarjetas": {
      "l": 1.3,
@@ -4751,7 +4822,7 @@
      "roja": null,
      "lineas": {
       "2.5": 0.599,
-      "3.5": 0.391,
+      "3.5": 0.39,
       "4.5": 0.226,
       "5.5": 0.117
      }
@@ -4762,8 +4833,8 @@
     }
    },
    "score": [
-    null,
-    null
+    0,
+    0
    ]
   },
   {
@@ -4771,7 +4842,7 @@
    "f": "2026-12-09T20:00:00+00:00",
    "fecha": null,
    "ronda": "Jornada 6",
-   "estado": "pendiente",
+   "estado": "en_juego",
    "l": {
     "n": "PSV",
     "c": "PSV",
@@ -4803,7 +4874,19 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "Matej Kovár",
+     "Armando Obispo",
+     "Lutsharel Geertruida",
+     "Yarek Gasiorowski",
+     "Sergiño Dest",
+     "Guus Til",
+     "Paul Wanner",
+     "Kodai Sano",
+     "Ricardo Pepi",
+     "Ruben Van Bommel",
+     "Ivan Perisic"
+    ]
    },
    "v": {
     "n": "Atlético",
@@ -4836,25 +4919,37 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "Jan Oblak",
+     "Robin Le Normand",
+     "Marc Pubill",
+     "Alejandro Grimaldo",
+     "Marcos Llorente",
+     "Johnny Cardoso",
+     "Koke",
+     "Pablo Barrios",
+     "Giuliano Simeone",
+     "Julián Álvarez",
+     "Álex Baena"
+    ]
    },
    "pH": 0.255,
    "pD": 0.248,
    "pA": 0.497,
    "modelo": [
-    0.326,
+    0.323,
     0.294,
-    0.38
+    0.382
    ],
    "mercado": [
-    0.237,
-    0.237,
-    0.526
+    0.243,
+    0.25,
+    0.507
    ],
    "over": 0.411,
-   "btts": 0.479,
+   "btts": 0.478,
    "xg": [
-    1.11,
+    1.1,
     1.22
    ],
    "marcadores": [
@@ -4866,7 +4961,7 @@
     [
      0,
      1,
-     0.112
+     0.113
     ],
     [
      0,
@@ -4877,82 +4972,83 @@
    "confianza": "media",
    "cautela": 0.0,
    "claves": [
-    "PSV suma 12 de 15 puntos en sus últimos 5 partidos (todas las competiciones)."
+    "PSV suma 12 de 15 puntos en sus últimos 5 partidos (todas las competiciones).",
+    "Alineaciones confirmadas: ya se conocen los titulares."
    ],
    "bajas_l": null,
    "bajas_v": null,
    "ultima_hora": [],
    "noticias": [],
    "combinadas": {
-    "segura": {
-     "p": 0.67,
-     "cuota": 1.49,
+    "arriesgada": {
+     "cuota": 3.85,
+     "p": 0.26,
      "patas": [
       {
-       "tipo": "goles",
-       "cod": "-3.5",
-       "txt": "Menos de 3,5 goles",
-       "p": 0.794
+       "cod": "1X",
+       "p": 0.62,
+       "tipo": "res",
+       "txt": "PSV gana o empata"
       },
       {
-       "tipo": "tarjetas",
+       "cod": "-2.5",
+       "p": 0.589,
+       "tipo": "goles",
+       "txt": "Menos de 2,5 goles"
+      },
+      {
+       "cod": "-11.5",
+       "p": 0.761,
+       "tipo": "corners",
+       "txt": "Menos de 11,5 corners"
+      },
+      {
        "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.844
+       "p": 0.844,
+       "tipo": "tarjetas",
+       "txt": "Menos de 5,5 tarjetas"
       }
      ]
     },
     "media": {
-     "p": 0.454,
      "cuota": 2.2,
+     "p": 0.454,
      "patas": [
       {
-       "tipo": "res",
        "cod": "X2",
-       "txt": "Atlético gana o empata",
-       "p": 0.674
+       "p": 0.674,
+       "tipo": "res",
+       "txt": "Atlético gana o empata"
       },
       {
-       "tipo": "goles",
        "cod": "-3.5",
-       "txt": "Menos de 3,5 goles",
-       "p": 0.794
+       "p": 0.794,
+       "tipo": "goles",
+       "txt": "Menos de 3,5 goles"
       },
       {
-       "tipo": "tarjetas",
        "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.844
+       "p": 0.844,
+       "tipo": "tarjetas",
+       "txt": "Menos de 5,5 tarjetas"
       }
      ]
     },
-    "arriesgada": {
-     "p": 0.26,
-     "cuota": 3.85,
+    "segura": {
+     "cuota": 1.49,
+     "p": 0.67,
      "patas": [
       {
-       "tipo": "res",
-       "cod": "1X",
-       "txt": "PSV gana o empata",
-       "p": 0.62
-      },
-      {
+       "cod": "-3.5",
+       "p": 0.794,
        "tipo": "goles",
-       "cod": "-2.5",
-       "txt": "Menos de 2,5 goles",
-       "p": 0.589
+       "txt": "Menos de 3,5 goles"
       },
       {
-       "tipo": "corners",
-       "cod": "-11.5",
-       "txt": "Menos de 11,5 corners",
-       "p": 0.761
-      },
-      {
-       "tipo": "tarjetas",
        "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.844
+       "p": 0.844,
+       "tipo": "tarjetas",
+       "txt": "Menos de 5,5 tarjetas"
       }
      ]
     }
@@ -4961,16 +5057,16 @@
     "primer_tiempo": {
      "xg": [
       0.37,
-      0.65
+      0.66
      ],
-     "gol": 0.641,
+     "gol": 0.642,
      "mas15": 0.274,
-     "local_marca": 0.311,
-     "visita_marca": 0.48,
+     "local_marca": 0.309,
+     "visita_marca": 0.481,
      "resultado": [
-      0.181,
+      0.179,
       0.451,
-      0.368
+      0.37
      ],
      "marcador": [
       0,
@@ -4980,8 +5076,8 @@
     "h2h": [],
     "mas15": 0.682,
     "mas35": 0.206,
-    "valla_l": 0.296,
-    "valla_v": 0.33,
+    "valla_l": 0.294,
+    "valla_v": 0.332,
     "corners": {
      "l": 5.7,
      "v": 3.6,
@@ -4991,12 +5087,12 @@
       "8.5": 0.571,
       "9.5": 0.449,
       "10.5": 0.335,
-      "11.5": 0.239
+      "11.5": 0.238
      }
     },
     "remates": {
-     "l": 16.1,
-     "v": 11.6
+     "l": 15.9,
+     "v": 11.8
     },
     "al_arco": {
      "l": 4.2,
@@ -5008,9 +5104,9 @@
      "total": 3.5,
      "roja": null,
      "lineas": {
-      "2.5": 0.662,
+      "2.5": 0.661,
       "3.5": 0.458,
-      "4.5": 0.283,
+      "4.5": 0.282,
       "5.5": 0.157
      }
     },
@@ -5020,8 +5116,8 @@
     }
    },
    "score": [
-    null,
-    null
+    0,
+    1
    ]
   },
   {
@@ -5029,7 +5125,7 @@
    "f": "2026-12-09T20:00:00+00:00",
    "fecha": null,
    "ronda": "Jornada 6",
-   "estado": "pendiente",
+   "estado": "en_juego",
    "l": {
     "n": "Stuttgart",
     "c": "VFB",
@@ -5061,7 +5157,19 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "Dennis Seimen",
+     "Luca Jaquez",
+     "Ameen Al Dakhil",
+     "Ramon Hendriks",
+     "Josha Vagnoman",
+     "Deniz Undav",
+     "Angelo Stiller",
+     "Nikolas Nartey",
+     "Bilal El Khannouss",
+     "Chris Führich",
+     "Ermedin Demirovic"
+    ]
    },
    "v": {
     "n": "Lille",
@@ -5094,26 +5202,38 @@
     "xg_pp": null,
     "xga_pp": null,
     "elo": null,
-    "xi": null
+    "xi": [
+     "Berke Özer",
+     "Isaac Cossier",
+     "Alexsandro",
+     "Nabil Bentaleb",
+     "Romain Perraud",
+     "Nathan Ngoy",
+     "Benjamin André",
+     "Hákon Haraldsson",
+     "Soriba Diaoune",
+     "Ngal'ayel Mukau",
+     "Ayase Ueda"
+    ]
    },
    "pH": 0.479,
    "pD": 0.246,
    "pA": 0.275,
    "modelo": [
-    0.539,
-    0.241,
-    0.221
+    0.529,
+    0.242,
+    0.23
    ],
    "mercado": [
-    0.464,
-    0.247,
-    0.288
+    0.479,
+    0.252,
+    0.27
    ],
-   "over": 0.556,
-   "btts": 0.562,
+   "over": 0.56,
+   "btts": 0.569,
    "xg": [
-    1.82,
-    1.09
+    1.81,
+    1.12
    ],
    "marcadores": [
     [
@@ -5129,68 +5249,70 @@
     [
      1,
      0,
-     0.094
+     0.091
     ]
    ],
    "confianza": "media",
    "cautela": 0.0,
-   "claves": [],
+   "claves": [
+    "Alineaciones confirmadas: ya se conocen los titulares."
+   ],
    "bajas_l": null,
    "bajas_v": null,
    "ultima_hora": [],
    "noticias": [],
    "combinadas": {
-    "media": {
-     "p": 0.459,
-     "cuota": 2.18,
+    "arriesgada": {
+     "cuota": 3.88,
+     "p": 0.257,
      "patas": [
       {
+       "cod": "12",
+       "p": 0.759,
+       "tipo": "res",
+       "txt": "No hay empate"
+      },
+      {
+       "cod": "+2.5",
+       "p": 0.556,
        "tipo": "goles",
-       "cod": "+1.5",
-       "txt": "Más de 1,5 goles",
-       "p": 0.792
+       "txt": "Más de 2,5 goles"
       },
       {
-       "tipo": "btts",
        "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.562
+       "p": 0.562,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
       },
       {
-       "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.818
+       "cod": "-10.5",
+       "p": 0.676,
+       "tipo": "corners",
+       "txt": "Menos de 10,5 corners"
       }
      ]
     },
-    "arriesgada": {
-     "p": 0.257,
-     "cuota": 3.88,
+    "media": {
+     "cuota": 2.18,
+     "p": 0.459,
      "patas": [
       {
-       "tipo": "res",
-       "cod": "12",
-       "txt": "No hay empate",
-       "p": 0.759
-      },
-      {
+       "cod": "+1.5",
+       "p": 0.792,
        "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.556
+       "txt": "Más de 1,5 goles"
       },
       {
-       "tipo": "btts",
        "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.562
+       "p": 0.562,
+       "tipo": "btts",
+       "txt": "Ambos marcan"
       },
       {
-       "tipo": "corners",
-       "cod": "-10.5",
-       "txt": "Menos de 10,5 corners",
-       "p": 0.676
+       "cod": "-5.5",
+       "p": 0.818,
+       "tipo": "tarjetas",
+       "txt": "Menos de 5,5 tarjetas"
       }
      ]
     }
@@ -5198,17 +5320,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      1.04,
-      0.58
+      1.03,
+      0.6
      ],
-     "gol": 0.803,
-     "mas15": 0.483,
-     "local_marca": 0.646,
-     "visita_marca": 0.443,
+     "gol": 0.805,
+     "mas15": 0.487,
+     "local_marca": 0.645,
+     "visita_marca": 0.452,
      "resultado": [
-      0.46,
+      0.453,
       0.336,
-      0.204
+      0.21
      ],
      "marcador": [
       1,
@@ -5216,29 +5338,29 @@
      ]
     },
     "h2h": [],
-    "mas15": 0.792,
-    "mas35": 0.332,
-    "valla_l": 0.336,
-    "valla_v": 0.162,
+    "mas15": 0.795,
+    "mas35": 0.336,
+    "valla_l": 0.326,
+    "valla_v": 0.164,
     "corners": {
      "l": 5.8,
      "v": 3.4,
      "total": 9.2,
      "lineas": {
       "7.5": 0.68,
-      "8.5": 0.558,
-      "9.5": 0.435,
+      "8.5": 0.557,
+      "9.5": 0.434,
       "10.5": 0.322,
       "11.5": 0.227
      }
     },
     "remates": {
-     "l": 15.2,
-     "v": 9.8
+     "l": 15.1,
+     "v": 9.9
     },
     "al_arco": {
      "l": 5.6,
-     "v": 2.3
+     "v": 2.4
     },
     "tarjetas": {
      "l": 1.5,
@@ -5258,122 +5380,252 @@
     }
    },
    "score": [
-    null,
-    null
+    0,
+    1
    ]
   }
  ],
  "rendimiento": {
-  "n": 0,
-  "aciertos": 0,
+  "n": 2,
+  "aciertos": 1,
   "exactos": 0,
   "combinadas": {
    "segura": {
-    "ok": 0,
-    "n": 0
+    "ok": 1,
+    "n": 2
    },
    "media": {
-    "ok": 0,
-    "n": 0
+    "ok": 1,
+    "n": 2
    },
    "arriesgada": {
-    "ok": 0,
-    "n": 0
+    "ok": 1,
+    "n": 2
    }
   },
-  "brier": null,
-  "ultimos": []
- },
- "prueba": {},
- "combinada_dia": {
-  "2026-12-09": {
-   "segura": {
-    "p": 0.695,
-    "cuota": 1.44,
-    "patas": [
-     {
-      "partido": "LASK Linz - Fenerbahce",
-      "id": "401915281",
-      "tipo": "goles",
-      "cod": "+1.5",
-      "txt": "Más de 1,5 goles",
-      "p": 0.893
+  "brier": 0.558,
+  "ultimos": [
+   {
+    "a": "493",
+    "comb": {
+     "arriesgada": {
+      "cuota": 3.86,
+      "p": 0.259,
+      "patas": [
+       {
+        "cod": "X2",
+        "p": 0.77,
+        "tipo": "res",
+        "txt": "Shakhtar gana o empata"
+       },
+       {
+        "cod": "+1.5",
+        "p": 0.715,
+        "tipo": "goles",
+        "txt": "Más de 1,5 goles"
+       },
+       {
+        "cod": "-8.5",
+        "p": 0.645,
+        "tipo": "corners",
+        "txt": "Menos de 8,5 corners"
+       },
+       {
+        "cod": "-4.5",
+        "p": 0.719,
+        "tipo": "tarjetas",
+        "txt": "Menos de 4,5 tarjetas"
+       }
+      ],
+      "ok": true
      },
-     {
-      "partido": "Arsenal - Real Madrid",
-      "id": "401915367",
-      "tipo": "goles",
-      "cod": "+1.5",
-      "txt": "Más de 1,5 goles",
-      "p": 0.883
+     "media": {
+      "cuota": 2.22,
+      "p": 0.451,
+      "patas": [
+       {
+        "cod": "12",
+        "p": 0.73,
+        "tipo": "res",
+        "txt": "No hay empate"
+       },
+       {
+        "cod": "+1.5",
+        "p": 0.715,
+        "tipo": "goles",
+        "txt": "Más de 1,5 goles"
+       },
+       {
+        "cod": "-5.5",
+        "p": 0.844,
+        "tipo": "tarjetas",
+        "txt": "Menos de 5,5 tarjetas"
+       }
+      ],
+      "ok": true
      },
-     {
-      "partido": "Liverpool - FC Porto",
-      "id": "401915369",
-      "tipo": "tarjetas",
-      "cod": "-5.5",
-      "txt": "Menos de 5,5 tarjetas",
-      "p": 0.881
+     "segura": {
+      "cuota": 1.54,
+      "p": 0.65,
+      "patas": [
+       {
+        "cod": "X2",
+        "p": 0.77,
+        "tipo": "res",
+        "txt": "Shakhtar gana o empata"
+       },
+       {
+        "cod": "-5.5",
+        "p": 0.844,
+        "tipo": "tarjetas",
+        "txt": "Menos de 5,5 tarjetas"
+       }
+      ],
+      "ok": true
      }
+    },
+    "f": "2026-12-09T17:45:00+00:00",
+    "h": "521",
+    "l": "S Bratislava",
+    "marcador": [
+     1,
+     1
+    ],
+    "pA": 0.578,
+    "pD": 0.244,
+    "pH": 0.178,
+    "v": "Shakhtar",
+    "res": [
+     0,
+     3
     ]
    },
-   "arriesgada": {
-    "p": 0.515,
-    "cuota": 1.94,
-    "patas": [
-     {
-      "partido": "LASK Linz - Fenerbahce",
-      "id": "401915281",
-      "tipo": "goles",
-      "cod": "+1.5",
-      "txt": "Más de 1,5 goles",
-      "p": 0.893
+   {
+    "a": "2572",
+    "comb": {
+     "arriesgada": {
+      "cuota": 3.82,
+      "p": 0.262,
+      "patas": [
+       {
+        "cod": "12",
+        "p": 0.78,
+        "tipo": "res",
+        "txt": "No hay empate"
+       },
+       {
+        "cod": "+2.5",
+        "p": 0.725,
+        "tipo": "goles",
+        "txt": "Más de 2,5 goles"
+       },
+       {
+        "cod": "BTTS",
+        "p": 0.719,
+        "tipo": "btts",
+        "txt": "Ambos marcan"
+       },
+       {
+        "cod": "-7.5",
+        "p": 0.709,
+        "tipo": "corners",
+        "txt": "Menos de 7,5 corners"
+       },
+       {
+        "cod": "+3.5",
+        "p": 0.701,
+        "tipo": "tarjetas",
+        "txt": "Más de 3,5 tarjetas"
+       }
+      ],
+      "ok": false
      },
-     {
-      "partido": "Arsenal - Real Madrid",
-      "id": "401915367",
-      "tipo": "goles",
-      "cod": "+1.5",
-      "txt": "Más de 1,5 goles",
-      "p": 0.883
+     "media": {
+      "cuota": 2.14,
+      "p": 0.467,
+      "patas": [
+       {
+        "cod": "12",
+        "p": 0.78,
+        "tipo": "res",
+        "txt": "No hay empate"
+       },
+       {
+        "cod": "+2.5",
+        "p": 0.725,
+        "tipo": "goles",
+        "txt": "Más de 2,5 goles"
+       },
+       {
+        "cod": "BTTS",
+        "p": 0.719,
+        "tipo": "btts",
+        "txt": "Ambos marcan"
+       },
+       {
+        "cod": "-9.5",
+        "p": 0.887,
+        "tipo": "corners",
+        "txt": "Menos de 9,5 corners"
+       }
+      ],
+      "ok": false
      },
-     {
-      "partido": "Liverpool - FC Porto",
-      "id": "401915369",
-      "tipo": "tarjetas",
-      "cod": "-5.5",
-      "txt": "Menos de 5,5 tarjetas",
-      "p": 0.881
-     },
-     {
-      "partido": "Lens - Bodo/Glimt",
-      "id": "401915370",
-      "tipo": "tarjetas",
-      "cod": "-4.5",
-      "txt": "Menos de 4,5 tarjetas",
-      "p": 0.878
-     },
-     {
-      "partido": "Dortmund - Inter Milan",
-      "id": "401915368",
-      "tipo": "corners",
-      "cod": "+8.5",
-      "txt": "Más de 8,5 corners",
-      "p": 0.845
+     "segura": {
+      "cuota": 1.49,
+      "p": 0.673,
+      "patas": [
+       {
+        "cod": "+1.5",
+        "p": 0.894,
+        "tipo": "goles",
+        "txt": "Más de 1,5 goles"
+       },
+       {
+        "cod": "BTTS",
+        "p": 0.719,
+        "tipo": "btts",
+        "txt": "Ambos marcan"
+       },
+       {
+        "cod": "-10.5",
+        "p": 0.936,
+        "tipo": "corners",
+        "txt": "Menos de 10,5 corners"
+       }
+      ],
+      "ok": false
      }
+    },
+    "f": "2026-12-09T17:45:00+00:00",
+    "h": "244",
+    "l": "Betis",
+    "marcador": [
+     1,
+     1
+    ],
+    "pA": 0.407,
+    "pD": 0.25,
+    "pH": 0.343,
+    "v": "Como",
+    "res": [
+     0,
+     0
     ]
    }
-  }
+  ]
  },
+ "prueba": {},
+ "combinada_dia": {},
  "liga": {
-  "prom_local": 2.01,
+  "prom_local": 1.98,
   "prom_visita": 1.55,
   "base": [
-   0.504,
-   0.18,
-   0.317
+   0.496,
+   0.184,
+   0.319
   ],
-  "partidos": 99,
+  "partidos": 101,
   "con_elo": 0,
   "equipos": 36
  },
