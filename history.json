@@ -854,5 +854,87 @@
   "pD": 0.317,
   "pH": 0.303,
   "v": "Nottingham Forest"
+ },
+ "153": {
+  "a": 17,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.99,
+    "p": 0.251,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.782,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.565,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.781,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.633,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 1.97,
+    "p": 0.508,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.782,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.565,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.53,
+    "p": 0.654,
+    "patas": [
+     {
+      "cod": "1X",
+      "p": 0.838,
+      "tipo": "res",
+      "txt": "Brentford gana o empata"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.781,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     }
+    ]
+   }
+  },
+  "f": "2026-12-19T12:30:00+00:00",
+  "h": 4,
+  "l": "Brentford",
+  "marcador": [
+   2,
+   0
+  ],
+  "pA": 0.163,
+  "pD": 0.219,
+  "pH": 0.618,
+  "v": "Newcastle"
  }
 }
