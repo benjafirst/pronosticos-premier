@@ -1,6 +1,76 @@
 {
  "141": {
+  "a": 3,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.85,
+    "p": 0.26,
+    "patas": [
+     {
+      "cod": "1X",
+      "p": 0.751,
+      "tipo": "res",
+      "txt": "Arsenal gana o empata"
+     },
+     {
+      "cod": "-2.5",
+      "p": 0.564,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "+4.5",
+      "p": 0.59,
+      "tipo": "tarjetas",
+      "txt": "Más de 4,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.22,
+    "p": 0.451,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.722,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "-10.5",
+      "p": 0.723,
+      "tipo": "corners",
+      "txt": "Menos de 10,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.863,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.5,
+    "p": 0.668,
+    "patas": [
+     {
+      "cod": "-3.5",
+      "p": 0.774,
+      "tipo": "goles",
+      "txt": "Menos de 3,5 goles"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.863,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   }
+  },
   "f": "2026-12-13T14:00:00+00:00",
+  "h": 1,
   "l": "Arsenal",
   "marcador": [
    1,
@@ -12,7 +82,83 @@
   "v": "Bournemouth"
  },
  "142": {
+  "a": 9,
+  "comb": {
+   "arriesgada": {
+    "cuota": 4.0,
+    "p": 0.25,
+    "patas": [
+     {
+      "cod": "1",
+      "p": 0.568,
+      "tipo": "res",
+      "txt": "Gana Brighton"
+     },
+     {
+      "cod": "+1.5",
+      "p": 0.745,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "+7.5",
+      "p": 0.8,
+      "tipo": "corners",
+      "txt": "Más de 7,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.697,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.17,
+    "p": 0.461,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.754,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+1.5",
+      "p": 0.745,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "+7.5",
+      "p": 0.8,
+      "tipo": "corners",
+      "txt": "Más de 7,5 corners"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.53,
+    "p": 0.652,
+    "patas": [
+     {
+      "cod": "1X",
+      "p": 0.815,
+      "tipo": "res",
+      "txt": "Brighton gana o empata"
+     },
+     {
+      "cod": "+7.5",
+      "p": 0.8,
+      "tipo": "corners",
+      "txt": "Más de 7,5 corners"
+     }
+    ]
+   }
+  },
   "f": "2026-12-13T14:00:00+00:00",
+  "h": 5,
   "l": "Brighton",
   "marcador": [
    1,
@@ -24,7 +170,77 @@
   "v": "Everton"
  },
  "143": {
+  "a": 2,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.96,
+    "p": 0.252,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.745,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.57,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.602,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "+7.5",
+      "p": 0.624,
+      "tipo": "corners",
+      "txt": "Más de 7,5 corners"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.07,
+    "p": 0.484,
+    "patas": [
+     {
+      "cod": "+2.5",
+      "p": 0.57,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.602,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.53,
+    "p": 0.654,
+    "patas": [
+     {
+      "cod": "+1.5",
+      "p": 0.802,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.815,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
+     }
+    ]
+   }
+  },
   "f": "2026-12-13T16:30:00+00:00",
+  "h": 7,
   "l": "Coventry City",
   "marcador": [
    1,
@@ -36,7 +252,89 @@
   "v": "Aston Villa"
  },
  "144": {
+  "a": 16,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.72,
+    "p": 0.269,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.788,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.746,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.731,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "+7.5",
+      "p": 0.808,
+      "tipo": "corners",
+      "txt": "Más de 7,5 corners"
+     },
+     {
+      "cod": "-4.5",
+      "p": 0.614,
+      "tipo": "tarjetas",
+      "txt": "Menos de 4,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.15,
+    "p": 0.466,
+    "patas": [
+     {
+      "cod": "+2.5",
+      "p": 0.746,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.731,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "+8.5",
+      "p": 0.715,
+      "tipo": "corners",
+      "txt": "Más de 8,5 corners"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.54,
+    "p": 0.651,
+    "patas": [
+     {
+      "cod": "+2.5",
+      "p": 0.746,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.731,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     }
+    ]
+   }
+  },
   "f": "2026-12-13T19:00:00+00:00",
+  "h": 8,
   "l": "Crystal Palace",
   "marcador": [
    2,
@@ -48,7 +346,59 @@
   "v": "Manchester United"
  },
  "145": {
+  "a": 4,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.99,
+    "p": 0.25,
+    "patas": [
+     {
+      "cod": "X2",
+      "p": 0.726,
+      "tipo": "res",
+      "txt": "Brentford gana o empata"
+     },
+     {
+      "cod": "-3.5",
+      "p": 0.726,
+      "tipo": "goles",
+      "txt": "Menos de 3,5 goles"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.703,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "-4.5",
+      "p": 0.68,
+      "tipo": "tarjetas",
+      "txt": "Menos de 4,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.21,
+    "p": 0.452,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.733,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+8.5",
+      "p": 0.617,
+      "tipo": "corners",
+      "txt": "Más de 8,5 corners"
+     }
+    ]
+   }
+  },
   "f": "2026-12-12T15:00:00+00:00",
+  "h": 10,
   "l": "Fulham",
   "marcador": [
    1,
@@ -60,7 +410,77 @@
   "v": "Brentford"
  },
  "146": {
+  "a": 19,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.86,
+    "p": 0.259,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.682,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "-2.5",
+      "p": 0.67,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "NOBTTS",
+      "p": 0.59,
+      "tipo": "btts",
+      "txt": "No marcan los dos"
+     },
+     {
+      "cod": "-4.5",
+      "p": 0.664,
+      "tipo": "tarjetas",
+      "txt": "Menos de 4,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 1.89,
+    "p": 0.528,
+    "patas": [
+     {
+      "cod": "-2.5",
+      "p": 0.67,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "NOBTTS",
+      "p": 0.59,
+      "tipo": "btts",
+      "txt": "No marcan los dos"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.49,
+    "p": 0.673,
+    "patas": [
+     {
+      "cod": "-3.5",
+      "p": 0.852,
+      "tipo": "goles",
+      "txt": "Menos de 3,5 goles"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.789,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
+     }
+    ]
+   }
+  },
   "f": "2026-12-14T20:00:00+00:00",
+  "h": 11,
   "l": "Hull City",
   "marcador": [
    1,
@@ -72,7 +492,89 @@
   "v": "Tottenham"
  },
  "147": {
+  "a": 17,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.69,
+    "p": 0.271,
+    "patas": [
+     {
+      "cod": "X2",
+      "p": 0.626,
+      "tipo": "res",
+      "txt": "Newcastle gana o empata"
+     },
+     {
+      "cod": "+1.5",
+      "p": 0.776,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.575,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.805,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.878,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.16,
+    "p": 0.463,
+    "patas": [
+     {
+      "cod": "+1.5",
+      "p": 0.776,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.575,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.805,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.47,
+    "p": 0.681,
+    "patas": [
+     {
+      "cod": "+1.5",
+      "p": 0.776,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.878,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   }
+  },
   "f": "2026-12-12T15:00:00+00:00",
+  "h": 12,
   "l": "Ipswich Town",
   "marcador": [
    1,
@@ -84,7 +586,53 @@
   "v": "Newcastle"
  },
  "148": {
+  "a": 13,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.95,
+    "p": 0.253,
+    "patas": [
+     {
+      "cod": "X2",
+      "p": 0.642,
+      "tipo": "res",
+      "txt": "Leeds United gana o empata"
+     },
+     {
+      "cod": "-2.5",
+      "p": 0.603,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "-4.5",
+      "p": 0.598,
+      "tipo": "tarjetas",
+      "txt": "Menos de 4,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.21,
+    "p": 0.452,
+    "patas": [
+     {
+      "cod": "-3.5",
+      "p": 0.805,
+      "tipo": "goles",
+      "txt": "Menos de 3,5 goles"
+     },
+     {
+      "cod": "+8.5",
+      "p": 0.562,
+      "tipo": "corners",
+      "txt": "Más de 8,5 corners"
+     }
+    ]
+   }
+  },
   "f": "2026-12-12T15:00:00+00:00",
+  "h": 14,
   "l": "Liverpool",
   "marcador": [
    1,
@@ -96,7 +644,83 @@
   "v": "Leeds United"
  },
  "149": {
+  "a": 6,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.77,
+    "p": 0.265,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.793,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.643,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.602,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "+7.5",
+      "p": 0.761,
+      "tipo": "corners",
+      "txt": "Más de 7,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.799,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 1.97,
+    "p": 0.508,
+    "patas": [
+     {
+      "cod": "+2.5",
+      "p": 0.643,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.602,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.52,
+    "p": 0.657,
+    "patas": [
+     {
+      "cod": "1X",
+      "p": 0.822,
+      "tipo": "res",
+      "txt": "Manchester City gana o empata"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.799,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   }
+  },
   "f": "2026-12-12T17:30:00+00:00",
+  "h": 15,
   "l": "Manchester City",
   "marcador": [
    2,
@@ -108,7 +732,77 @@
   "v": "Chelsea"
  },
  "150": {
+  "a": 18,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.89,
+    "p": 0.257,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.693,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "-2.5",
+      "p": 0.635,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "NOBTTS",
+      "p": 0.561,
+      "tipo": "btts",
+      "txt": "No marcan los dos"
+     },
+     {
+      "cod": "-9.5",
+      "p": 0.691,
+      "tipo": "corners",
+      "txt": "Menos de 9,5 corners"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.02,
+    "p": 0.495,
+    "patas": [
+     {
+      "cod": "-2.5",
+      "p": 0.635,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "NOBTTS",
+      "p": 0.561,
+      "tipo": "btts",
+      "txt": "No marcan los dos"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.51,
+    "p": 0.662,
+    "patas": [
+     {
+      "cod": "-11.5",
+      "p": 0.853,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.776,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
+     }
+    ]
+   }
+  },
   "f": "2026-12-13T14:00:00+00:00",
+  "h": 20,
   "l": "Sunderland",
   "marcador": [
    1,
