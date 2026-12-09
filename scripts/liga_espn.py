@@ -226,16 +226,19 @@ def compact(ev, fases):
 
 
 def fetch_events(slug, start, end):
+    """ESPN no acepta rangos de fechas: se pide mes por mes (dates=AAAAMM)."""
     evs = []
-    d = start
-    while d <= end:
-        e = min(d + dt.timedelta(days=27), end)
-        url = ESPN.format(slug) + f"scoreboard?dates={d:%Y%m%d}-{e:%Y%m%d}&limit=1000"
-        j = getj(url, f"sb_{slug}_{d:%Y%m%d}.json")
+    y, m = start.year, start.month
+    while (y, m) <= (end.year, end.month):
+        url = ESPN.format(slug) + f"scoreboard?dates={y}{m:02d}&limit=500"
+        j = getj(url, f"sb_{slug}_{y}{m:02d}.json")
         if j is None:
             raise RuntimeError("ESPN no respondió")
-        evs += j.get("events") or []
-        d = e + dt.timedelta(days=1)
+        for ev in j.get("events") or []:
+            d = ptime(ev.get("date"))
+            if d and start <= d.date() <= end:
+                evs.append(ev)
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
     return evs
 
 
