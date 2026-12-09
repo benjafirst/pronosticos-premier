@@ -1,0 +1,52 @@
+name: Actualizar pronosticos
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # cada hora
+  workflow_dispatch:        # boton "Run workflow" para correrlo a mano
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Bajar datos y calcular pronosticos
+        run: python scripts/update.py
+
+      - name: Guardar historial
+        run: |
+          git config user.name "pronosticos-bot"
+          git config user.email "pronosticos-bot@users.noreply.github.com"
+          git add data.json history.json
+          git diff --staged --quiet || (git commit -m "Actualizar pronosticos" && git push)
+
+      - name: Preparar pagina
+        run: |
+          mkdir -p _site
+          cp index.html data.json _site/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
