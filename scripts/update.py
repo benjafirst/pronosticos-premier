@@ -210,6 +210,90 @@ def market_probs(row):
     return None
 
 
+def fmt(L):
+    return str(L).replace(".", ",")
+
+
+TIERS = [("segura", 0.65, 3), ("media", 0.45, 4), ("arriesgada", 0.25, 5)]
+
+
+def build_combos(grid, hname, aname, corners_tot, cards_tot):
+    """Combinadas de un partido. Las patas de goles y resultado se calculan juntas con la
+    grilla de marcadores (están relacionadas); corners y tarjetas se suman como independientes."""
+    res_o = [("1", f"Gana {hname}", lambda x, y: x > y), ("X", "Empate", lambda x, y: x == y),
+             ("2", f"Gana {aname}", lambda x, y: x < y), ("1X", f"{hname} gana o empata", lambda x, y: x >= y),
+             ("X2", f"{aname} gana o empata", lambda x, y: x <= y), ("12", "No hay empate", lambda x, y: x != y)]
+    gol_o = [(f"+{L}", f"Más de {fmt(L)} goles", (lambda L: lambda x, y: x + y > L)(L)) for L in (1.5, 2.5, 3.5)] + \
+            [(f"-{L}", f"Menos de {fmt(L)} goles", (lambda L: lambda x, y: x + y < L)(L)) for L in (1.5, 2.5, 3.5)]
+    bt_o = [("BTTS", "Ambos marcan", lambda x, y: x > 0 and y > 0), ("NOBTTS", "No marcan los dos", lambda x, y: x == 0 or y == 0)]
+
+    def single(fn):
+        return sum(p for x, y, p in grid if fn(x, y))
+
+    legs_g = []  # (tipo, cod, texto, prob individual, función)
+    for t, opts in (("res", res_o), ("goles", gol_o), ("btts", bt_o)):
+        for cod, txt, fn in opts:
+            legs_g.append((t, cod, txt, single(fn), fn))
+    side = {"corners": [], "tarjetas": []}
+    if corners_tot:
+        for L in (7.5, 8.5, 9.5, 10.5, 11.5):
+            po = nb_over(corners_tot, 1.3, L)
+            side["corners"] += [("corners", f"+{L}", f"Más de {fmt(L)} corners", po), ("corners", f"-{L}", f"Menos de {fmt(L)} corners", 1 - po)]
+    if cards_tot:
+        for L in (2.5, 3.5, 4.5, 5.5):
+            po = nb_over(cards_tot, 1.4, L)
+            side["tarjetas"] += [("tarjetas", f"+{L}", f"Más de {fmt(L)} tarjetas", po), ("tarjetas", f"-{L}", f"Menos de {fmt(L)} tarjetas", 1 - po)]
+
+    ok = lambda p: 0.55 <= p <= 0.95  # sin patas casi seguras (no aportan) ni flojas
+    gsets = {"res": [None] + [l for l in legs_g if l[0] == "res" and ok(l[3])],
+             "goles": [None] + [l for l in legs_g if l[0] == "goles" and ok(l[3])],
+             "btts": [None] + [l for l in legs_g if l[0] == "btts" and ok(l[3])]}
+    cs = [None] + [l for l in side["corners"] if ok(l[3])]
+    ks = [None] + [l for l in side["tarjetas"] if ok(l[3])]
+    cands = []
+    for r in gsets["res"]:
+        for g in gsets["goles"]:
+            for b in gsets["btts"]:
+                fs = [l[4] for l in (r, g, b) if l]
+                pg = sum(p for x, y, p in grid if all(fn(x, y) for fn in fs)) if fs else 1.0
+                if pg < 0.3:
+                    continue
+                for c in cs:
+                    for k in ks:
+                        legs = [l for l in (r, g, b, c, k) if l]
+                        if len(legs) < 2:
+                            continue
+                        p = pg * (c[3] if c else 1) * (k[3] if k else 1)
+                        cands.append((p, legs))
+    out = {}
+    for name, thr, mx in TIERS:
+        best = None
+        for p, legs in cands:
+            if p < thr or len(legs) > mx:
+                continue
+            score = sum(-math.log(l[3]) for l in legs)
+            if not best or score > best[0] + 1e-9 or (abs(score - best[0]) < 1e-9 and p > best[1]):
+                best = (score, p, legs)
+        if best:
+            out[name] = dict(p=round(best[1], 3), cuota=round(1 / best[1], 2),
+                             patas=[dict(tipo=l[0], cod=l[1], txt=l[2], p=round(l[3], 3)) for l in best[2]])
+    singles = [l[:4] for l in legs_g] + side["corners"] + side["tarjetas"]
+    return out, singles
+
+
+def leg_hit(leg, hg, ag, corners=None, cards=None):
+    t, c = leg["tipo"], leg["cod"]
+    if t == "res":
+        return {"1": hg > ag, "X": hg == ag, "2": hg < ag, "1X": hg >= ag, "X2": hg <= ag, "12": hg != ag}[c]
+    if t == "btts":
+        return (hg > 0 and ag > 0) == (c == "BTTS")
+    val = {"goles": hg + ag, "corners": corners, "tarjetas": cards}[t]
+    if val is None:
+        return None
+    L = float(c[1:])
+    return val > L if c[0] == "+" else val < L
+
+
 def main():
     NOW = now_utc()
     boot = json.loads(get(FPL_BOOT, "bootstrap.json"))
@@ -657,6 +741,9 @@ def main():
         if fo:
             extra["faltas"] = dict(l=round(fo[0], 1), v=round(fo[1], 1))
 
+        combos, singles = build_combos(grid, name[h], name[a], extra.get("corners", {}).get("total"),
+                                       extra.get("tarjetas", {}).get("total"))
+
         kh, ka = keeper(h, f), keeper(a, f)
         if st:
             if kh: kh["esperadas"] = round(max(st[1] - la * 0.9, 0), 1)
@@ -684,7 +771,7 @@ def main():
         def tinfo(t):
             s = tab[t]
             pj = max(s["pj"], 1)
-            return dict(n=name[t], forma="".join(s["forma"][-5:]), loc=s["loc"], vis=s["vis"],
+            return dict(n=name[t], c=teams[t].get("short_name", name[t][:3].upper()), forma="".join(s["forma"][-5:]), loc=s["loc"], vis=s["vis"],
                         ultimo=last.get(t), descanso=rest_days(t, f["_k"]),
                         gf_pp=round(s["gf"] / pj, 2), gc_pp=round(s["gc"] / pj, 2),
                         xg_pp=round(xg_for[t] / pj, 2) if xg_ok else None,
@@ -698,7 +785,8 @@ def main():
                    over=round(over, 3), btts=round(btts, 3), xg=[round(lh, 2), round(la, 2)],
                    marcadores=[[x, y, round(p, 3)] for x, y, p in top], confianza=conf, cautela=round(s, 2),
                    claves=claves, bajas_l=outh, bajas_v=outa, ultima_hora=ultima,
-                   noticias=team_news(h) + team_news(a),
+                   noticias=team_news(h) + team_news(a), combinadas=combos,
+                   _singles=singles,
                    completo=dict(primer_tiempo=primer, arqueros=[kh, ka],
                                  jugadores_l=shooters(h, f, lh, sh[0] if sh else None, st[0] if st else None),
                                  jugadores_v=shooters(a, f, la, sh[1] if sh else None, st[1] if st else None),
@@ -708,17 +796,77 @@ def main():
                    score=[f.get("team_h_score"), f.get("team_a_score")])
         # El pronóstico se congela al empezar el partido (así medimos los aciertos de verdad)
         if estado == "pendiente":
-            hist[fid] = dict(f=rec["f"], l=name[h], v=name[a], pH=rec["pH"], pD=rec["pD"], pA=rec["pA"],
-                             marcador=list(top[0][:2]))
+            hist[fid] = dict(f=rec["f"], l=name[h], v=name[a], h=h, a=a, pH=rec["pH"], pD=rec["pD"], pA=rec["pA"],
+                             marcador=list(top[0][:2]), comb=combos)
         elif fid in hist:
             rec.update(pH=hist[fid]["pH"], pD=hist[fid]["pD"], pA=hist[fid]["pA"])
+            if hist[fid].get("comb"):
+                rec["combinadas"] = hist[fid]["comb"]
         out.append(rec)
+
+    # ---------- Combinada del día (una pata por partido, entre partidos del mismo día en Chile) ----------
+    try:
+        from zoneinfo import ZoneInfo
+        TZ = ZoneInfo("America/Santiago")
+    except Exception:
+        TZ = dt.timezone(dt.timedelta(hours=-3))
+    dias = {}
+    for rec in out:
+        if rec["estado"] != "pendiente":
+            continue
+        cand = [l for l in rec["_singles"] if 0.70 <= l[3] <= 0.90]
+        if not cand:
+            continue
+        b = max(cand, key=lambda l: l[3])
+        k = ptime(rec["f"]).astimezone(TZ).date().isoformat()
+        dias.setdefault(k, []).append(dict(partido=f'{rec["l"]["n"]} - {rec["v"]["n"]}', id=rec["id"],
+                                           tipo=b[0], cod=b[1], txt=b[2], p=round(b[3], 3)))
+    del_dia = {}
+    for k, legs in dias.items():
+        legs.sort(key=lambda l: -l["p"])
+        day = {}
+        for nm, thr, mx in (("segura", 0.60, 3), ("arriesgada", 0.30, 5)):
+            sel, p = [], 1.0
+            for l in legs:
+                if len(sel) >= mx or p * l["p"] < thr:
+                    break
+                sel.append(l); p *= l["p"]
+            if len(sel) >= 2:
+                day[nm] = dict(p=round(p, 3), cuota=round(1 / p, 2), patas=sel)
+        if "arriesgada" in day and "segura" in day and len(day["arriesgada"]["patas"]) == len(day["segura"]["patas"]):
+            day.pop("arriesgada")
+        if day:
+            del_dia[k] = day
+    for rec in out:
+        rec.pop("_singles", None)
 
     # ---------- Resultados de pronósticos anteriores ----------
     for f in done:
         fid = str(f["id"])
         if fid in hist:
             hist[fid]["res"] = [f["team_h_score"], f["team_a_score"]]
+    def fd_actual(v):
+        for r in fd_cur:
+            if team_id(r.get("HomeTeam")) == v.get("h") and team_id(r.get("AwayTeam")) == v.get("a"):
+                d = fd_date(r)
+                if d and abs((d - ptime(v["f"]).date()).days) <= 2:
+                    c = [num(r.get(x)) for x in ("HC", "AC")]
+                    k = [num(r.get(x)) for x in ("HY", "AY", "HR", "AR")]
+                    return (sum(c) if None not in c else None), (sum(k) if None not in k else None)
+        return None, None
+
+    comb_stats = {t[0]: [0, 0] for t in TIERS}
+    for v in hist.values():
+        if not v.get("res") or not v.get("comb"):
+            continue
+        cor, car = fd_actual(v)
+        for tier, cb in v["comb"].items():
+            hits_ = [leg_hit(l, v["res"][0], v["res"][1], cor, car) for l in cb["patas"]]
+            if None in hits_:
+                continue  # todavía no están los corners o tarjetas oficiales
+            cb["ok"] = all(hits_)
+            comb_stats.setdefault(tier, [0, 0])
+            comb_stats[tier][0] += cb["ok"]; comb_stats[tier][1] += 1
     graded = [v for v in hist.values() if v.get("res")]
     hits = brier = exact = 0
     for v in graded:
@@ -729,7 +877,7 @@ def main():
         exact += list(v.get("marcador", [])) == [hg, ag]
         brier += sum((p - (i == o)) ** 2 for i, p in enumerate(ps))
     graded.sort(key=lambda v: v["f"], reverse=True)
-    rend = dict(n=len(graded), aciertos=hits, exactos=exact,
+    rend = dict(n=len(graded), aciertos=hits, exactos=exact, combinadas={k: dict(ok=a, n=b) for k, (a, b) in comb_stats.items()},
                 brier=round(brier / len(graded), 3) if graded else None, ultimos=graded[:12])
 
     standings = sorted(teams, key=lambda t: (-(3 * tab[t]["g"] + tab[t]["e"]), -(tab[t]["gf"] - tab[t]["gc"]), -tab[t]["gf"]))
@@ -738,7 +886,7 @@ def main():
         tabla=[dict(n=name[t], pj=tab[t]["pj"], g=tab[t]["g"], e=tab[t]["e"], p=tab[t]["p"], gf=tab[t]["gf"],
                     gc=tab[t]["gc"], pts=3 * tab[t]["g"] + tab[t]["e"], forma="".join(tab[t]["forma"][-5:]))
                for t in standings],
-        partidos=out, rendimiento=rend, prueba=bt,
+        partidos=out, rendimiento=rend, prueba=bt, combinada_dia=del_dia,
         liga=dict(prom_local=round(avg_h, 2), prom_visita=round(avg_a, 2), base=[round(b, 3) for b in base],
                   partidos_fd=len(fd_cur), primer_tiempo=round(first_half_share, 3)),
     )
