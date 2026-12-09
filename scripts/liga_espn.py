@@ -25,6 +25,7 @@ import os
 import re
 import sys
 import unicodedata
+import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -247,14 +248,30 @@ def summary(slug, eid):
 
 
 # ------------------------------------------------------------------ ClubElo
-def load_elo(date):
-    try:
-        txt = U.get(ELO.format(date.isoformat()), "elo.csv")
-        rows = list(csv.DictReader(io.StringIO(txt)))
-        return {r["Club"]: float(r["Elo"]) for r in rows if r.get("Club") and r.get("Elo")}
-    except Exception as e:
-        print("ClubElo no disponible:", e)
-        return {}
+def load_elo(date, cache):
+    """ClubElo una vez al día; si no responde rápido se usa el último guardado (hasta 10 días)."""
+    old = cache.get("elo") or {}
+    if old.get("fecha") == date.isoformat() and old.get("v"):
+        return old["v"]
+    for url in (ELO.format(date.isoformat()), ELO.replace("http://", "https://").format(date.isoformat())):
+        try:
+            if U.MOCK:
+                txt = U.get(url, "elo.csv")
+            else:
+                req = urllib.request.Request(url, headers=U.UA)
+                with urllib.request.urlopen(req, timeout=12) as r:
+                    txt = r.read().decode("utf-8-sig", errors="replace")
+            rows = list(csv.DictReader(io.StringIO(txt)))
+            v = {r["Club"]: float(r["Elo"]) for r in rows if r.get("Club") and r.get("Elo")}
+            if v:
+                cache["elo"] = dict(fecha=date.isoformat(), v=v)
+                return v
+        except Exception as e:
+            print("ClubElo no disponible:", url, e, flush=True)
+    if old.get("v") and (date - dt.date.fromisoformat(old["fecha"])).days <= 10:
+        print("usando ClubElo guardado del", old["fecha"])
+        return old["v"]
+    return {}
 
 
 def match_elo(team, elo):
@@ -375,7 +392,7 @@ def run(L, NOW):
     att, de = U.fit_ratings(rows_until(NOW + dt.timedelta(days=1)), teams, one, one, m_avg, 40) if teams else ({}, {})
 
     # ---------- ClubElo ----------
-    elo = load_elo((NOW - dt.timedelta(days=1)).date()) if L.get("elo") else {}
+    elo = load_elo((NOW - dt.timedelta(days=1)).date(), cache) if L.get("elo") else {}
     elo_of = {}
     for t in teams:
         k = match_elo(T[t], elo)
@@ -534,7 +551,8 @@ def run(L, NOW):
         s = SHRINK_MIN + 0.12 * unc
         model = [(1 - s) * p + s * b for p, b in zip((mH, mD, mA), base)]
         mk = e.get("mercado")
-        final = [MARKET_WEIGHT * m + (1 - MARKET_WEIGHT) * x for m, x in zip(mk, model)] if mk else model
+        mw = MARKET_WEIGHT if elo_txt else 0.7  # sin ClubElo el modelo sabe menos: pesa más el mercado
+        final = [mw * m + (1 - mw) * x for m, x in zip(mk, model)] if mk else model
         pH, pD, pA = final
         mx = max(final)
         gap = abs(model[final.index(mx)] - mk[final.index(mx)]) if mk else 0
@@ -696,7 +714,7 @@ def run(L, NOW):
         metodo=[
             "<b>Fuerza de cada equipo.</b> Se mezcla su nivel en todas sus competiciones (ClubElo, que permite comparar clubes de ligas distintas) con lo que ha hecho en esta competición, ajustado por la fuerza de cada rival.",
             "<b>Momento.</b> Últimos 5 partidos en todas las competiciones, incluida su liga, y días de descanso (si jugó hace menos de 3 días baja un poco).",
-            "<b>Mercado.</b> Cuando hay cuotas publicadas, el resultado mezcla mitad modelo y mitad mercado (sin el margen de las casas). La línea de goles del mercado también ajusta cuántos goles se esperan.",
+            "<b>Mercado.</b> Cuando hay cuotas publicadas, el resultado mezcla mitad modelo y mitad mercado (70% mercado si ClubElo no respondió), sin el margen de las casas. La línea de goles del mercado también ajusta cuántos goles se esperan.",
             "<b>Corners, remates y tarjetas.</b> Lo que hace cada equipo y lo que le hacen sus rivales en esta competición. Con pocos partidos jugados, se acercan al promedio.",
             "<b>Combinadas.</b> Igual que en la Premier: se prueban miles de combinaciones por partido y se elige la que tiene más patas manteniendo la probabilidad sobre el mínimo de cada nivel.",
             "<b>Cautela.</b> Todo se mezcla con los promedios de la competición. Los lesionados se muestran cuando ESPN los publica, pero no se descuentan como en la Premier porque no hay datos de minutos por jugador.",
