@@ -29,23 +29,28 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Bajar datos y calcular pronosticos
+      - name: Premier League
+        continue-on-error: true
         run: python scripts/update.py
+
+      - name: Champions y otras competiciones (scripts/liga_espn.py)
+        continue-on-error: true
+        run: python scripts/liga_espn.py
 
       - name: Guardar historial
         continue-on-error: true
         run: |
           git config user.name "pronosticos-bot"
           git config user.email "pronosticos-bot@users.noreply.github.com"
-          git add data.json history.json
+          for f in data*.json history*.json cache_*.json competiciones.json; do [ -e "$f" ] && git add "$f"; done
           git diff --staged --quiet || git commit -m "Actualizar pronosticos"
-          git pull --rebase -X theirs origin main || (git rebase --abort; git reset --hard origin/main; git checkout HEAD@{1} -- data.json history.json; git commit -am "Actualizar pronosticos")
+          git pull --rebase -X theirs origin main || (git rebase --abort; git reset --hard origin/main; git checkout HEAD@{1} -- $(ls data*.json history*.json cache_*.json competiciones.json 2>/dev/null); git commit -am "Actualizar pronosticos")
           git push
 
       - name: Preparar pagina
         run: |
           mkdir -p _site
-          cp index.html data.json _site/
+          cp index.html data*.json competiciones.json _site/ 2>/dev/null || cp index.html data.json _site/
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
