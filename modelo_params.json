@@ -1,6 +1,6 @@
 {
- "version": "fecefad3c76c",
- "entrenado": "2026-12-09T02:19:27.747571+00:00",
+ "version": "58c4ea59843f",
+ "entrenado": "2026-12-09T02:23:25.808295+00:00",
  "partidos": 1280,
  "evaluados": 1180,
  "prueba_n": 354,
@@ -10,6 +10,8 @@
  "goal_scale": 0.96,
  "shrink_min": 0.0,
  "market_weight": 0.8,
+ "draw_factor": 1.0,
+ "temp": 1.0,
  "corners": {
   "escala": 1.0,
   "dispersion": 1.15,
@@ -22,9 +24,9 @@
  },
  "metricas": {
   "antes": {
-   "logloss": 1.0476,
-   "brier": 0.6309,
-   "aciertos": 0.458
+   "logloss": 1.0453,
+   "brier": 0.6307,
+   "aciertos": 0.466
   },
   "ahora": {
    "logloss": 1.0453,
@@ -79,5 +81,5 @@
    "paso": 0.604
   }
  ],
- "segundos": 19
+ "segundos": 31
 }
