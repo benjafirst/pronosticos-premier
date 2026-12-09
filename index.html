@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pronósticos Premier League</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f2,#0b1411);--card:light-dark(#fff,#13201b);--ink:light-dark(#10201a,#e9efe9);--mut:light-dark(#5d6b65,#9db0a7);--line:light-dark(#dfe6e1,#22342c);--pitch:#0e3b2c;--home:light-dark(#127a55,#2fbf86);--draw:light-dark(#a7b0ab,#5d6d66);--away:light-dark(#d9482f,#ff7a5c);--warn:light-dark(#fff3e0,#2b1f12);--warnb:light-dark(#e08a1e,#f0a54a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.05}
+.wrap{max-width:920px;margin:0 auto;padding:0 max(4vw,16px)}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.top{background:var(--pitch);color:#eef5ef;padding:28px 0 0;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 60px,transparent 60px 120px)}
+.top h1{font-size:clamp(34px,6vw,50px);margin:0}
+.top p{margin:6px 0 0;color:#b9d2c5;font-size:15px}
+.perf{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font-size:15px;color:#dbe9e1}
+.perf b{font:700 22px "Barlow Condensed",sans-serif;color:#fff;margin-right:4px}
+.tabs{display:flex;gap:8px;padding:18px 0 14px;overflow-x:auto}
+.tab{flex:none;border:1px solid rgba(255,255,255,.25);background:transparent;color:#eef5ef;border-radius:999px;padding:0 16px;min-height:44px;font:600 15px Barlow,sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:#eef5ef;color:var(--pitch)}
+.tab:focus-visible{outline:3px solid #ffd66b;outline-offset:2px}
+.tab small{font-weight:500;opacity:.75;margin-left:6px}
+main{padding:22px 0 10px}
+.day h2{font-size:28px;margin:0 0 14px}
+.m{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px}
+.tn{font:700 23px/1.1 "Barlow Condensed",sans-serif}
+.tn.r{text-align:right}
+.tn span{display:block;font:500 13px Barlow,sans-serif;color:var(--mut)}
+.mid{text-align:center;font:600 15px Barlow,sans-serif;color:var(--mut);white-space:nowrap}
+.mid .sc{display:block;font:700 30px "Barlow Condensed",sans-serif;color:var(--ink)}
+.bar{display:flex;height:42px;border-radius:9px;overflow:hidden;margin:14px 0 6px}
+.bar div{display:flex;align-items:center;justify-content:center;color:#fff;font:700 18px "Barlow Condensed",sans-serif;white-space:nowrap}
+.bh{background:var(--home)}.bd{background:var(--draw)}.ba{background:var(--away)}
+.leg{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut)}
+.leg span:nth-child(2){text-align:center}.leg span:last-child{text-align:right}
+.conf{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;border-radius:6px;padding:2px 8px;border:1px solid var(--line)}
+.conf.alta{border-color:var(--home);color:var(--home)}.conf.baja{border-color:var(--away);color:var(--away)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.chip{border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:14px;white-space:nowrap}
+.chip b{font:700 18px "Barlow Condensed",sans-serif;margin-left:4px}
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:14px}
+.how div{border-top:1px solid var(--line);padding-top:8px;font-size:14px}
+.how h3{font-size:18px;margin:0 0 4px}
+.how p{margin:2px 0;color:var(--mut)}
+.f{display:inline-flex;gap:2px;vertical-align:middle}.f i{width:17px;height:17px;border-radius:3px;font:700 11px/17px Barlow,sans-serif;color:#fff;text-align:center;font-style:normal}
+.fW{background:var(--home)}.fD{background:var(--draw)}.fL{background:var(--away)}
+.keys{margin:12px 0 0;padding-left:18px;font-size:15px}
+.keys li{margin:3px 0}
+.hot{background:var(--warn);border-left:4px solid var(--warnb);border-radius:8px;padding:10px 12px;margin-top:12px;font-size:15px}
+.hot b{display:block;margin-bottom:2px}
+.hot ul{margin:0;padding-left:18px}
+details.ab{margin-top:10px;font-size:14px}
+details.ab summary{cursor:pointer;color:var(--mut);min-height:36px;display:flex;align-items:center}
+.abl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:6px}
+.abl h4{margin:0 0 4px;font-size:14px}
+.abl ul{margin:0;padding-left:16px;color:var(--mut)}
+.abl li{margin-bottom:4px}
+.news{margin:8px 0 0;padding-left:18px;font-size:14px}
+.none{color:var(--mut);padding:24px 0}
+@media(max-width:600px){.tn{font-size:20px}.abl,.how{grid-template-columns:1fr}}
+.info{padding:10px 0 40px}
+.info h2{font-size:28px;margin:18px 0 10px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:nth-child(2),td:nth-child(2){text-align:left}
+th{color:var(--mut);font-weight:600;font-size:13px}
+.info details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:14px}
+.info summary{cursor:pointer;font-weight:600;min-height:28px}
+.small{font-size:13px;color:var(--mut)}
+.ok{color:var(--home);font-weight:700}.no{color:var(--away);font-weight:700}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Pronósticos Premier League</h1>
+    <p id="stamp">Cargando datos…</p>
+    <div class="perf" id="perf"></div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Días con partidos"></div>
+  </div>
+</header>
+<main class="wrap" id="main" aria-live="polite"></main>
+<section class="wrap info">
+  <h2>Tabla</h2>
+  <div class="scroll"><table id="tabla"><thead><tr><th>#</th><th>Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>DG</th><th>Pts</th><th>Forma</th></tr></thead><tbody></tbody></table></div>
+  <div id="hist"></div>
+  <details>
+    <summary>Cómo se calcula el pronóstico</summary>
+    <p><b>Fuerza de cada equipo.</b> Se mide cuántos goles hace y recibe, comparado con lo que se esperaría contra cada rival (no es lo mismo hacerle 2 goles al líder que al último). Los partidos recientes pesan más: uno de hace dos meses vale la mitad. Al inicio de la temporada se apoya también en la fuerza de base de cada club.</p>
+    <p><b>Momento.</b> Se compara lo que hizo en sus últimos 3 partidos contra lo que se esperaba (hasta ±5%), y se descuenta si jugó hace menos de 3 días en liga.</p>
+    <p><b>Bajas.</b> Lesionados, suspendidos y dudas del día (con su % de probabilidad de jugar). Un jugador pesa según cuánto aporta en goles y asistencias esperadas y cuántos minutos juega; un titular de la defensa o el arquero sube los goles que recibe su equipo.</p>
+    <p><b>Resultado.</b> Con los goles esperados de cada lado, un modelo de Poisson calcula cada marcador posible. Después se aplica <b>cautela</b>: el resultado se mezcla con los porcentajes normales de la liga (18–30%, más cuando hay dudas o pocas fechas jugadas), para no prometer certezas que el fútbol no da.</p>
+    <p><b>Confianza.</b> Alta: un resultado pasa del 60% y hay pocas dudas. Media: pasa del 45%. Baja: partido parejo o con mucha incertidumbre.</p>
+    <p class="small">El pronóstico se congela cuando empieza el partido y después se compara con el resultado real; así ves arriba qué tan certero viene siendo. Se actualiza cada hora con datos del Fantasy oficial de la Premier League y noticias de BBC Sport. No incluye alineaciones confirmadas ni partidos de copas. Es un análisis, no una apuesta segura.</p>
+  </details>
+</section>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const dk=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const pct=x=>Math.round(x*100);
+const ago=h=>h==null?'':h<1?'hace menos de 1 h':h<24?`hace ${h} h`:`hace ${Math.round(h/24)} día(s)`;
+const fm=s=>`<span class="f">${[...(s||'')].map(r=>`<i class="f${esc(r)}">${r==='W'?'G':r==='D'?'E':'P'}</i>`).join('')}</span>`;
+let D=null,days=[],sel=null;
+
+function label(k){const t=dk(new Date()),tm=new Date();tm.setDate(tm.getDate()+1);
+  const f=new Date(k+'T12:00:00').toLocaleDateString('es-CL',{weekday:'short',day:'numeric',month:'short'});
+  return k===t?['Hoy',f]:k===dk(tm)?['Mañana',f]:[f.charAt(0).toUpperCase()+f.slice(1),''];}
+
+function tabs(){
+  $('#tabs').innerHTML=days.map(k=>{const[a,b]=label(k);return`<button class="tab" role="tab" id="t${k}" aria-selected="${k===sel}" data-k="${k}">${esc(a)}${b?`<small>${esc(b)}</small>`:''}</button>`}).join('');
+}
+
+function team(t,local){
+  const u=t.ultimo;let last='Sin partidos previos';
+  if(u){const res=u.r==='W'?'Ganó':u.r==='D'?'Empató':'Perdió';
+    const d=Math.max(0,Math.round((Date.now()-new Date(u.fecha))/864e5));
+    last=`${res} ${u.gf}-${u.gc} ${u.local?'de local':'de visita'} vs ${esc(u.rival)} (${d===0?'hoy':d===1?'ayer':'hace '+d+' días'})`;}
+  const rec=local?t.loc:t.vis;
+  return`<div><h3>${esc(t.n)}</h3><p>Último: ${last}</p><p>Forma: ${fm(t.forma)}</p><p>${local?'De local':'De visita'} esta temporada: ${rec[0]}G ${rec[1]}E ${rec[2]}P</p>${t.descanso!=null?`<p>Días de descanso: ${t.descanso}</p>`:''}</div>`;
+}
+
+function bajas(n,l){
+  if(!l.length)return`<div><h4>${esc(n)}</h4><ul><li>Sin bajas relevantes</li></ul></div>`;
+  return`<div><h4>${esc(n)}</h4><ul>${l.map(p=>`<li><b>${esc(p.n)}</b> · ${esc(p.pos)}${p.titular?' titular':''} · ${p.chance===0?'no juega':p.chance+'% de jugar'}${p.goles||p.asist?` · ${p.goles} G, ${p.asist} A`:''}${p.news?`<br>${esc(p.news)}${p.hace_h!=null?' · '+ago(p.hace_h):''}`:''}</li>`).join('')}</ul></div>`;
+}
+
+function card(m){
+  const h=m.l,a=m.v,hr=new Date(m.f).toLocaleTimeString('es-CL',{hour:'2-digit',minute:'2-digit'});
+  const w=[pct(m.pH),pct(m.pD),pct(m.pA)];
+  const seg=(c,v)=>`<div class="${c}" style="width:${v}%">${v>=12?v+'%':''}</div>`;
+  let mid=`${esc(hr)}<br>Fecha ${esc(m.fecha)}`;
+  if(m.estado!=='pendiente'&&m.score[0]!=null){
+    let tag='';
+    if(m.estado==='final'){const o=m.score[0]>m.score[1]?0:m.score[0]===m.score[1]?1:2,p=[m.pH,m.pD,m.pA];tag=p.indexOf(Math.max(...p))===o?'<span class="ok">Acertado</span>':'<span class="no">Fallado</span>';}
+    mid=`<span class="sc">${m.score[0]} - ${m.score[1]}</span>${m.estado==='final'?'Final · '+tag:'En juego'}`;
+  }
+  const hot=m.ultima_hora.length?`<div class="hot"><b>Última hora</b><ul>${m.ultima_hora.map(p=>`<li>${esc(p.equipo)}: ${esc(p.n)}, ${p.chance===0?'no jugaría':p.chance+'% de jugar'}. ${esc(p.news)} (${ago(p.hace_h)})</li>`).join('')}</ul></div>`:'';
+  const nw=m.noticias.length?`<details class="ab"><summary>Noticias recientes (${m.noticias.length})</summary><ul class="news">${m.noticias.map(n=>`<li>${n.url?`<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.titulo)}</a>`:esc(n.titulo)} <span class="small">${ago(n.hace_h)}</span></li>`).join('')}</ul></details>`:'';
+  return`<article class="m">
+    <div class="row"><div class="tn">${esc(h.n)}<span>Local</span></div><div class="mid">${mid}</div><div class="tn r">${esc(a.n)}<span>Visita</span></div></div>
+    <div class="bar" role="img" aria-label="Local ${w[0]}%, empate ${w[1]}%, visita ${w[2]}%">${seg('bh',w[0])}${seg('bd',w[1])}${seg('ba',w[2])}</div>
+    <div class="leg"><span>Gana ${esc(h.n)} ${w[0]}%</span><span>Empate ${w[1]}%</span><span>Gana ${esc(a.n)} ${w[2]}%</span></div>
+    <span class="conf ${esc(m.confianza)}">Confianza ${esc(m.confianza)}</span>
+    <div class="chips"><span class="chip">Marcadores más probables<b>${m.marcadores.map(s=>`${s[0]}-${s[1]}`).join(' · ')}</b></span><span class="chip">Goles esperados<b>${m.xg[0].toFixed(1)} – ${m.xg[1].toFixed(1)}</b></span><span class="chip">Más de 2,5 goles<b>${pct(m.over)}%</b></span><span class="chip">Ambos marcan<b>${pct(m.btts)}%</b></span></div>
+    ${hot}
+    ${m.claves.length?`<ul class="keys">${m.claves.map(k=>`<li>${esc(k)}</li>`).join('')}</ul>`:''}
+    <div class="how">${team(h,true)}${team(a,false)}</div>
+    <details class="ab"><summary>Lesionados, suspendidos y dudas</summary><div class="abl">${bajas(h.n,m.bajas_l)}${bajas(a.n,m.bajas_v)}</div></details>
+    ${nw}
+  </article>`;
+}
+
+function render(){
+  tabs();
+  const ms=D.partidos.filter(m=>dk(new Date(m.f))===sel);
+  if(!ms.length){$('#main').innerHTML='<p class="none">No hay partidos en los próximos días. La página se actualiza sola cada hora.</p>';return}
+  const head=sel===dk(new Date())?'Partidos de hoy':`Partidos del ${label(sel)[1]||label(sel)[0]}`;
+  $('#main').innerHTML=`<section class="day"><h2>${esc(head)}</h2>${ms.map(card).join('')}</section>`;
+}
+
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;sel=b.dataset.k;render()});
+
+fetch('data.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  D=d;
+  const up=new Date(d.actualizado);
+  $('#stamp').textContent='Actualizado el '+up.toLocaleDateString('es-CL',{weekday:'long',day:'numeric',month:'long'})+', '+up.toLocaleTimeString('es-CL',{hour:'2-digit',minute:'2-digit'})+' · horarios en tu hora local';
+  const r=d.rendimiento;
+  $('#perf').innerHTML=r.n?`<span><b>${pct(r.aciertos/r.n)}%</b>aciertos (${r.aciertos} de ${r.n})</span><span><b>${r.exactos}</b>marcadores exactos</span>`:'<span>El porcentaje de aciertos aparecerá cuando terminen los primeros partidos pronosticados.</span>';
+  $('#tabla tbody').innerHTML=d.tabla.map((t,i)=>{const dg=t.gf-t.gc;return`<tr><td>${i+1}</td><td>${esc(t.n)}</td><td>${t.pj}</td><td>${t.g}</td><td>${t.e}</td><td>${t.p}</td><td>${dg>0?'+':''}${dg}</td><td><b>${t.pts}</b></td><td>${fm(t.forma)}</td></tr>`}).join('');
+  if(r.ultimos.length)$('#hist').innerHTML=`<h2>Últimos pronósticos</h2><div class="scroll"><table><thead><tr><th>Fecha</th><th>Partido</th><th>Pronóstico</th><th>Resultado</th><th></th></tr></thead><tbody>${r.ultimos.map(v=>{const p=[v.pH,v.pD,v.pA],i=p.indexOf(Math.max(...p)),o=v.res[0]>v.res[1]?0:v.res[0]===v.res[1]?1:2;return`<tr><td>${new Date(v.f).toLocaleDateString('es-CL',{day:'numeric',month:'short'})}</td><td>${esc(v.l)} - ${esc(v.v)}</td><td>${['Local','Empate','Visita'][i]} ${pct(p[i])}%</td><td>${v.res[0]}-${v.res[1]}</td><td>${i===o?'<span class="ok">✓</span>':'<span class="no">✗</span>'}</td></tr>`}).join('')}</tbody></table></div>`;
+  const today=dk(new Date());
+  days=[...new Set(d.partidos.map(m=>dk(new Date(m.f))))].sort();
+  sel=days.includes(today)?today:days.find(k=>k>today)||days[days.length-1];
+  if(sel)render();else $('#main').innerHTML='<p class="none">No hay partidos en los próximos días.</p>';
+}).catch(()=>{$('#stamp').textContent='Todavía no hay datos. Si recién creaste la página, espera a que corra la primera actualización.'});
+}
+</script>
+</body>
+</html>
