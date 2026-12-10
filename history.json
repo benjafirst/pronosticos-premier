@@ -783,8 +783,8 @@
   "a": 18,
   "comb": {
    "arriesgada": {
-    "cuota": 3.98,
-    "p": 0.251,
+    "cuota": 4.0,
+    "p": 0.25,
     "patas": [
      {
       "cod": "12",
@@ -800,15 +800,21 @@
      },
      {
       "cod": "NOBTTS",
-      "p": 0.587,
+      "p": 0.588,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
      {
-      "cod": "-4.5",
-      "p": 0.647,
+      "cod": "-11.5",
+      "p": 0.887,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.726,
       "tipo": "tarjetas",
-      "txt": "Menos de 4,5 tarjetas"
+      "txt": "Más de 2,5 tarjetas"
      }
     ]
    },
@@ -824,7 +830,7 @@
      },
      {
       "cod": "NOBTTS",
-      "p": 0.587,
+      "p": 0.588,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
@@ -862,8 +868,8 @@
    1,
    1
   ],
-  "pA": 0.381,
-  "pD": 0.317,
+  "pA": 0.382,
+  "pD": 0.316,
   "pH": 0.303,
   "v": "Nottingham Forest"
  },
@@ -1551,18 +1557,18 @@
   "a": 8,
   "comb": {
    "arriesgada": {
-    "cuota": 3.98,
-    "p": 0.251,
+    "cuota": 4.0,
+    "p": 0.25,
     "patas": [
      {
       "cod": "1X",
-      "p": 0.722,
+      "p": 0.719,
       "tipo": "res",
       "txt": "Sunderland gana o empata"
      },
      {
       "cod": "+1.5",
-      "p": 0.77,
+      "p": 0.769,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
@@ -1592,7 +1598,7 @@
     "patas": [
      {
       "cod": "+1.5",
-      "p": 0.77,
+      "p": 0.769,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
@@ -1612,9 +1618,9 @@
    1,
    1
   ],
-  "pA": 0.278,
-  "pD": 0.261,
-  "pH": 0.461,
+  "pA": 0.281,
+  "pD": 0.262,
+  "pH": 0.457,
   "v": "Crystal Palace"
  }
 }
