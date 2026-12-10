@@ -1025,6 +1025,94 @@
   "pH": 0.618,
   "v": "Newcastle"
  },
+ "154": {
+  "a": 12,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.99,
+    "p": 0.251,
+    "patas": [
+     {
+      "cod": "1",
+      "p": 0.72,
+      "tipo": "res",
+      "txt": "Gana Brighton"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.622,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "+7.5",
+      "p": 0.637,
+      "tipo": "corners",
+      "txt": "Más de 7,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.769,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.16,
+    "p": 0.464,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.825,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.622,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.808,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.5,
+    "p": 0.666,
+    "patas": [
+     {
+      "cod": "1X",
+      "p": 0.895,
+      "tipo": "res",
+      "txt": "Brighton gana o empata"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.745,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
+     }
+    ]
+   }
+  },
+  "f": "2026-12-20T14:00:00+00:00",
+  "h": 5,
+  "l": "Brighton",
+  "marcador": [
+   2,
+   0
+  ],
+  "pA": 0.105,
+  "pD": 0.175,
+  "pH": 0.719,
+  "v": "Ipswich Town"
+ },
  "156": {
   "a": 10,
   "comb": {
@@ -1276,5 +1364,157 @@
   "pD": 0.253,
   "pH": 0.549,
   "v": "Hull City"
+ },
+ "159": {
+  "a": 9,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.93,
+    "p": 0.254,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.71,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+1.5",
+      "p": 0.671,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.741,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "-4.5",
+      "p": 0.702,
+      "tipo": "tarjetas",
+      "txt": "Menos de 4,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.14,
+    "p": 0.468,
+    "patas": [
+     {
+      "cod": "1X",
+      "p": 0.746,
+      "tipo": "res",
+      "txt": "Nottingham Forest gana o empata"
+     },
+     {
+      "cod": "-2.5",
+      "p": 0.602,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.5,
+    "p": 0.668,
+    "patas": [
+     {
+      "cod": "-3.5",
+      "p": 0.804,
+      "tipo": "goles",
+      "txt": "Menos de 3,5 goles"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.831,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
+     }
+    ]
+   }
+  },
+  "f": "2026-12-20T14:00:00+00:00",
+  "h": 18,
+  "l": "Nottingham Forest",
+  "marcador": [
+   1,
+   1
+  ],
+  "pA": 0.254,
+  "pD": 0.29,
+  "pH": 0.456,
+  "v": "Everton"
+ },
+ "160": {
+  "a": 8,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.98,
+    "p": 0.251,
+    "patas": [
+     {
+      "cod": "1X",
+      "p": 0.722,
+      "tipo": "res",
+      "txt": "Sunderland gana o empata"
+     },
+     {
+      "cod": "+1.5",
+      "p": 0.771,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.559,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.799,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.755,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 1.79,
+    "p": 0.559,
+    "patas": [
+     {
+      "cod": "+1.5",
+      "p": 0.771,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.559,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     }
+    ]
+   }
+  },
+  "f": "2026-12-20T14:00:00+00:00",
+  "h": 20,
+  "l": "Sunderland",
+  "marcador": [
+   1,
+   1
+  ],
+  "pA": 0.279,
+  "pD": 0.261,
+  "pH": 0.46,
+  "v": "Crystal Palace"
  }
 }
