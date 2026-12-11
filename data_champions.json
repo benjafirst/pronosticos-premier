@@ -4,7 +4,7 @@
   "nombre": "Champions League",
   "corto": "Champions"
  },
- "actualizado": "2026-12-10T23:38:00.939008+00:00",
+ "actualizado": "2026-12-11T01:56:56.896968+00:00",
  "tabla_titulo": "Tabla de la fase liga",
  "tabla": [
   {
@@ -405,522 +405,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "401915282",
-   "f": "2026-12-09T17:45:00+00:00",
-   "fecha": null,
-   "ronda": "Jornada 6",
-   "estado": "final",
-   "l": {
-    "n": "S Bratislava",
-    "c": "SLB",
-    "col": "#81c0ff",
-    "forma": "LLLLL",
-    "forma_todas": false,
-    "loc": [
-     0,
-     0,
-     3
-    ],
-    "vis": [
-     0,
-     0,
-     3
-    ],
-    "ultimo": null,
-    "descanso": 14,
-    "gf_pp": 0.17,
-    "gc_pp": 3.67,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "v": {
-    "n": "Shakhtar",
-    "c": "SHK",
-    "col": "#ff5900",
-    "forma": "WLLLW",
-    "forma_todas": false,
-    "loc": [
-     1,
-     0,
-     2
-    ],
-    "vis": [
-     1,
-     1,
-     1
-    ],
-    "ultimo": null,
-    "descanso": 13,
-    "gf_pp": 1.17,
-    "gc_pp": 0.83,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "pH": 0.178,
-   "pD": 0.244,
-   "pA": 0.578,
-   "modelo": [
-    0.147,
-    0.229,
-    0.625
-   ],
-   "mercado": null,
-   "over": 0.495,
-   "btts": 0.466,
-   "xg": [
-    0.79,
-    1.87
-   ],
-   "marcadores": [
-    [
-     0,
-     1,
-     0.126
-    ],
-    [
-     0,
-     2,
-     0.123
-    ],
-    [
-     1,
-     1,
-     0.109
-    ]
-   ],
-   "confianza": "alta",
-   "cautela": 0.0,
-   "claves": [],
-   "bajas_l": null,
-   "bajas_v": null,
-   "ultima_hora": [],
-   "noticias": [],
-   "combinadas": {
-    "arriesgada": {
-     "cuota": 3.86,
-     "ok": true,
-     "p": 0.259,
-     "patas": [
-      {
-       "cod": "X2",
-       "p": 0.77,
-       "tipo": "res",
-       "txt": "Shakhtar gana o empata"
-      },
-      {
-       "cod": "+1.5",
-       "p": 0.715,
-       "tipo": "goles",
-       "txt": "Más de 1,5 goles"
-      },
-      {
-       "cod": "-8.5",
-       "p": 0.645,
-       "tipo": "corners",
-       "txt": "Menos de 8,5 corners"
-      },
-      {
-       "cod": "-4.5",
-       "p": 0.719,
-       "tipo": "tarjetas",
-       "txt": "Menos de 4,5 tarjetas"
-      }
-     ]
-    },
-    "media": {
-     "cuota": 2.22,
-     "ok": true,
-     "p": 0.451,
-     "patas": [
-      {
-       "cod": "12",
-       "p": 0.73,
-       "tipo": "res",
-       "txt": "No hay empate"
-      },
-      {
-       "cod": "+1.5",
-       "p": 0.715,
-       "tipo": "goles",
-       "txt": "Más de 1,5 goles"
-      },
-      {
-       "cod": "-5.5",
-       "p": 0.844,
-       "tipo": "tarjetas",
-       "txt": "Menos de 5,5 tarjetas"
-      }
-     ]
-    },
-    "segura": {
-     "cuota": 1.54,
-     "ok": true,
-     "p": 0.65,
-     "patas": [
-      {
-       "cod": "X2",
-       "p": 0.77,
-       "tipo": "res",
-       "txt": "Shakhtar gana o empata"
-      },
-      {
-       "cod": "-5.5",
-       "p": 0.844,
-       "tipo": "tarjetas",
-       "txt": "Menos de 5,5 tarjetas"
-      }
-     ]
-    }
-   },
-   "completo": {
-    "primer_tiempo": {
-     "xg": [
-      0.27,
-      0.78
-     ],
-     "gol": 0.65,
-     "mas15": 0.282,
-     "local_marca": 0.236,
-     "visita_marca": 0.542,
-     "resultado": [
-      0.119,
-      0.428,
-      0.453
-     ],
-     "marcador": [
-      0,
-      0
-     ]
-    },
-    "h2h": [
-     {
-      "fecha": "2026-12-09",
-      "l": "S Bratislava",
-      "v": "Shakhtar",
-      "g": [
-       0,
-       3
-      ]
-     }
-    ],
-    "mas15": 0.748,
-    "mas35": 0.276,
-    "valla_l": 0.154,
-    "valla_v": 0.455,
-    "corners": {
-     "l": 2.1,
-     "v": 5.3,
-     "total": 7.4,
-     "lineas": {
-      "7.5": 0.454,
-      "8.5": 0.327,
-      "9.5": 0.222,
-      "10.5": 0.143,
-      "11.5": 0.087
-     }
-    },
-    "remates": {
-     "l": 9.7,
-     "v": 17.3
-    },
-    "al_arco": {
-     "l": 2.5,
-     "v": 5.9
-    },
-    "tarjetas": {
-     "l": 1.5,
-     "v": 1.5,
-     "total": 3.0,
-     "roja": null,
-     "lineas": {
-      "2.5": 0.559,
-      "3.5": 0.35,
-      "4.5": 0.194,
-      "5.5": 0.096
-     }
-    },
-    "faltas": {
-     "l": 11.3,
-     "v": 10.6
-    }
-   },
-   "score": [
-    0,
-    3
-   ]
-  },
-  {
-   "id": "401915283",
-   "f": "2026-12-09T17:45:00+00:00",
-   "fecha": null,
-   "ronda": "Jornada 6",
-   "estado": "final",
-   "l": {
-    "n": "Betis",
-    "c": "BET",
-    "col": "#288A00",
-    "forma": "WWLWD",
-    "forma_todas": false,
-    "loc": [
-     2,
-     1,
-     0
-    ],
-    "vis": [
-     2,
-     0,
-     1
-    ],
-    "ultimo": null,
-    "descanso": 14,
-    "gf_pp": 1.67,
-    "gc_pp": 1.0,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "v": {
-    "n": "Como",
-    "c": "COMO",
-    "col": "#4169E1",
-    "forma": "LWWWD",
-    "forma_todas": false,
-    "loc": [
-     3,
-     0,
-     0
-    ],
-    "vis": [
-     1,
-     1,
-     1
-    ],
-    "ultimo": null,
-    "descanso": 14,
-    "gf_pp": 3.33,
-    "gc_pp": 1.0,
-    "xg_pp": null,
-    "xga_pp": null,
-    "elo": null,
-    "xi": null
-   },
-   "pH": 0.343,
-   "pD": 0.25,
-   "pA": 0.407,
-   "modelo": [
-    0.317,
-    0.253,
-    0.429
-   ],
-   "mercado": null,
-   "over": 0.571,
-   "btts": 0.601,
-   "xg": [
-    1.36,
-    1.61
-   ],
-   "marcadores": [
-    [
-     1,
-     1,
-     0.118
-    ],
-    [
-     1,
-     2,
-     0.091
-    ],
-    [
-     0,
-     1,
-     0.077
-    ]
-   ],
-   "confianza": "baja",
-   "cautela": 0.0,
-   "claves": [],
-   "bajas_l": null,
-   "bajas_v": null,
-   "ultima_hora": [],
-   "noticias": [],
-   "combinadas": {
-    "arriesgada": {
-     "cuota": 3.82,
-     "ok": false,
-     "p": 0.262,
-     "patas": [
-      {
-       "cod": "12",
-       "p": 0.78,
-       "tipo": "res",
-       "txt": "No hay empate"
-      },
-      {
-       "cod": "+2.5",
-       "p": 0.725,
-       "tipo": "goles",
-       "txt": "Más de 2,5 goles"
-      },
-      {
-       "cod": "BTTS",
-       "p": 0.719,
-       "tipo": "btts",
-       "txt": "Ambos marcan"
-      },
-      {
-       "cod": "-7.5",
-       "p": 0.709,
-       "tipo": "corners",
-       "txt": "Menos de 7,5 corners"
-      },
-      {
-       "cod": "+3.5",
-       "p": 0.701,
-       "tipo": "tarjetas",
-       "txt": "Más de 3,5 tarjetas"
-      }
-     ]
-    },
-    "media": {
-     "cuota": 2.14,
-     "ok": false,
-     "p": 0.467,
-     "patas": [
-      {
-       "cod": "12",
-       "p": 0.78,
-       "tipo": "res",
-       "txt": "No hay empate"
-      },
-      {
-       "cod": "+2.5",
-       "p": 0.725,
-       "tipo": "goles",
-       "txt": "Más de 2,5 goles"
-      },
-      {
-       "cod": "BTTS",
-       "p": 0.719,
-       "tipo": "btts",
-       "txt": "Ambos marcan"
-      },
-      {
-       "cod": "-9.5",
-       "p": 0.887,
-       "tipo": "corners",
-       "txt": "Menos de 9,5 corners"
-      }
-     ]
-    },
-    "segura": {
-     "cuota": 1.49,
-     "ok": false,
-     "p": 0.673,
-     "patas": [
-      {
-       "cod": "+1.5",
-       "p": 0.894,
-       "tipo": "goles",
-       "txt": "Más de 1,5 goles"
-      },
-      {
-       "cod": "BTTS",
-       "p": 0.719,
-       "tipo": "btts",
-       "txt": "Ambos marcan"
-      },
-      {
-       "cod": "-10.5",
-       "p": 0.936,
-       "tipo": "corners",
-       "txt": "Menos de 10,5 corners"
-      }
-     ]
-    }
-   },
-   "completo": {
-    "primer_tiempo": {
-     "xg": [
-      0.41,
-      0.58
-     ],
-     "gol": 0.629,
-     "mas15": 0.261,
-     "local_marca": 0.335,
-     "visita_marca": 0.442,
-     "resultado": [
-      0.208,
-      0.465,
-      0.327
-     ],
-     "marcador": [
-      0,
-      0
-     ]
-    },
-    "h2h": [
-     {
-      "fecha": "2026-12-09",
-      "l": "Betis",
-      "v": "Como",
-      "g": [
-       0,
-       0
-      ]
-     }
-    ],
-    "mas15": 0.802,
-    "mas35": 0.347,
-    "valla_l": 0.199,
-    "valla_v": 0.257,
-    "corners": {
-     "l": 4.5,
-     "v": 2.2,
-     "total": 6.8,
-     "lineas": {
-      "7.5": 0.371,
-      "8.5": 0.253,
-      "9.5": 0.163,
-      "10.5": 0.098,
-      "11.5": 0.056
-     }
-    },
-    "remates": {
-     "l": 14.5,
-     "v": 11.6
-    },
-    "al_arco": {
-     "l": 4.2,
-     "v": 4.2
-    },
-    "tarjetas": {
-     "l": 2.9,
-     "v": 2.6,
-     "total": 5.5,
-     "roja": null,
-     "lineas": {
-      "2.5": 0.898,
-      "3.5": 0.783,
-      "4.5": 0.632,
-      "5.5": 0.472
-     }
-    },
-    "faltas": {
-     "l": 12.9,
-     "v": 14.9
-    }
-   },
-   "score": [
-    0,
-    0
-   ]
-  },
   {
    "id": "401915281",
    "f": "2026-12-09T20:00:00+00:00",
@@ -1338,7 +822,7 @@
      "gol": 0.764,
      "mas15": 0.423,
      "local_marca": 0.56,
-     "visita_marca": 0.463,
+     "visita_marca": 0.464,
      "resultado": [
       0.372,
       0.373,
@@ -1504,12 +988,12 @@
     {
      "titulo": "USMNT's Pepi scores milestone goal to rescue point for PSV against Atlético",
      "url": "https://www.espn.com/soccer/story/_/id/50735630/usa-ricardo-pepi-psv-eindhoven-atletico-madrid-champions-league",
-     "hace_h": 23
+     "hace_h": 26
     },
     {
      "titulo": "USMNT's Pepi scores milestone goal to rescue point for PSV against Atlético",
      "url": "https://www.espn.com/soccer/story/_/id/50735630/usa-ricardo-pepi-psv-eindhoven-atletico-madrid-champions-league",
-     "hace_h": 23
+     "hace_h": 26
     }
    ],
    "combinadas": {
@@ -1764,32 +1248,32 @@
     {
      "titulo": "Soccer's main characters: Arsenal, Bayern Munich have issues that need fixing",
      "url": "https://www.espn.com/soccer/story/_/id/50741954/champions-league-arsenal-bayern-munich-main-characters",
-     "hace_h": 4
+     "hace_h": 7
     },
     {
      "titulo": "Kylian Mbappé's goal vs. Arsenal showed why he's the best, even without a Ballon d'Or",
      "url": "https://www.espn.com/soccer/story/_/id/50739658/champions-league-real-madrid-kylian-mbappe-arsenal-goal",
-     "hace_h": 12
+     "hace_h": 15
     },
     {
      "titulo": "José Mourinho on 'crazy' Kylian Mbappé goal for Real Madrid: 'How can I comment?'",
      "url": "https://www.espn.com/soccer/story/_/id/50740297/mbappe-goal-arsenal-real-madrid-champions-league",
-     "hace_h": 5
+     "hace_h": 8
     },
     {
      "titulo": "Soccer's main characters: Arsenal, Bayern Munich have issues that need fixing",
      "url": "https://www.espn.com/soccer/story/_/id/50741954/champions-league-arsenal-bayern-munich-main-characters",
-     "hace_h": 4
+     "hace_h": 7
     },
     {
      "titulo": "José Mourinho on 'crazy' Kylian Mbappé goal for Real Madrid: 'How can I comment?'",
      "url": "https://www.espn.com/soccer/story/_/id/50740297/mbappe-goal-arsenal-real-madrid-champions-league",
-     "hace_h": 5
+     "hace_h": 8
     },
     {
      "titulo": "Haaland looks past Mbappé wonder-goal, praises Bellingham and Ødegaard",
      "url": "https://www.espn.com/soccer/story/_/id/50739975/haaland-real-madrid-arsenal-champions-league",
-     "hace_h": 13
+     "hace_h": 16
     }
    ],
    "combinadas": {
@@ -1896,7 +1380,7 @@
      "gol": 0.845,
      "mas15": 0.557,
      "local_marca": 0.619,
-     "visita_marca": 0.595,
+     "visita_marca": 0.594,
      "resultado": [
       0.356,
       0.321,
@@ -2311,22 +1795,22 @@
     {
      "titulo": "Iraola: Difficult to accept Liverpool's loss to Porto",
      "url": "https://www.espn.com/video/clip/_/id/50739643/difficult-accept-liverpool-loss-porto",
-     "hace_h": 15
+     "hace_h": 17
     },
     {
      "titulo": "Virgil van Dijk injury update: Andoni Iraola didn't 'risk' Liverpool defender",
      "url": "https://www.espn.com/soccer/story/_/id/50739618/virgil-van-dijk-injury-andoni-iraola-liverpool",
-     "hace_h": 14
+     "hace_h": 16
     },
     {
      "titulo": "Wirtz shines, but Liverpool's attacking dysfunction remains a concern",
      "url": "https://www.espn.com/soccer/story/_/id/50735872/liverpools-inconsistent-attack-struggles-continue",
-     "hace_h": 24
+     "hace_h": 26
     },
     {
      "titulo": "Liverpool stunned by late goals as Porto get first ever win in England",
      "url": "",
-     "hace_h": 25
+     "hace_h": 27
     }
    ],
    "combinadas": {
