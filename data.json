@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T17:46:35.309451+00:00",
+ "actualizado": "2026-12-11T19:41:54.006208+00:00",
  "tabla": [
   {
    "n": "Arsenal",
@@ -284,30 +284,30 @@
     "xg_pp": 1.68,
     "xga_pp": 1.62
    },
-   "pH": 0.295,
-   "pD": 0.27,
-   "pA": 0.434,
+   "pH": 0.297,
+   "pD": 0.271,
+   "pA": 0.431,
    "modelo": [
-    0.228,
-    0.271,
-    0.501
+    0.238,
+    0.275,
+    0.486
    ],
    "mercado": [
     0.312,
     0.27,
     0.418
    ],
-   "over": 0.446,
-   "btts": 0.483,
+   "over": 0.439,
+   "btts": 0.481,
    "xg": [
-    0.94,
-    1.52
+    0.96,
+    1.48
    ],
    "marcadores": [
     [
      1,
      1,
-     0.128
+     0.13
     ],
     [
      0,
@@ -317,7 +317,7 @@
     [
      0,
      2,
-     0.098
+     0.096
     ]
    ],
    "confianza": "baja",
@@ -337,7 +337,7 @@
      "pj_pct": 64,
      "xgi_pct": 12,
      "news": "Lesión (ingle) - Vuelve aprox. el 16 ene",
-     "hace_h": 307
+     "hace_h": 309
     },
     {
      "n": "King",
@@ -349,7 +349,7 @@
      "pj_pct": 84,
      "xgi_pct": 11,
      "news": "Lesión (tobillo) - Vuelve aprox. el 16 ene",
-     "hace_h": 121
+     "hace_h": 123
     },
     {
      "n": "Bassey",
@@ -361,7 +361,7 @@
      "pj_pct": 100,
      "xgi_pct": 2,
      "news": "Suspendido hasta el 19 dic",
-     "hace_h": 123
+     "hace_h": 125
     },
     {
      "n": "Sessegnon",
@@ -373,7 +373,7 @@
      "pj_pct": 32,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 123
+     "hace_h": 125
     },
     {
      "n": "Larsson",
@@ -385,10 +385,22 @@
      "pj_pct": 16,
      "xgi_pct": 3,
      "news": "Muscular lesión - Vuelve aprox. el 26 dic",
-     "hace_h": 123
+     "hace_h": 125
     }
    ],
    "bajas_v": [
+    {
+     "n": "Wilson",
+     "pos": "Delantero",
+     "chance": 0,
+     "titular": false,
+     "goles": 2,
+     "asist": 0,
+     "pj_pct": 16,
+     "xgi_pct": 3,
+     "news": "Lesión (tobillo) - Vuelve aprox. el 19 dic",
+     "hace_h": 315
+    },
     {
      "n": "Schuster",
      "pos": "Defensa",
@@ -399,7 +411,31 @@
      "pj_pct": 24,
      "xgi_pct": 2,
      "news": "Golpe - sin fecha de regreso",
-     "hace_h": 3
+     "hace_h": 5
+    },
+    {
+     "n": "Collins",
+     "pos": "Defensa",
+     "chance": 0,
+     "titular": false,
+     "goles": 0,
+     "asist": 0,
+     "pj_pct": 19,
+     "xgi_pct": 1,
+     "news": "Lesión (rodilla) - Vuelve aprox. el 19 dic",
+     "hace_h": 601
+    },
+    {
+     "n": "Hickey",
+     "pos": "Defensa",
+     "chance": 0,
+     "titular": false,
+     "goles": 0,
+     "asist": 0,
+     "pj_pct": 28,
+     "xgi_pct": 0,
+     "news": "Lesión (isquiotibial) - Vuelve aprox. el 19 dic",
+     "hace_h": 585
     }
    ],
    "ultima_hora": [
@@ -414,73 +450,67 @@
      "pj_pct": 24,
      "xgi_pct": 2,
      "news": "Golpe - sin fecha de regreso",
-     "hace_h": 3
+     "hace_h": 5
     }
    ],
    "noticias": [
     {
      "titulo": "Fulham lose King and Sessegnon for several weeks",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 6
+     "hace_h": 8
     },
     {
      "titulo": "Fulham twice come from behind to draw with Everton ",
      "url": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "hace_h": 120
     }
    ],
    "combinadas": {
     "media": {
-     "p": 0.455,
-     "cuota": 2.2,
+     "p": 0.451,
+     "cuota": 2.22,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "-3.5",
+       "txt": "Menos de 3,5 goles",
+       "p": 0.772
+      },
+      {
+       "tipo": "corners",
+       "cod": "+8.5",
+       "txt": "Más de 8,5 corners",
+       "p": 0.584
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.251,
+     "cuota": 3.98,
      "patas": [
       {
        "tipo": "res",
-       "cod": "X2",
-       "txt": "Brentford gana o empata",
-       "p": 0.772
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.725
       },
       {
        "tipo": "goles",
        "cod": "+1.5",
        "txt": "Más de 1,5 goles",
-       "p": 0.711
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.818
-      }
-     ]
-    },
-    "arriesgada": {
-     "p": 0.25,
-     "cuota": 4.0,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "X2",
-       "txt": "Brentford gana o empata",
-       "p": 0.772
-      },
-      {
-       "tipo": "goles",
-       "cod": "-2.5",
-       "txt": "Menos de 2,5 goles",
-       "p": 0.554
+       "p": 0.705
       },
       {
        "tipo": "corners",
        "cod": "+7.5",
        "txt": "Más de 7,5 corners",
-       "p": 0.693
+       "p": 0.703
       },
       {
        "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.818
+       "cod": "-4.5",
+       "txt": "Menos de 4,5 tarjetas",
+       "p": 0.684
       }
      ]
     }
@@ -488,17 +518,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.48,
-      0.64
+      0.49,
+      0.62
      ],
-     "gol": 0.674,
-     "mas15": 0.309,
-     "local_marca": 0.38,
-     "visita_marca": 0.474,
+     "gol": 0.67,
+     "mas15": 0.305,
+     "local_marca": 0.384,
+     "visita_marca": 0.464,
      "resultado": [
-      0.23,
-      0.434,
-      0.336
+      0.236,
+      0.437,
+      0.327
      ],
      "marcador": [
       0,
@@ -529,7 +559,7 @@
       "pos": "Delantero",
       "remates": 3.0,
       "al_arco": 1.0,
-      "marca": 0.178,
+      "marca": 0.181,
       "goles": 1,
       "xg": 4.0,
       "chance": 100,
@@ -540,7 +570,7 @@
       "pos": "Delantero",
       "remates": 1.8,
       "al_arco": 0.6,
-      "marca": 0.112,
+      "marca": 0.114,
       "goles": 4,
       "xg": 2.5,
       "chance": 100,
@@ -551,7 +581,7 @@
       "pos": "Volante",
       "remates": 1.3,
       "al_arco": 0.4,
-      "marca": 0.079,
+      "marca": 0.08,
       "goles": 1,
       "xg": 1.7,
       "chance": 100,
@@ -562,7 +592,7 @@
       "pos": "Volante",
       "remates": 0.8,
       "al_arco": 0.3,
-      "marca": 0.05,
+      "marca": 0.051,
       "goles": 1,
       "xg": 1.1,
       "chance": 100,
@@ -586,7 +616,7 @@
       "pos": "Delantero",
       "remates": 2.7,
       "al_arco": 0.7,
-      "marca": 0.294,
+      "marca": 0.287,
       "goles": 3,
       "xg": 5.4,
       "chance": 100,
@@ -597,7 +627,7 @@
       "pos": "Volante",
       "remates": 1.9,
       "al_arco": 0.5,
-      "marca": 0.213,
+      "marca": 0.208,
       "goles": 4,
       "xg": 3.7,
       "chance": 100,
@@ -607,8 +637,8 @@
       "n": "Lewis-Potter",
       "pos": "Volante",
       "remates": 1.3,
-      "al_arco": 0.4,
-      "marca": 0.156,
+      "al_arco": 0.3,
+      "marca": 0.152,
       "goles": 4,
       "xg": 2.6,
       "chance": 100,
@@ -617,9 +647,9 @@
      {
       "n": "Anthony",
       "pos": "Volante",
-      "remates": 1.2,
+      "remates": 1.1,
       "al_arco": 0.3,
-      "marca": 0.137,
+      "marca": 0.134,
       "goles": 1,
       "xg": 2.3,
       "chance": 100,
@@ -630,7 +660,7 @@
       "pos": "Volante",
       "remates": 1.1,
       "al_arco": 0.3,
-      "marca": 0.129,
+      "marca": 0.126,
       "goles": 2,
       "xg": 2.1,
       "chance": 100,
@@ -693,29 +723,29 @@
       ]
      }
     ],
-    "mas15": 0.711,
-    "mas35": 0.234,
-    "valla_l": 0.219,
-    "valla_v": 0.39,
+    "mas15": 0.705,
+    "mas35": 0.228,
+    "valla_l": 0.229,
+    "valla_v": 0.385,
     "corners": {
      "l": 5.4,
      "v": 3.9,
-     "total": 9.3,
+     "total": 9.4,
      "lineas": {
       "7.5": 0.698,
       "8.5": 0.578,
-      "9.5": 0.455,
-      "10.5": 0.341,
+      "9.5": 0.456,
+      "10.5": 0.342,
       "11.5": 0.244
      }
     },
     "remates": {
-     "l": 14.6,
-     "v": 12.0
+     "l": 14.5,
+     "v": 11.8
     },
     "al_arco": {
      "l": 4.9,
-     "v": 3.2
+     "v": 3.1
     },
     "tarjetas": {
      "l": 1.7,
@@ -856,7 +886,7 @@
      "pj_pct": 69,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 171
+     "hace_h": 173
     }
    ],
    "bajas_v": [
@@ -870,7 +900,7 @@
      "pj_pct": 63,
      "xgi_pct": 2,
      "news": "Suspendido hasta el 19 dic",
-     "hace_h": 123
+     "hace_h": 125
     },
     {
      "n": "Steur",
@@ -882,7 +912,7 @@
      "pj_pct": 30,
      "xgi_pct": 1,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 291
+     "hace_h": 293
     }
    ],
    "ultima_hora": [],
@@ -890,17 +920,17 @@
     {
      "titulo": "Have Newcastle made a mistake letting Woltemade go?",
      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 10
+     "hace_h": 12
     },
     {
      "titulo": "Hume penalty earns Sunderland Tyne-Wear derby victory ",
      "url": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "hace_h": 120
     },
     {
      "titulo": "Were Sunderland 'lucky' with penalty decisions?",
      "url": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 114
+     "hace_h": 116
     }
    ],
    "combinadas": {
@@ -1315,7 +1345,7 @@
      "pj_pct": 64,
      "xgi_pct": 11,
      "news": "Suspendido hasta el 19 dic",
-     "hace_h": 148
+     "hace_h": 150
     },
     {
      "n": "Mac Allister",
@@ -1327,7 +1357,7 @@
      "pj_pct": 80,
      "xgi_pct": 7,
      "news": "Suspendido hasta el 19 dic",
-     "hace_h": 148
+     "hace_h": 150
     },
     {
      "n": "Virgil",
@@ -1339,7 +1369,7 @@
      "pj_pct": 100,
      "xgi_pct": 3,
      "news": "Lesión (rodilla) - 50% de probabilidad de jugar",
-     "hace_h": 35
+     "hace_h": 37
     },
     {
      "n": "Gravenberch",
@@ -1351,7 +1381,7 @@
      "pj_pct": 27,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 913
+     "hace_h": 915
     }
    ],
    "bajas_v": [
@@ -1365,7 +1395,7 @@
      "pj_pct": 61,
      "xgi_pct": 8,
      "news": "Lesión (cadera) - 75% de probabilidad de jugar",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "n": "Okafor",
@@ -1377,7 +1407,7 @@
      "pj_pct": 58,
      "xgi_pct": 7,
      "news": "Lesión (muslo) - Vuelve aprox. el 1 ene",
-     "hace_h": 143
+     "hace_h": 145
     },
     {
      "n": "Nmecha",
@@ -1389,7 +1419,7 @@
      "pj_pct": 19,
      "xgi_pct": 4,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "n": "Aaronson",
@@ -1401,7 +1431,7 @@
      "pj_pct": 30,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 4
+     "hace_h": 6
     }
    ],
    "ultima_hora": [
@@ -1416,7 +1446,7 @@
      "pj_pct": 100,
      "xgi_pct": 3,
      "news": "Lesión (rodilla) - 50% de probabilidad de jugar",
-     "hace_h": 35
+     "hace_h": 37
     },
     {
      "equipo": "Leeds United",
@@ -1429,7 +1459,7 @@
      "pj_pct": 61,
      "xgi_pct": 8,
      "news": "Lesión (cadera) - 75% de probabilidad de jugar",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "equipo": "Leeds United",
@@ -1442,7 +1472,7 @@
      "pj_pct": 19,
      "xgi_pct": 4,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "equipo": "Leeds United",
@@ -1455,19 +1485,19 @@
      "pj_pct": 30,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 4
+     "hace_h": 6
     }
    ],
    "noticias": [
     {
      "titulo": "Resurgent Wirtz named Premier League player of month",
      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 5
+     "hace_h": 7
     },
     {
      "titulo": "Bezos consortium wins approval to buy Liverpool stake",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 103
+     "hace_h": 105
     }
    ],
    "combinadas": {
@@ -1872,7 +1902,7 @@
      "pj_pct": 41,
      "xgi_pct": 10,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 1153
+     "hace_h": 1155
     },
     {
      "n": "James",
@@ -1884,7 +1914,7 @@
      "pj_pct": 23,
      "xgi_pct": 2,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 1492
+     "hace_h": 1494
     },
     {
      "n": "Hato",
@@ -1896,7 +1926,7 @@
      "pj_pct": 33,
      "xgi_pct": 1,
      "news": "Lesión (espalda) - sin fecha de regreso",
-     "hace_h": 1028
+     "hace_h": 1030
     }
    ],
    "ultima_hora": [],
@@ -1904,17 +1934,17 @@
     {
      "titulo": "207? 77? 42? Calculating how many points Man City could be deducted",
      "url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 8
+     "hace_h": 10
     },
     {
      "titulo": "Arsenal equaliser v Man City among VAR errors - panel",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 55
+     "hace_h": 57
     },
     {
      "titulo": "The unexpected and surprising details in the 958-page Man City document",
      "url": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 95
+     "hace_h": 97
     }
    ],
    "combinadas": {
@@ -2366,7 +2396,7 @@
      "pj_pct": 47,
      "xgi_pct": 11,
      "news": "Lesión (muslo) - Vuelve aprox. el 27 dic",
-     "hace_h": 1221
+     "hace_h": 1223
     }
    ],
    "bajas_v": [],
@@ -2375,17 +2405,17 @@
     {
      "titulo": "Too late to sign Fernandes? FPL gameweek 15 dilemmas",
      "url": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 10
+     "hace_h": 12
     },
     {
      "titulo": "Arsenal equaliser v Man City among VAR errors - panel",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 55
+     "hace_h": 57
     },
     {
      "titulo": "Late Gabriel header rescues point for Arsenal against Spurs",
      "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "hace_h": 120
     }
    ],
    "combinadas": {
@@ -2832,7 +2862,7 @@
      "pj_pct": 64,
      "xgi_pct": 3,
      "news": "Suspendido hasta el 20 dic",
-     "hace_h": 142
+     "hace_h": 144
     },
     {
      "n": "Dunk",
@@ -2843,8 +2873,8 @@
      "asist": 0,
      "pj_pct": 67,
      "xgi_pct": 1,
-     "news": "Unspecified lesión - sin fecha de regreso",
-     "hace_h": 291
+     "news": "Lesión (cadera) - sin fecha de regreso",
+     "hace_h": 293
     },
     {
      "n": "Yalcouyé",
@@ -2855,8 +2885,8 @@
      "asist": 0,
      "pj_pct": 26,
      "xgi_pct": 5,
-     "news": "Unspecified lesión - sin fecha de regreso",
-     "hace_h": 435
+     "news": "Lesión (rodilla) - sin fecha de regreso",
+     "hace_h": 437
     }
    ],
    "bajas_v": [],
@@ -2865,12 +2895,12 @@
     {
      "titulo": "Fulham lose King and Sessegnon for several weeks",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 6
+     "hace_h": 8
     },
     {
      "titulo": "Fulham twice come from behind to draw with Everton ",
      "url": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "hace_h": 120
     }
    ],
    "combinadas": {
@@ -3258,50 +3288,62 @@
     "xg_pp": 1.58,
     "xga_pp": 1.33
    },
-   "pH": 0.266,
-   "pD": 0.304,
-   "pA": 0.429,
+   "pH": 0.258,
+   "pD": 0.306,
+   "pA": 0.437,
    "modelo": [
-    0.311,
-    0.314,
-    0.374
+    0.267,
+    0.321,
+    0.411
    ],
    "mercado": [
     0.255,
     0.302,
     0.443
    ],
-   "over": 0.339,
-   "btts": 0.418,
+   "over": 0.306,
+   "btts": 0.382,
    "xg": [
-    0.96,
-    1.1
+    0.82,
+    1.12
    ],
    "marcadores": [
     [
+     0,
      1,
-     1,
-     0.141
+     0.155
     ],
     [
      0,
      0,
-     0.134
+     0.151
     ],
     [
-     0,
      1,
-     0.134
+     1,
+     0.139
     ]
    ],
    "confianza": "baja",
    "cautela": 0.05,
    "claves": [
-    "Sunderland no tendría a titulares habituales: Xhaka, Meunier.",
+    "Sunderland no tendría a titulares habituales: E.Le Fée, Xhaka, Meunier.",
     "Dudas en Sunderland: Sadiki (75%), Reinildo (75%), Brobbey (75%).",
     "Nottingham Forest no tendría a titulares habituales: McAtee."
    ],
    "bajas_l": [
+    {
+     "n": "E.Le Fée",
+     "pos": "Volante",
+     "chance": 0,
+     "titular": true,
+     "goles": 3,
+     "asist": 1,
+     "pj_pct": 81,
+     "xgi_pct": 22,
+     "news": "Lesión (rodilla) - sin fecha de regreso",
+     "hace_h": 291
+    },
     {
      "n": "Xhaka",
      "pos": "Volante",
@@ -3312,7 +3354,7 @@
      "pj_pct": 65,
      "xgi_pct": 7,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 795
+     "hace_h": 797
     },
     {
      "n": "Sadiki",
@@ -3324,7 +3366,7 @@
      "pj_pct": 95,
      "xgi_pct": 4,
      "news": "Lesión (pantorrilla) - 75% de probabilidad de jugar",
-     "hace_h": 20
+     "hace_h": 22
     },
     {
      "n": "Meunier",
@@ -3336,7 +3378,7 @@
      "pj_pct": 50,
      "xgi_pct": 4,
      "news": "Suspendido hasta el 20 dic",
-     "hace_h": 290
+     "hace_h": 292
     },
     {
      "n": "Reinildo",
@@ -3348,7 +3390,7 @@
      "pj_pct": 91,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 10
+     "hace_h": 12
     },
     {
      "n": "Brobbey",
@@ -3360,7 +3402,7 @@
      "pj_pct": 49,
      "xgi_pct": 16,
      "news": "Muscular lesión - 75% de probabilidad de jugar",
-     "hace_h": 750
+     "hace_h": 752
     },
     {
      "n": "Ballard",
@@ -3372,7 +3414,7 @@
      "pj_pct": 36,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 1844
+     "hace_h": 1846
     },
     {
      "n": "Alderete",
@@ -3384,7 +3426,7 @@
      "pj_pct": 17,
      "xgi_pct": 0,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 264
+     "hace_h": 266
     }
    ],
    "bajas_v": [
@@ -3398,7 +3440,7 @@
      "pj_pct": 79,
      "xgi_pct": 9,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 2 ene",
-     "hace_h": 214
+     "hace_h": 216
     },
     {
      "n": "Igor Jesus",
@@ -3410,7 +3452,7 @@
      "pj_pct": 42,
      "xgi_pct": 7,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 3
+     "hace_h": 5
     }
    ],
    "ultima_hora": [
@@ -3425,7 +3467,7 @@
      "pj_pct": 95,
      "xgi_pct": 4,
      "news": "Lesión (pantorrilla) - 75% de probabilidad de jugar",
-     "hace_h": 20
+     "hace_h": 22
     },
     {
      "equipo": "Sunderland",
@@ -3438,7 +3480,7 @@
      "pj_pct": 91,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 10
+     "hace_h": 12
     },
     {
      "equipo": "Nottingham Forest",
@@ -3451,55 +3493,31 @@
      "pj_pct": 42,
      "xgi_pct": 7,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 3
+     "hace_h": 5
     }
    ],
    "noticias": [
     {
      "titulo": "Hume penalty earns Sunderland Tyne-Wear derby victory ",
      "url": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "hace_h": 120
     },
     {
      "titulo": "Were Sunderland 'lucky' with penalty decisions?",
      "url": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 114
+     "hace_h": 116
     }
    ],
    "combinadas": {
     "segura": {
-     "p": 0.668,
-     "cuota": 1.5,
+     "p": 0.657,
+     "cuota": 1.52,
      "patas": [
       {
-       "tipo": "goles",
-       "cod": "-3.5",
-       "txt": "Menos de 3,5 goles",
-       "p": 0.846
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.789
-      }
-     ]
-    },
-    "media": {
-     "p": 0.461,
-     "cuota": 2.17,
-     "patas": [
-      {
-       "tipo": "goles",
-       "cod": "-2.5",
-       "txt": "Menos de 2,5 goles",
-       "p": 0.661
-      },
-      {
-       "tipo": "btts",
-       "cod": "NOBTTS",
-       "txt": "No marcan los dos",
-       "p": 0.582
+       "tipo": "res",
+       "cod": "X2",
+       "txt": "Nottingham Forest gana o empata",
+       "p": 0.741
       },
       {
        "tipo": "corners",
@@ -3509,39 +3527,57 @@
       }
      ]
     },
+    "media": {
+     "p": 0.456,
+     "cuota": 2.19,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "-2.5",
+       "txt": "Menos de 2,5 goles",
+       "p": 0.694
+      },
+      {
+       "tipo": "btts",
+       "cod": "NOBTTS",
+       "txt": "No marcan los dos",
+       "p": 0.618
+      },
+      {
+       "tipo": "corners",
+       "cod": "-10.5",
+       "txt": "Menos de 10,5 corners",
+       "p": 0.821
+      }
+     ]
+    },
     "arriesgada": {
-     "p": 0.27,
-     "cuota": 3.71,
+     "p": 0.25,
+     "cuota": 3.99,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.684
+       "p": 0.677
       },
       {
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.661
+       "p": 0.694
       },
       {
        "tipo": "btts",
        "cod": "NOBTTS",
        "txt": "No marcan los dos",
-       "p": 0.582
+       "p": 0.618
       },
       {
        "tipo": "corners",
-       "cod": "-11.5",
-       "txt": "Menos de 11,5 corners",
-       "p": 0.887
-      },
-      {
-       "tipo": "tarjetas",
-       "cod": "-5.5",
-       "txt": "Menos de 5,5 tarjetas",
-       "p": 0.789
+       "cod": "-8.5",
+       "txt": "Menos de 8,5 corners",
+       "p": 0.619
       }
      ]
     }
@@ -3549,17 +3585,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.52,
-      0.55
+      0.44,
+      0.56
      ],
-     "gol": 0.657,
-     "mas15": 0.29,
-     "local_marca": 0.403,
-     "visita_marca": 0.426,
+     "gol": 0.633,
+     "mas15": 0.266,
+     "local_marca": 0.356,
+     "visita_marca": 0.431,
      "resultado": [
-      0.263,
-      0.448,
-      0.289
+      0.227,
+      0.463,
+      0.31
      ],
      "marcador": [
       0,
@@ -3581,27 +3617,16 @@
       "por_partido": 2.2,
       "vallas": 2,
       "chance": 100,
-      "esperadas": 2.2
+      "esperadas": 2.1
      }
     ],
     "jugadores_l": [
      {
-      "n": "E.Le Fée",
-      "pos": "Volante",
-      "remates": 2.3,
-      "al_arco": 0.7,
-      "marca": 0.188,
-      "goles": 3,
-      "xg": 4.0,
-      "chance": 100,
-      "min_pct": 81
-     },
-     {
       "n": "Brobbey",
       "pos": "Delantero",
-      "remates": 1.8,
+      "remates": 1.7,
       "al_arco": 0.5,
-      "marca": 0.152,
+      "marca": 0.131,
       "goles": 3,
       "xg": 4.2,
       "chance": 75,
@@ -3610,9 +3635,9 @@
      {
       "n": "Isidor",
       "pos": "Delantero",
-      "remates": 1.6,
-      "al_arco": 0.5,
-      "marca": 0.136,
+      "remates": 1.5,
+      "al_arco": 0.4,
+      "marca": 0.117,
       "goles": 2,
       "xg": 2.8,
       "chance": 100,
@@ -3623,7 +3648,7 @@
       "pos": "Defensa",
       "remates": 0.8,
       "al_arco": 0.2,
-      "marca": 0.07,
+      "marca": 0.06,
       "goles": 1,
       "xg": 1.4,
       "chance": 100,
@@ -3632,13 +3657,24 @@
      {
       "n": "Mukiele",
       "pos": "Defensa",
-      "remates": 0.6,
+      "remates": 0.5,
       "al_arco": 0.2,
-      "marca": 0.049,
+      "marca": 0.042,
       "goles": 0,
       "xg": 1.0,
       "chance": 100,
       "min_pct": 83
+     },
+     {
+      "n": "N.Angulo",
+      "pos": "Volante",
+      "remates": 0.4,
+      "al_arco": 0.1,
+      "marca": 0.034,
+      "goles": 1,
+      "xg": 0.8,
+      "chance": 100,
+      "min_pct": 47
      }
     ],
     "jugadores_v": [
@@ -3647,7 +3683,7 @@
       "pos": "Volante",
       "remates": 3.0,
       "al_arco": 0.7,
-      "marca": 0.214,
+      "marca": 0.217,
       "goles": 3,
       "xg": 4.8,
       "chance": 100,
@@ -3658,7 +3694,7 @@
       "pos": "Delantero",
       "remates": 2.0,
       "al_arco": 0.4,
-      "marca": 0.146,
+      "marca": 0.148,
       "goles": 3,
       "xg": 3.2,
       "chance": 100,
@@ -3669,7 +3705,7 @@
       "pos": "Volante",
       "remates": 1.7,
       "al_arco": 0.4,
-      "marca": 0.125,
+      "marca": 0.126,
       "goles": 2,
       "xg": 2.7,
       "chance": 100,
@@ -3680,7 +3716,7 @@
       "pos": "Delantero",
       "remates": 1.0,
       "al_arco": 0.2,
-      "marca": 0.079,
+      "marca": 0.08,
       "goles": 0,
       "xg": 1.6,
       "chance": 100,
@@ -3691,7 +3727,7 @@
       "pos": "Delantero",
       "remates": 1.0,
       "al_arco": 0.2,
-      "marca": 0.077,
+      "marca": 0.078,
       "goles": 2,
       "xg": 2.1,
       "chance": 75,
@@ -3718,28 +3754,28 @@
       ]
      }
     ],
-    "mas15": 0.616,
-    "mas35": 0.154,
-    "valla_l": 0.333,
-    "valla_v": 0.383,
+    "mas15": 0.583,
+    "mas35": 0.131,
+    "valla_l": 0.327,
+    "valla_v": 0.442,
     "corners": {
      "l": 3.7,
      "v": 4.1,
      "total": 7.8,
      "lineas": {
       "7.5": 0.51,
-      "8.5": 0.38,
+      "8.5": 0.381,
       "9.5": 0.268,
-      "10.5": 0.178,
-      "11.5": 0.112
+      "10.5": 0.179,
+      "11.5": 0.113
      }
     },
     "remates": {
-     "l": 10.7,
+     "l": 10.0,
      "v": 13.7
     },
     "al_arco": {
-     "l": 3.1,
+     "l": 2.9,
      "v": 3.1
     },
     "tarjetas": {
@@ -3879,7 +3915,7 @@
      "pj_pct": 51,
      "xgi_pct": 1,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 527
+     "hace_h": 529
     },
     {
      "n": "Awoniyi",
@@ -3891,7 +3927,7 @@
      "pj_pct": 39,
      "xgi_pct": 12,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 481
+     "hace_h": 483
     },
     {
      "n": "Amenda",
@@ -3903,7 +3939,7 @@
      "pj_pct": 29,
      "xgi_pct": 2,
      "news": "Lesión (pantorrilla) - 75% de probabilidad de jugar",
-     "hace_h": 2050
+     "hace_h": 2052
     }
    ],
    "bajas_v": [],
@@ -3912,12 +3948,12 @@
     {
      "titulo": "Emery signs new Villa deal until 2031",
      "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
-     "hace_h": 31
+     "hace_h": 33
     },
     {
      "titulo": "Speed merchant Mbaye only getting started at Villa",
      "url": "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 81
+     "hace_h": 83
     }
    ],
    "combinadas": {
@@ -4318,7 +4354,7 @@
      "pj_pct": 87,
      "xgi_pct": 7,
      "news": "Lesión (rodilla) - 75% de probabilidad de jugar",
-     "hace_h": 193
+     "hace_h": 195
     }
    ],
    "bajas_v": [
@@ -4332,7 +4368,7 @@
      "pj_pct": 66,
      "xgi_pct": 3,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 117
+     "hace_h": 119
     },
     {
      "n": "Martinez",
@@ -4344,7 +4380,7 @@
      "pj_pct": 63,
      "xgi_pct": 3,
      "news": "Unspecified lesión - 25% de probabilidad de jugar",
-     "hace_h": 99
+     "hace_h": 101
     },
     {
      "n": "Yoro",
@@ -4356,7 +4392,7 @@
      "pj_pct": 50,
      "xgi_pct": 1,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 145
+     "hace_h": 147
     },
     {
      "n": "Rashford",
@@ -4368,7 +4404,7 @@
      "pj_pct": 28,
      "xgi_pct": 3,
      "news": "Lesión (cadera) - 75% de probabilidad de jugar",
-     "hace_h": 1246
+     "hace_h": 1248
     },
     {
      "n": "Baleba",
@@ -4380,7 +4416,7 @@
      "pj_pct": 18,
      "xgi_pct": 0,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 1 feb",
-     "hace_h": 908
+     "hace_h": 910
     }
    ],
    "ultima_hora": [],
@@ -4388,17 +4424,17 @@
     {
      "titulo": "Coventry to file report over Man Utd delay",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
      "url": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 29
+     "hace_h": 31
     },
     {
      "titulo": "Pochettino criticises Premier League over Yoro injury",
      "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 98
+     "hace_h": 100
     }
    ],
    "combinadas": {
@@ -4852,7 +4888,7 @@
      "pj_pct": 56,
      "xgi_pct": 2,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 193
+     "hace_h": 195
     },
     {
      "n": "Gelhardt",
@@ -4864,7 +4900,7 @@
      "pj_pct": 10,
      "xgi_pct": 6,
      "news": "Lesión (muslo) - 50% de probabilidad de jugar",
-     "hace_h": 438
+     "hace_h": 440
     },
     {
      "n": "Iroegbunam",
@@ -4876,7 +4912,7 @@
      "pj_pct": 32,
      "xgi_pct": 3,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 459
+     "hace_h": 461
     }
    ],
    "bajas_v": [
@@ -4890,7 +4926,7 @@
      "pj_pct": 28,
      "xgi_pct": 5,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 480
+     "hace_h": 482
     }
    ],
    "ultima_hora": [],
@@ -4898,17 +4934,17 @@
     {
      "titulo": "Late Gabriel header rescues point for Arsenal against Spurs",
      "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "hace_h": 120
     },
     {
      "titulo": "Are we finally seeing the best of De Zerbi's Spurs?",
      "url": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 114
+     "hace_h": 116
     },
     {
-     "titulo": "Arsenal performance 'incredible' but team must 'improve' - Arteta ",
-     "url": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "titulo": "Players are 'disappointed' and 'frustrated' after Arsenal draw - De Zerbi ",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cwy7rml7z65zo?at_medium=RSS&at_campaign=rss",
+     "hace_h": 120
     }
    ],
    "combinadas": {
@@ -5301,7 +5337,7 @@
      "pj_pct": 24,
      "xgi_pct": 2,
      "news": "Golpe - sin fecha de regreso",
-     "hace_h": 3
+     "hace_h": 5
     }
    ],
    "bajas_v": [
@@ -5315,7 +5351,7 @@
      "pj_pct": 30,
      "xgi_pct": 1,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 291
+     "hace_h": 293
     }
    ],
    "ultima_hora": [
@@ -5330,24 +5366,24 @@
      "pj_pct": 24,
      "xgi_pct": 2,
      "news": "Golpe - sin fecha de regreso",
-     "hace_h": 3
+     "hace_h": 5
     }
    ],
    "noticias": [
     {
      "titulo": "Have Newcastle made a mistake letting Woltemade go?",
      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 10
+     "hace_h": 12
     },
     {
      "titulo": "Hume penalty earns Sunderland Tyne-Wear derby victory ",
      "url": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "hace_h": 120
     },
     {
      "titulo": "Were Sunderland 'lucky' with penalty decisions?",
      "url": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 114
+     "hace_h": 116
     }
    ],
    "combinadas": {
@@ -5778,7 +5814,7 @@
      "pj_pct": 51,
      "xgi_pct": 1,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 527
+     "hace_h": 529
     },
     {
      "n": "Awoniyi",
@@ -5790,7 +5826,7 @@
      "pj_pct": 39,
      "xgi_pct": 12,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 481
+     "hace_h": 483
     },
     {
      "n": "Amenda",
@@ -5802,7 +5838,7 @@
      "pj_pct": 29,
      "xgi_pct": 2,
      "news": "Lesión (pantorrilla) - 75% de probabilidad de jugar",
-     "hace_h": 2050
+     "hace_h": 2052
     }
    ],
    "ultima_hora": [],
@@ -6153,7 +6189,7 @@
    ],
    "mercado": null,
    "over": 0.333,
-   "btts": 0.36,
+   "btts": 0.359,
    "xg": [
     1.4,
     0.63
@@ -6172,7 +6208,7 @@
     [
      2,
      0,
-     0.128
+     0.129
     ]
    ],
    "confianza": "media",
@@ -6193,7 +6229,7 @@
      "pj_pct": 61,
      "xgi_pct": 8,
      "news": "Lesión (cadera) - 75% de probabilidad de jugar",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "n": "Okafor",
@@ -6205,7 +6241,7 @@
      "pj_pct": 58,
      "xgi_pct": 7,
      "news": "Lesión (muslo) - Vuelve aprox. el 1 ene",
-     "hace_h": 143
+     "hace_h": 145
     },
     {
      "n": "Nmecha",
@@ -6217,7 +6253,7 @@
      "pj_pct": 19,
      "xgi_pct": 4,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "n": "Aaronson",
@@ -6229,7 +6265,7 @@
      "pj_pct": 30,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 4
+     "hace_h": 6
     }
    ],
    "bajas_v": [
@@ -6243,7 +6279,7 @@
      "pj_pct": 64,
      "xgi_pct": 12,
      "news": "Lesión (ingle) - Vuelve aprox. el 16 ene",
-     "hace_h": 307
+     "hace_h": 309
     },
     {
      "n": "King",
@@ -6255,7 +6291,7 @@
      "pj_pct": 84,
      "xgi_pct": 11,
      "news": "Lesión (tobillo) - Vuelve aprox. el 16 ene",
-     "hace_h": 121
+     "hace_h": 123
     },
     {
      "n": "Sessegnon",
@@ -6267,7 +6303,7 @@
      "pj_pct": 32,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 123
+     "hace_h": 125
     },
     {
      "n": "Larsson",
@@ -6279,7 +6315,7 @@
      "pj_pct": 16,
      "xgi_pct": 3,
      "news": "Muscular lesión - Vuelve aprox. el 26 dic",
-     "hace_h": 123
+     "hace_h": 125
     }
    ],
    "ultima_hora": [
@@ -6294,7 +6330,7 @@
      "pj_pct": 61,
      "xgi_pct": 8,
      "news": "Lesión (cadera) - 75% de probabilidad de jugar",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "equipo": "Leeds United",
@@ -6307,7 +6343,7 @@
      "pj_pct": 19,
      "xgi_pct": 4,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "equipo": "Leeds United",
@@ -6320,19 +6356,19 @@
      "pj_pct": 30,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 4
+     "hace_h": 6
     }
    ],
    "noticias": [
     {
      "titulo": "Fulham lose King and Sessegnon for several weeks",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 6
+     "hace_h": 8
     },
     {
      "titulo": "Fulham twice come from behind to draw with Everton ",
      "url": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "hace_h": 120
     }
    ],
    "combinadas": {
@@ -6368,7 +6404,7 @@
        "tipo": "btts",
        "cod": "NOBTTS",
        "txt": "No marcan los dos",
-       "p": 0.64
+       "p": 0.641
       },
       {
        "tipo": "tarjetas",
@@ -6398,7 +6434,7 @@
        "tipo": "btts",
        "cod": "NOBTTS",
        "txt": "No marcan los dos",
-       "p": 0.64
+       "p": 0.641
       },
       {
        "tipo": "corners",
@@ -6420,7 +6456,7 @@
      "local_marca": 0.45,
      "visita_marca": 0.275,
      "resultado": [
-      0.355,
+      0.356,
       0.479,
       0.165
      ],
@@ -6444,7 +6480,7 @@
       "por_partido": 2.6,
       "vallas": 3,
       "chance": 100,
-      "esperadas": 2.8
+      "esperadas": 2.7
      }
     ],
     "jugadores_l": [
@@ -6464,7 +6500,7 @@
       "pos": "Defensa",
       "remates": 1.7,
       "al_arco": 0.5,
-      "marca": 0.152,
+      "marca": 0.153,
       "goles": 2,
       "xg": 2.4,
       "chance": 100,
@@ -6475,7 +6511,7 @@
       "pos": "Volante",
       "remates": 1.3,
       "al_arco": 0.4,
-      "marca": 0.119,
+      "marca": 0.12,
       "goles": 0,
       "xg": 1.9,
       "chance": 100,
@@ -6510,7 +6546,7 @@
       "pos": "Delantero",
       "remates": 2.0,
       "al_arco": 0.7,
-      "marca": 0.124,
+      "marca": 0.123,
       "goles": 1,
       "xg": 4.0,
       "chance": 100,
@@ -6584,7 +6620,7 @@
     "mas15": 0.61,
     "mas35": 0.15,
     "valla_l": 0.531,
-    "valla_v": 0.246,
+    "valla_v": 0.245,
     "corners": {
      "l": 5.1,
      "v": 3.7,
@@ -6741,7 +6777,7 @@
      "pj_pct": 56,
      "xgi_pct": 2,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 193
+     "hace_h": 195
     },
     {
      "n": "Gelhardt",
@@ -6753,7 +6789,7 @@
      "pj_pct": 10,
      "xgi_pct": 6,
      "news": "Lesión (muslo) - 50% de probabilidad de jugar",
-     "hace_h": 438
+     "hace_h": 440
     },
     {
      "n": "Iroegbunam",
@@ -6765,7 +6801,7 @@
      "pj_pct": 32,
      "xgi_pct": 3,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 459
+     "hace_h": 461
     }
    ],
    "ultima_hora": [],
@@ -6773,17 +6809,17 @@
     {
      "titulo": "207? 77? 42? Calculating how many points Man City could be deducted",
      "url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 8
+     "hace_h": 10
     },
     {
      "titulo": "Arsenal equaliser v Man City among VAR errors - panel",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 55
+     "hace_h": 57
     },
     {
      "titulo": "The unexpected and surprising details in the 958-page Man City document",
      "url": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 95
+     "hace_h": 97
     }
    ],
    "combinadas": {
@@ -7165,7 +7201,7 @@
      "pj_pct": 100,
      "xgi_pct": 3,
      "news": "Lesión (rodilla) - 50% de probabilidad de jugar",
-     "hace_h": 35
+     "hace_h": 37
     },
     {
      "n": "Gravenberch",
@@ -7177,7 +7213,7 @@
      "pj_pct": 27,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 913
+     "hace_h": 915
     }
    ],
    "bajas_v": [
@@ -7191,7 +7227,7 @@
      "pj_pct": 28,
      "xgi_pct": 5,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 480
+     "hace_h": 482
     }
    ],
    "ultima_hora": [
@@ -7206,34 +7242,34 @@
      "pj_pct": 100,
      "xgi_pct": 3,
      "news": "Lesión (rodilla) - 50% de probabilidad de jugar",
-     "hace_h": 35
+     "hace_h": 37
     }
    ],
    "noticias": [
     {
      "titulo": "Resurgent Wirtz named Premier League player of month",
      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 5
+     "hace_h": 7
     },
     {
      "titulo": "Bezos consortium wins approval to buy Liverpool stake",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 103
+     "hace_h": 105
     },
     {
      "titulo": "Late Gabriel header rescues point for Arsenal against Spurs",
      "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "hace_h": 120
     },
     {
      "titulo": "Are we finally seeing the best of De Zerbi's Spurs?",
      "url": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 114
+     "hace_h": 116
     },
     {
-     "titulo": "Arsenal performance 'incredible' but team must 'improve' - Arteta ",
-     "url": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "titulo": "Players are 'disappointed' and 'frustrated' after Arsenal draw - De Zerbi ",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cwy7rml7z65zo?at_medium=RSS&at_campaign=rss",
+     "hace_h": 120
     }
    ],
    "combinadas": {
@@ -7670,8 +7706,8 @@
      "asist": 0,
      "pj_pct": 67,
      "xgi_pct": 1,
-     "news": "Unspecified lesión - sin fecha de regreso",
-     "hace_h": 291
+     "news": "Lesión (cadera) - sin fecha de regreso",
+     "hace_h": 293
     },
     {
      "n": "Yalcouyé",
@@ -7682,8 +7718,8 @@
      "asist": 0,
      "pj_pct": 26,
      "xgi_pct": 5,
-     "news": "Unspecified lesión - sin fecha de regreso",
-     "hace_h": 435
+     "news": "Lesión (rodilla) - sin fecha de regreso",
+     "hace_h": 437
     }
    ],
    "bajas_v": [
@@ -7697,7 +7733,7 @@
      "pj_pct": 69,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 171
+     "hace_h": 173
     }
    ],
    "ultima_hora": [],
@@ -8105,7 +8141,7 @@
      "pj_pct": 79,
      "xgi_pct": 9,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 2 ene",
-     "hace_h": 214
+     "hace_h": 216
     },
     {
      "n": "Igor Jesus",
@@ -8117,7 +8153,7 @@
      "pj_pct": 42,
      "xgi_pct": 7,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 3
+     "hace_h": 5
     }
    ],
    "bajas_v": [],
@@ -8133,19 +8169,19 @@
      "pj_pct": 42,
      "xgi_pct": 7,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 3
+     "hace_h": 5
     }
    ],
    "noticias": [
     {
      "titulo": "Fulham lose King and Sessegnon for several weeks",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 6
+     "hace_h": 8
     },
     {
      "titulo": "Fulham twice come from behind to draw with Everton ",
      "url": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "hace_h": 120
     }
    ],
    "combinadas": {
@@ -8533,46 +8569,58 @@
     "xg_pp": 1.32,
     "xga_pp": 2.07
    },
-   "pH": 0.454,
-   "pD": 0.262,
-   "pA": 0.284,
+   "pH": 0.394,
+   "pD": 0.278,
+   "pA": 0.327,
    "modelo": [
-    0.454,
-    0.262,
-    0.284
+    0.394,
+    0.278,
+    0.327
    ],
    "mercado": null,
-   "over": 0.524,
-   "btts": 0.56,
+   "over": 0.473,
+   "btts": 0.528,
    "xg": [
-    1.58,
-    1.2
+    1.35,
+    1.22
    ],
    "marcadores": [
     [
      1,
      1,
-     0.124
-    ],
-    [
-     2,
-     1,
-     0.093
+     0.132
     ],
     [
      1,
      0,
-     0.092
+     0.097
+    ],
+    [
+     0,
+     1,
+     0.087
     ]
    ],
-   "confianza": "media",
+   "confianza": "baja",
    "cautela": 0.05,
    "claves": [
-    "Sunderland no tendría a titulares habituales: Xhaka.",
+    "Sunderland no tendría a titulares habituales: E.Le Fée, Xhaka.",
     "Dudas en Sunderland: Sadiki (75%), Reinildo (75%), Brobbey (75%).",
     "Dudas en Crystal Palace: Mitchell (75%)."
    ],
    "bajas_l": [
+    {
+     "n": "E.Le Fée",
+     "pos": "Volante",
+     "chance": 0,
+     "titular": true,
+     "goles": 3,
+     "asist": 1,
+     "pj_pct": 81,
+     "xgi_pct": 22,
+     "news": "Lesión (rodilla) - sin fecha de regreso",
+     "hace_h": 291
+    },
     {
      "n": "Xhaka",
      "pos": "Volante",
@@ -8583,7 +8631,7 @@
      "pj_pct": 65,
      "xgi_pct": 7,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 795
+     "hace_h": 797
     },
     {
      "n": "Sadiki",
@@ -8595,7 +8643,7 @@
      "pj_pct": 95,
      "xgi_pct": 4,
      "news": "Lesión (pantorrilla) - 75% de probabilidad de jugar",
-     "hace_h": 20
+     "hace_h": 22
     },
     {
      "n": "Reinildo",
@@ -8607,7 +8655,7 @@
      "pj_pct": 91,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 10
+     "hace_h": 12
     },
     {
      "n": "Brobbey",
@@ -8619,7 +8667,7 @@
      "pj_pct": 49,
      "xgi_pct": 16,
      "news": "Muscular lesión - 75% de probabilidad de jugar",
-     "hace_h": 750
+     "hace_h": 752
     },
     {
      "n": "Ballard",
@@ -8631,7 +8679,7 @@
      "pj_pct": 36,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 1844
+     "hace_h": 1846
     },
     {
      "n": "Alderete",
@@ -8643,7 +8691,7 @@
      "pj_pct": 17,
      "xgi_pct": 0,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 264
+     "hace_h": 266
     }
    ],
    "bajas_v": [
@@ -8657,7 +8705,7 @@
      "pj_pct": 87,
      "xgi_pct": 7,
      "news": "Lesión (rodilla) - 75% de probabilidad de jugar",
-     "hace_h": 193
+     "hace_h": 195
     }
    ],
    "ultima_hora": [
@@ -8672,7 +8720,7 @@
      "pj_pct": 95,
      "xgi_pct": 4,
      "news": "Lesión (pantorrilla) - 75% de probabilidad de jugar",
-     "hace_h": 20
+     "hace_h": 22
     },
     {
      "equipo": "Sunderland",
@@ -8685,61 +8733,31 @@
      "pj_pct": 91,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 10
+     "hace_h": 12
     }
    ],
    "noticias": [
     {
      "titulo": "Hume penalty earns Sunderland Tyne-Wear derby victory ",
      "url": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "hace_h": 120
     },
     {
      "titulo": "Were Sunderland 'lucky' with penalty decisions?",
      "url": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 114
+     "hace_h": 116
     }
    ],
    "combinadas": {
     "media": {
-     "p": 0.56,
-     "cuota": 1.79,
+     "p": 0.451,
+     "cuota": 2.22,
      "patas": [
       {
        "tipo": "goles",
-       "cod": "+1.5",
-       "txt": "Más de 1,5 goles",
-       "p": 0.77
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.56
-      }
-     ]
-    },
-    "arriesgada": {
-     "p": 0.251,
-     "cuota": 3.98,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "1X",
-       "txt": "Sunderland gana o empata",
-       "p": 0.716
-      },
-      {
-       "tipo": "goles",
-       "cod": "+1.5",
-       "txt": "Más de 1,5 goles",
-       "p": 0.77
-      },
-      {
-       "tipo": "btts",
-       "cod": "BTTS",
-       "txt": "Ambos marcan",
-       "p": 0.56
+       "cod": "-3.5",
+       "txt": "Menos de 3,5 goles",
+       "p": 0.743
       },
       {
        "tipo": "corners",
@@ -8754,22 +8772,46 @@
        "p": 0.76
       }
      ]
+    },
+    "arriesgada": {
+     "p": 0.251,
+     "cuota": 3.98,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+1.5",
+       "txt": "Más de 1,5 goles",
+       "p": 0.732
+      },
+      {
+       "tipo": "corners",
+       "cod": "-9.5",
+       "txt": "Menos de 9,5 corners",
+       "p": 0.6
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+3.5",
+       "txt": "Más de 3,5 tarjetas",
+       "p": 0.571
+      }
+     ]
     }
    },
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.85,
-      0.58
+      0.73,
+      0.59
      ],
-     "gol": 0.761,
-     "mas15": 0.419,
-     "local_marca": 0.572,
-     "visita_marca": 0.442,
+     "gol": 0.733,
+     "mas15": 0.38,
+     "local_marca": 0.517,
+     "visita_marca": 0.447,
      "resultado": [
-      0.392,
-      0.373,
-      0.235
+      0.344,
+      0.395,
+      0.261
      ],
      "marcador": [
       0,
@@ -8791,27 +8833,16 @@
       "por_partido": 4.7,
       "vallas": 0,
       "chance": 100,
-      "esperadas": 3.6
+      "esperadas": 3.4
      }
     ],
     "jugadores_l": [
      {
-      "n": "E.Le Fée",
-      "pos": "Volante",
-      "remates": 3.3,
-      "al_arco": 1.1,
-      "marca": 0.289,
-      "goles": 3,
-      "xg": 4.0,
-      "chance": 100,
-      "min_pct": 81
-     },
-     {
       "n": "Brobbey",
       "pos": "Delantero",
-      "remates": 2.6,
-      "al_arco": 0.9,
-      "marca": 0.237,
+      "remates": 2.4,
+      "al_arco": 0.8,
+      "marca": 0.207,
       "goles": 3,
       "xg": 4.2,
       "chance": 75,
@@ -8820,9 +8851,9 @@
      {
       "n": "Isidor",
       "pos": "Delantero",
-      "remates": 2.3,
-      "al_arco": 0.8,
-      "marca": 0.214,
+      "remates": 2.2,
+      "al_arco": 0.7,
+      "marca": 0.186,
       "goles": 2,
       "xg": 2.8,
       "chance": 100,
@@ -8831,9 +8862,9 @@
      {
       "n": "Hume",
       "pos": "Defensa",
-      "remates": 1.2,
+      "remates": 1.1,
       "al_arco": 0.4,
-      "marca": 0.113,
+      "marca": 0.098,
       "goles": 1,
       "xg": 1.4,
       "chance": 100,
@@ -8842,13 +8873,24 @@
      {
       "n": "Mukiele",
       "pos": "Defensa",
-      "remates": 0.8,
-      "al_arco": 0.3,
-      "marca": 0.08,
+      "remates": 0.7,
+      "al_arco": 0.2,
+      "marca": 0.069,
       "goles": 0,
       "xg": 1.0,
       "chance": 100,
       "min_pct": 83
+     },
+     {
+      "n": "N.Angulo",
+      "pos": "Volante",
+      "remates": 0.6,
+      "al_arco": 0.2,
+      "marca": 0.056,
+      "goles": 1,
+      "xg": 0.8,
+      "chance": 100,
+      "min_pct": 47
      }
     ],
     "jugadores_v": [
@@ -8857,7 +8899,7 @@
       "pos": "Delantero",
       "remates": 1.8,
       "al_arco": 0.6,
-      "marca": 0.187,
+      "marca": 0.189,
       "goles": 3,
       "xg": 3.2,
       "chance": 100,
@@ -8868,7 +8910,7 @@
       "pos": "Delantero",
       "remates": 1.5,
       "al_arco": 0.5,
-      "marca": 0.155,
+      "marca": 0.157,
       "goles": 3,
       "xg": 2.6,
       "chance": 100,
@@ -8879,7 +8921,7 @@
       "pos": "Volante",
       "remates": 1.3,
       "al_arco": 0.4,
-      "marca": 0.134,
+      "marca": 0.136,
       "goles": 3,
       "xg": 2.2,
       "chance": 100,
@@ -8890,7 +8932,7 @@
       "pos": "Delantero",
       "remates": 1.2,
       "al_arco": 0.4,
-      "marca": 0.13,
+      "marca": 0.132,
       "goles": 1,
       "xg": 2.1,
       "chance": 100,
@@ -8901,7 +8943,7 @@
       "pos": "Volante",
       "remates": 0.8,
       "al_arco": 0.3,
-      "marca": 0.086,
+      "marca": 0.087,
       "goles": 1,
       "xg": 1.4,
       "chance": 100,
@@ -8928,28 +8970,28 @@
       ]
      }
     ],
-    "mas15": 0.77,
-    "mas35": 0.302,
-    "valla_l": 0.302,
-    "valla_v": 0.207,
+    "mas15": 0.732,
+    "mas35": 0.257,
+    "valla_l": 0.296,
+    "valla_v": 0.259,
     "corners": {
-     "l": 5.5,
+     "l": 5.4,
      "v": 3.4,
      "total": 8.9,
      "lineas": {
-      "7.5": 0.646,
-      "8.5": 0.52,
-      "9.5": 0.397,
-      "10.5": 0.288,
-      "11.5": 0.199
+      "7.5": 0.643,
+      "8.5": 0.517,
+      "9.5": 0.394,
+      "10.5": 0.286,
+      "11.5": 0.197
      }
     },
     "remates": {
-     "l": 15.2,
+     "l": 14.2,
      "v": 10.7
     },
     "al_arco": {
-     "l": 5.0,
+     "l": 4.6,
      "v": 3.4
     },
     "tarjetas": {
@@ -9087,7 +9129,7 @@
      "pj_pct": 47,
      "xgi_pct": 11,
      "news": "Lesión (muslo) - Vuelve aprox. el 27 dic",
-     "hace_h": 1221
+     "hace_h": 1223
     }
    ],
    "bajas_v": [
@@ -9101,7 +9143,7 @@
      "pj_pct": 66,
      "xgi_pct": 3,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 117
+     "hace_h": 119
     },
     {
      "n": "Martinez",
@@ -9113,7 +9155,7 @@
      "pj_pct": 63,
      "xgi_pct": 3,
      "news": "Unspecified lesión - 25% de probabilidad de jugar",
-     "hace_h": 99
+     "hace_h": 101
     },
     {
      "n": "Yoro",
@@ -9125,7 +9167,7 @@
      "pj_pct": 50,
      "xgi_pct": 1,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 145
+     "hace_h": 147
     },
     {
      "n": "Rashford",
@@ -9137,7 +9179,7 @@
      "pj_pct": 28,
      "xgi_pct": 3,
      "news": "Lesión (cadera) - 75% de probabilidad de jugar",
-     "hace_h": 1246
+     "hace_h": 1248
     },
     {
      "n": "Baleba",
@@ -9149,7 +9191,7 @@
      "pj_pct": 18,
      "xgi_pct": 0,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 1 feb",
-     "hace_h": 908
+     "hace_h": 910
     }
    ],
    "ultima_hora": [],
@@ -9157,32 +9199,32 @@
     {
      "titulo": "Too late to sign Fernandes? FPL gameweek 15 dilemmas",
      "url": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 10
+     "hace_h": 12
     },
     {
      "titulo": "Arsenal equaliser v Man City among VAR errors - panel",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 55
+     "hace_h": 57
     },
     {
      "titulo": "Late Gabriel header rescues point for Arsenal against Spurs",
      "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 118
+     "hace_h": 120
     },
     {
      "titulo": "Coventry to file report over Man Utd delay",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
      "url": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 29
+     "hace_h": 31
     },
     {
      "titulo": "Pochettino criticises Premier League over Yoro injury",
      "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 98
+     "hace_h": 100
     }
    ],
    "combinadas": {

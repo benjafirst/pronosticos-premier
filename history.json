@@ -361,56 +361,50 @@
   "a": 4,
   "comb": {
    "arriesgada": {
-    "cuota": 4.0,
-    "p": 0.25,
+    "cuota": 3.98,
+    "p": 0.251,
     "patas": [
      {
-      "cod": "X2",
-      "p": 0.772,
+      "cod": "12",
+      "p": 0.725,
       "tipo": "res",
-      "txt": "Brentford gana o empata"
-     },
-     {
-      "cod": "-2.5",
-      "p": 0.554,
-      "tipo": "goles",
-      "txt": "Menos de 2,5 goles"
-     },
-     {
-      "cod": "+7.5",
-      "p": 0.693,
-      "tipo": "corners",
-      "txt": "Más de 7,5 corners"
-     },
-     {
-      "cod": "-5.5",
-      "p": 0.818,
-      "tipo": "tarjetas",
-      "txt": "Menos de 5,5 tarjetas"
-     }
-    ]
-   },
-   "media": {
-    "cuota": 2.2,
-    "p": 0.455,
-    "patas": [
-     {
-      "cod": "X2",
-      "p": 0.772,
-      "tipo": "res",
-      "txt": "Brentford gana o empata"
+      "txt": "No hay empate"
      },
      {
       "cod": "+1.5",
-      "p": 0.711,
+      "p": 0.705,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
      {
-      "cod": "-5.5",
-      "p": 0.818,
+      "cod": "+7.5",
+      "p": 0.703,
+      "tipo": "corners",
+      "txt": "Más de 7,5 corners"
+     },
+     {
+      "cod": "-4.5",
+      "p": 0.684,
       "tipo": "tarjetas",
-      "txt": "Menos de 5,5 tarjetas"
+      "txt": "Menos de 4,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.22,
+    "p": 0.451,
+    "patas": [
+     {
+      "cod": "-3.5",
+      "p": 0.772,
+      "tipo": "goles",
+      "txt": "Menos de 3,5 goles"
+     },
+     {
+      "cod": "+8.5",
+      "p": 0.584,
+      "tipo": "corners",
+      "txt": "Más de 8,5 corners"
      }
     ]
    }
@@ -422,9 +416,9 @@
    1,
    1
   ],
-  "pA": 0.434,
-  "pD": 0.27,
-  "pH": 0.295,
+  "pA": 0.431,
+  "pD": 0.271,
+  "pH": 0.297,
   "v": "Brentford"
  },
  "146": {
@@ -789,80 +783,74 @@
   "a": 18,
   "comb": {
    "arriesgada": {
-    "cuota": 3.71,
-    "p": 0.27,
+    "cuota": 3.99,
+    "p": 0.25,
     "patas": [
      {
       "cod": "12",
-      "p": 0.684,
+      "p": 0.677,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "-2.5",
-      "p": 0.661,
+      "p": 0.694,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.582,
+      "p": 0.618,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
      {
-      "cod": "-11.5",
-      "p": 0.887,
+      "cod": "-8.5",
+      "p": 0.619,
       "tipo": "corners",
-      "txt": "Menos de 11,5 corners"
-     },
-     {
-      "cod": "-5.5",
-      "p": 0.789,
-      "tipo": "tarjetas",
-      "txt": "Menos de 5,5 tarjetas"
+      "txt": "Menos de 8,5 corners"
      }
     ]
    },
    "media": {
-    "cuota": 2.17,
-    "p": 0.461,
+    "cuota": 2.19,
+    "p": 0.456,
     "patas": [
      {
       "cod": "-2.5",
-      "p": 0.661,
+      "p": 0.694,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.582,
+      "p": 0.618,
       "tipo": "btts",
       "txt": "No marcan los dos"
+     },
+     {
+      "cod": "-10.5",
+      "p": 0.821,
+      "tipo": "corners",
+      "txt": "Menos de 10,5 corners"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.52,
+    "p": 0.657,
+    "patas": [
+     {
+      "cod": "X2",
+      "p": 0.741,
+      "tipo": "res",
+      "txt": "Nottingham Forest gana o empata"
      },
      {
       "cod": "-11.5",
       "p": 0.887,
       "tipo": "corners",
       "txt": "Menos de 11,5 corners"
-     }
-    ]
-   },
-   "segura": {
-    "cuota": 1.5,
-    "p": 0.668,
-    "patas": [
-     {
-      "cod": "-3.5",
-      "p": 0.846,
-      "tipo": "goles",
-      "txt": "Menos de 3,5 goles"
-     },
-     {
-      "cod": "-5.5",
-      "p": 0.789,
-      "tipo": "tarjetas",
-      "txt": "Menos de 5,5 tarjetas"
      }
     ]
    }
@@ -871,12 +859,12 @@
   "h": 20,
   "l": "Sunderland",
   "marcador": [
-   1,
+   0,
    1
   ],
-  "pA": 0.429,
-  "pD": 0.304,
-  "pH": 0.266,
+  "pA": 0.437,
+  "pD": 0.306,
+  "pH": 0.258,
   "v": "Nottingham Forest"
  },
  "151": {
@@ -1234,7 +1222,7 @@
      },
      {
       "cod": "NOBTTS",
-      "p": 0.64,
+      "p": 0.641,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
@@ -1258,7 +1246,7 @@
      },
      {
       "cod": "NOBTTS",
-      "p": 0.64,
+      "p": 0.641,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
@@ -1555,22 +1543,34 @@
     "p": 0.251,
     "patas": [
      {
-      "cod": "1X",
-      "p": 0.716,
-      "tipo": "res",
-      "txt": "Sunderland gana o empata"
-     },
-     {
       "cod": "+1.5",
-      "p": 0.77,
+      "p": 0.732,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
      {
-      "cod": "BTTS",
-      "p": 0.56,
-      "tipo": "btts",
-      "txt": "Ambos marcan"
+      "cod": "-9.5",
+      "p": 0.6,
+      "tipo": "corners",
+      "txt": "Menos de 9,5 corners"
+     },
+     {
+      "cod": "+3.5",
+      "p": 0.571,
+      "tipo": "tarjetas",
+      "txt": "Más de 3,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.22,
+    "p": 0.451,
+    "patas": [
+     {
+      "cod": "-3.5",
+      "p": 0.743,
+      "tipo": "goles",
+      "txt": "Menos de 3,5 goles"
      },
      {
       "cod": "-11.5",
@@ -1585,24 +1585,6 @@
       "txt": "Menos de 5,5 tarjetas"
      }
     ]
-   },
-   "media": {
-    "cuota": 1.79,
-    "p": 0.56,
-    "patas": [
-     {
-      "cod": "+1.5",
-      "p": 0.77,
-      "tipo": "goles",
-      "txt": "Más de 1,5 goles"
-     },
-     {
-      "cod": "BTTS",
-      "p": 0.56,
-      "tipo": "btts",
-      "txt": "Ambos marcan"
-     }
-    ]
    }
   },
   "f": "2026-12-20T14:00:00+00:00",
@@ -1612,9 +1594,9 @@
    1,
    1
   ],
-  "pA": 0.284,
-  "pD": 0.262,
-  "pH": 0.454,
+  "pA": 0.327,
+  "pD": 0.278,
+  "pH": 0.394,
   "v": "Crystal Palace"
  }
 }
