@@ -19,13 +19,16 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        continue-on-error: true
 
       - uses: actions/setup-python@v5
+        continue-on-error: true
         with:
           python-version: "3.12"
 
@@ -52,13 +55,18 @@ jobs:
           git push
 
       - name: Preparar pagina
+        continue-on-error: true
         run: |
           mkdir -p _site
           cp index.html data*.json competiciones.json _site/ 2>/dev/null || cp index.html data.json _site/
 
+      # Si GitHub falla al publicar, la página queda como estaba y no se envían correos de error
       - uses: actions/configure-pages@v5
+        continue-on-error: true
       - uses: actions/upload-pages-artifact@v3
+        continue-on-error: true
         with:
           path: _site
       - id: deploy
+        continue-on-error: true
         uses: actions/deploy-pages@v4
