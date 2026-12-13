@@ -122,7 +122,7 @@
    },
    "segura": {
     "cuota": 1.54,
-    "p": 0.65,
+    "p": 0.651,
     "patas": [
      {
       "cod": "1X",
@@ -782,8 +782,8 @@
   "a": 18,
   "comb": {
    "arriesgada": {
-    "cuota": 4.0,
-    "p": 0.25,
+    "cuota": 3.87,
+    "p": 0.258,
     "patas": [
      {
       "cod": "12",
@@ -793,55 +793,61 @@
      },
      {
       "cod": "-2.5",
-      "p": 0.692,
+      "p": 0.687,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.618,
+      "p": 0.611,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
      {
-      "cod": "-8.5",
-      "p": 0.619,
+      "cod": "-11.5",
+      "p": 0.887,
       "tipo": "corners",
-      "txt": "Menos de 8,5 corners"
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.726,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
      }
     ]
    },
    "media": {
-    "cuota": 2.2,
-    "p": 0.455,
+    "cuota": 2.06,
+    "p": 0.486,
     "patas": [
      {
       "cod": "-2.5",
-      "p": 0.692,
+      "p": 0.687,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.618,
+      "p": 0.611,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
      {
-      "cod": "-10.5",
-      "p": 0.821,
+      "cod": "-11.5",
+      "p": 0.887,
       "tipo": "corners",
-      "txt": "Menos de 10,5 corners"
+      "txt": "Menos de 11,5 corners"
      }
     ]
    },
    "segura": {
-    "cuota": 1.51,
-    "p": 0.663,
+    "cuota": 1.53,
+    "p": 0.654,
     "patas": [
      {
       "cod": "X2",
-      "p": 0.748,
+      "p": 0.737,
       "tipo": "res",
       "txt": "Nottingham Forest gana o empata"
      },
@@ -861,9 +867,9 @@
    0,
    1
   ],
-  "pA": 0.438,
+  "pA": 0.437,
   "pD": 0.305,
-  "pH": 0.256,
+  "pH": 0.258,
   "v": "Nottingham Forest"
  },
  "151": {
@@ -1116,18 +1122,18 @@
   "a": 12,
   "comb": {
    "arriesgada": {
-    "cuota": 4.0,
+    "cuota": 3.99,
     "p": 0.25,
     "patas": [
      {
       "cod": "1",
-      "p": 0.743,
+      "p": 0.744,
       "tipo": "res",
       "txt": "Gana Brighton"
      },
      {
       "cod": "+2.5",
-      "p": 0.629,
+      "p": 0.63,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
@@ -1147,17 +1153,17 @@
    },
    "media": {
     "cuota": 2.22,
-    "p": 0.45,
+    "p": 0.451,
     "patas": [
      {
       "cod": "12",
-      "p": 0.835,
+      "p": 0.836,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+2.5",
-      "p": 0.629,
+      "p": 0.63,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
@@ -1175,7 +1181,7 @@
     "patas": [
      {
       "cod": "1",
-      "p": 0.743,
+      "p": 0.744,
       "tipo": "res",
       "txt": "Gana Brighton"
      },
@@ -1196,8 +1202,8 @@
    0
   ],
   "pA": 0.092,
-  "pD": 0.165,
-  "pH": 0.743,
+  "pD": 0.164,
+  "pH": 0.744,
   "v": "Ipswich Town"
  },
  "155": {
@@ -1608,32 +1614,26 @@
   "a": 8,
   "comb": {
    "arriesgada": {
-    "cuota": 3.99,
-    "p": 0.251,
+    "cuota": 3.97,
+    "p": 0.252,
     "patas": [
      {
-      "cod": "X2",
-      "p": 0.617,
-      "tipo": "res",
-      "txt": "Crystal Palace gana o empata"
-     },
-     {
       "cod": "-3.5",
-      "p": 0.743,
+      "p": 0.735,
       "tipo": "goles",
       "txt": "Menos de 3,5 goles"
      },
      {
-      "cod": "-10.5",
-      "p": 0.709,
+      "cod": "-9.5",
+      "p": 0.6,
       "tipo": "corners",
-      "txt": "Menos de 10,5 corners"
+      "txt": "Menos de 9,5 corners"
      },
      {
-      "cod": "-5.5",
-      "p": 0.76,
+      "cod": "+3.5",
+      "p": 0.571,
       "tipo": "tarjetas",
-      "txt": "Menos de 5,5 tarjetas"
+      "txt": "Más de 3,5 tarjetas"
      }
     ]
    },
@@ -1642,22 +1642,16 @@
     "p": 0.451,
     "patas": [
      {
+      "cod": "X2",
+      "p": 0.602,
+      "tipo": "res",
+      "txt": "Crystal Palace gana o empata"
+     },
+     {
       "cod": "-3.5",
-      "p": 0.743,
+      "p": 0.735,
       "tipo": "goles",
       "txt": "Menos de 3,5 goles"
-     },
-     {
-      "cod": "-11.5",
-      "p": 0.799,
-      "tipo": "corners",
-      "txt": "Menos de 11,5 corners"
-     },
-     {
-      "cod": "-5.5",
-      "p": 0.76,
-      "tipo": "tarjetas",
-      "txt": "Menos de 5,5 tarjetas"
      }
     ]
    }
@@ -1669,9 +1663,9 @@
    1,
    1
   ],
-  "pA": 0.336,
-  "pD": 0.279,
-  "pH": 0.385,
+  "pA": 0.325,
+  "pD": 0.276,
+  "pH": 0.399,
   "v": "Crystal Palace"
  }
 }
