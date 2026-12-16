@@ -927,7 +927,7 @@
     "patas": [
      {
       "cod": "1",
-      "p": 0.717,
+      "p": 0.716,
       "tipo": "res",
       "txt": "Gana Arsenal"
      },
@@ -1767,5 +1767,81 @@
   "pD": 0.271,
   "pH": 0.403,
   "v": "Crystal Palace"
+ },
+ "161": {
+  "a": 13,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.91,
+    "p": 0.256,
+    "patas": [
+     {
+      "cod": "X2",
+      "p": 0.579,
+      "tipo": "res",
+      "txt": "Leeds United gana o empata"
+     },
+     {
+      "cod": "-2.5",
+      "p": 0.557,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.697,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.19,
+    "p": 0.456,
+    "patas": [
+     {
+      "cod": "X2",
+      "p": 0.579,
+      "tipo": "res",
+      "txt": "Leeds United gana o empata"
+     },
+     {
+      "cod": "-3.5",
+      "p": 0.768,
+      "tipo": "goles",
+      "txt": "Menos de 3,5 goles"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.47,
+    "p": 0.679,
+    "patas": [
+     {
+      "cod": "-11.5",
+      "p": 0.842,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.806,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   }
+  },
+  "f": "2026-12-26T12:30:00+00:00",
+  "h": 2,
+  "l": "Aston Villa",
+  "marcador": [
+   1,
+   1
+  ],
+  "pA": 0.296,
+  "pD": 0.283,
+  "pH": 0.421,
+  "v": "Leeds United"
  }
 }
