@@ -922,7 +922,7 @@
   "a": 16,
   "comb": {
    "arriesgada": {
-    "cuota": 3.97,
+    "cuota": 3.98,
     "p": 0.252,
     "patas": [
      {
@@ -2165,6 +2165,76 @@
   "pD": 0.221,
   "pH": 0.192,
   "v": "Brentford"
+ },
+ "169": {
+  "a": 15,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.96,
+    "p": 0.253,
+    "patas": [
+     {
+      "cod": "1X",
+      "p": 0.565,
+      "tipo": "res",
+      "txt": "Newcastle gana o empata"
+     },
+     {
+      "cod": "+1.5",
+      "p": 0.781,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.576,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.71,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.1,
+    "p": 0.477,
+    "patas": [
+     {
+      "cod": "+1.5",
+      "p": 0.781,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.576,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.828,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   }
+  },
+  "f": "2026-12-26T20:00:00+00:00",
+  "h": 17,
+  "l": "Newcastle",
+  "marcador": [
+   1,
+   1
+  ],
+  "pA": 0.43,
+  "pD": 0.26,
+  "pH": 0.309,
+  "v": "Manchester City"
  },
  "170": {
   "a": 3,
