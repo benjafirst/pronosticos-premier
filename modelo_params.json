@@ -1,9 +1,9 @@
 {
  "version": "790c97a2e884",
- "entrenado": "2026-12-09T15:24:39.714514+00:00",
- "partidos": 1280,
- "evaluados": 1180,
- "prueba_n": 354,
+ "entrenado": "2026-12-16T15:52:05.676972+00:00",
+ "partidos": 1290,
+ "evaluados": 1190,
+ "prueba_n": 357,
  "half_life": 400,
  "prior_games": 4,
  "rho": -0.05,
@@ -15,76 +15,76 @@
  "corners": {
   "escala": 0.96,
   "dispersion": 1.15,
-  "n": 1180,
-  "mejora_prueba": 0.0049,
+  "n": 1190,
+  "mejora_prueba": 0.0046,
   "dominio": 0.05
  },
  "tarjetas": {
   "escala": 1.0,
   "dispersion": 1.15,
-  "n": 1180,
+  "n": 1190,
   "mejora_prueba": 0.0,
   "arbitro": 0,
   "parejo": 0
  },
  "metricas": {
   "antes": {
-   "logloss": 1.0453,
-   "brier": 0.6307,
-   "aciertos": 0.466
+   "logloss": 1.05,
+   "brier": 0.6342,
+   "aciertos": 0.459
   },
   "ahora": {
-   "logloss": 1.0453,
-   "brier": 0.6307,
-   "aciertos": 0.466
+   "logloss": 1.05,
+   "brier": 0.6342,
+   "aciertos": 0.459
   },
   "mercado": {
-   "logloss": 1.0468,
-   "brier": 0.632,
-   "aciertos": 0.463
+   "logloss": 1.0526,
+   "brier": 0.6362,
+   "aciertos": 0.454
   },
   "over25": {
    "dice": 0.514,
-   "paso": 0.517
+   "paso": 0.521
   }
  },
  "confiabilidad": [
   {
    "rango": "10-20%",
-   "n": 123,
-   "dice": 0.164,
-   "paso": 0.187
+   "n": 122,
+   "dice": 0.165,
+   "paso": 0.189
   },
   {
    "rango": "20-30%",
-   "n": 473,
+   "n": 480,
    "dice": 0.253,
-   "paso": 0.3
+   "paso": 0.302
   },
   {
    "rango": "30-40%",
-   "n": 151,
-   "dice": 0.348,
+   "n": 148,
+   "dice": 0.346,
    "paso": 0.318
   },
   {
    "rango": "40-50%",
-   "n": 134,
+   "n": 139,
    "dice": 0.449,
-   "paso": 0.343
+   "paso": 0.345
   },
   {
    "rango": "50-60%",
-   "n": 101,
+   "n": 103,
    "dice": 0.55,
-   "paso": 0.525
+   "paso": 0.515
   },
   {
    "rango": "60-70%",
-   "n": 48,
-   "dice": 0.64,
-   "paso": 0.604
+   "n": 47,
+   "dice": 0.639,
+   "paso": 0.596
   }
  ],
- "segundos": 33
+ "segundos": 27
 }
