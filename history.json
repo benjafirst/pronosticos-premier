@@ -1999,7 +1999,7 @@
      },
      {
       "cod": "NOBTTS",
-      "p": 0.557,
+      "p": 0.556,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
@@ -2023,7 +2023,7 @@
      },
      {
       "cod": "NOBTTS",
-      "p": 0.557,
+      "p": 0.556,
       "tipo": "btts",
       "txt": "No marcan los dos"
      }
@@ -2229,6 +2229,76 @@
   "pD": 0.221,
   "pH": 0.192,
   "v": "Brentford"
+ },
+ "168": {
+  "a": 18,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.96,
+    "p": 0.253,
+    "patas": [
+     {
+      "cod": "1X",
+      "p": 0.625,
+      "tipo": "res",
+      "txt": "Manchester United gana o empata"
+     },
+     {
+      "cod": "+1.5",
+      "p": 0.787,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.586,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "-4.5",
+      "p": 0.647,
+      "tipo": "tarjetas",
+      "txt": "Menos de 4,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.16,
+    "p": 0.463,
+    "patas": [
+     {
+      "cod": "+1.5",
+      "p": 0.787,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.586,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.789,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
+     }
+    ]
+   }
+  },
+  "f": "2026-12-27T16:30:00+00:00",
+  "h": 16,
+  "l": "Manchester United",
+  "marcador": [
+   1,
+   1
+  ],
+  "pA": 0.371,
+  "pD": 0.262,
+  "pH": 0.367,
+  "v": "Nottingham Forest"
  },
  "169": {
   "a": 15,
