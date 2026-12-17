@@ -1356,72 +1356,66 @@
   "a": 10,
   "comb": {
    "arriesgada": {
-    "cuota": 3.97,
-    "p": 0.252,
+    "cuota": 3.95,
+    "p": 0.253,
     "patas": [
      {
       "cod": "12",
-      "p": 0.707,
+      "p": 0.696,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "-2.5",
-      "p": 0.671,
+      "p": 0.69,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.636,
+      "p": 0.642,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
      {
-      "cod": "-10.5",
-      "p": 0.72,
+      "cod": "-9.5",
+      "p": 0.612,
       "tipo": "corners",
-      "txt": "Menos de 10,5 corners"
-     },
-     {
-      "cod": "-5.5",
-      "p": 0.857,
-      "tipo": "tarjetas",
-      "txt": "Menos de 5,5 tarjetas"
+      "txt": "Menos de 9,5 corners"
      }
     ]
    },
    "media": {
-    "cuota": 2.13,
-    "p": 0.468,
+    "cuota": 2.2,
+    "p": 0.454,
     "patas": [
      {
       "cod": "-2.5",
-      "p": 0.671,
+      "p": 0.69,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.636,
+      "p": 0.642,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
      {
-      "cod": "-5.5",
-      "p": 0.857,
-      "tipo": "tarjetas",
-      "txt": "Menos de 5,5 tarjetas"
+      "cod": "-11.5",
+      "p": 0.808,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
      }
     ]
    },
    "segura": {
-    "cuota": 1.5,
-    "p": 0.668,
+    "cuota": 1.52,
+    "p": 0.657,
     "patas": [
      {
       "cod": "1X",
-      "p": 0.827,
+      "p": 0.813,
       "tipo": "res",
       "txt": "Leeds United gana o empata"
      },
@@ -1441,9 +1435,9 @@
    1,
    0
   ],
-  "pA": 0.174,
-  "pD": 0.293,
-  "pH": 0.534,
+  "pA": 0.191,
+  "pD": 0.304,
+  "pH": 0.505,
   "v": "Fulham"
  },
  "157": {
@@ -1778,18 +1772,18 @@
   "a": 13,
   "comb": {
    "arriesgada": {
-    "cuota": 3.91,
-    "p": 0.256,
+    "cuota": 3.92,
+    "p": 0.255,
     "patas": [
      {
       "cod": "X2",
-      "p": 0.579,
+      "p": 0.56,
       "tipo": "res",
       "txt": "Leeds United gana o empata"
      },
      {
       "cod": "-2.5",
-      "p": 0.557,
+      "p": 0.568,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
@@ -1802,38 +1796,38 @@
     ]
    },
    "media": {
-    "cuota": 2.19,
-    "p": 0.456,
+    "cuota": 2.22,
+    "p": 0.451,
     "patas": [
      {
       "cod": "X2",
-      "p": 0.579,
+      "p": 0.56,
       "tipo": "res",
       "txt": "Leeds United gana o empata"
-     },
-     {
-      "cod": "-3.5",
-      "p": 0.768,
-      "tipo": "goles",
-      "txt": "Menos de 3,5 goles"
-     }
-    ]
-   },
-   "segura": {
-    "cuota": 1.47,
-    "p": 0.679,
-    "patas": [
-     {
-      "cod": "-11.5",
-      "p": 0.842,
-      "tipo": "corners",
-      "txt": "Menos de 11,5 corners"
      },
      {
       "cod": "+2.5",
       "p": 0.806,
       "tipo": "tarjetas",
       "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.53,
+    "p": 0.655,
+    "patas": [
+     {
+      "cod": "-3.5",
+      "p": 0.777,
+      "tipo": "goles",
+      "txt": "Menos de 3,5 goles"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.842,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
      }
     ]
    }
@@ -1845,9 +1839,9 @@
    1,
    1
   ],
-  "pA": 0.296,
-  "pD": 0.283,
-  "pH": 0.421,
+  "pA": 0.276,
+  "pD": 0.284,
+  "pH": 0.44,
   "v": "Leeds United"
  },
  "162": {
