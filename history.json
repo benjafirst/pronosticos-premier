@@ -922,18 +922,18 @@
   "a": 16,
   "comb": {
    "arriesgada": {
-    "cuota": 3.98,
-    "p": 0.252,
+    "cuota": 4.0,
+    "p": 0.25,
     "patas": [
      {
       "cod": "1",
-      "p": 0.716,
+      "p": 0.714,
       "tipo": "res",
       "txt": "Gana Arsenal"
      },
      {
       "cod": "+2.5",
-      "p": 0.623,
+      "p": 0.622,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
@@ -952,18 +952,18 @@
     ]
    },
    "media": {
-    "cuota": 2.1,
-    "p": 0.476,
+    "cuota": 2.11,
+    "p": 0.474,
     "patas": [
      {
       "cod": "12",
-      "p": 0.824,
+      "p": 0.823,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+2.5",
-      "p": 0.623,
+      "p": 0.622,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
@@ -977,11 +977,11 @@
    },
    "segura": {
     "cuota": 1.51,
-    "p": 0.662,
+    "p": 0.661,
     "patas": [
      {
       "cod": "1X",
-      "p": 0.893,
+      "p": 0.891,
       "tipo": "res",
       "txt": "Arsenal gana o empata"
      },
@@ -1001,9 +1001,9 @@
    2,
    0
   ],
-  "pA": 0.114,
-  "pD": 0.18,
-  "pH": 0.706,
+  "pA": 0.115,
+  "pD": 0.182,
+  "pH": 0.703,
   "v": "Manchester United"
  },
  "152": {
@@ -1045,7 +1045,7 @@
     "patas": [
      {
       "cod": "1",
-      "p": 0.679,
+      "p": 0.678,
       "tipo": "res",
       "txt": "Gana Bournemouth"
      },
@@ -1085,7 +1085,7 @@
   ],
   "pA": 0.128,
   "pD": 0.194,
-  "pH": 0.679,
+  "pH": 0.678,
   "v": "Coventry City"
  },
  "153": {
@@ -1694,40 +1694,22 @@
     "p": 0.251,
     "patas": [
      {
-      "cod": "X2",
-      "p": 0.61,
+      "cod": "1X",
+      "p": 0.683,
       "tipo": "res",
-      "txt": "Crystal Palace gana o empata"
+      "txt": "Sunderland gana o empata"
      },
      {
-      "cod": "-3.5",
-      "p": 0.721,
+      "cod": "+1.5",
+      "p": 0.768,
       "tipo": "goles",
-      "txt": "Menos de 3,5 goles"
+      "txt": "Más de 1,5 goles"
      },
      {
-      "cod": "-10.5",
-      "p": 0.742,
-      "tipo": "corners",
-      "txt": "Menos de 10,5 corners"
-     },
-     {
-      "cod": "+2.5",
-      "p": 0.755,
-      "tipo": "tarjetas",
-      "txt": "Más de 2,5 tarjetas"
-     }
-    ]
-   },
-   "media": {
-    "cuota": 2.22,
-    "p": 0.45,
-    "patas": [
-     {
-      "cod": "-3.5",
-      "p": 0.721,
-      "tipo": "goles",
-      "txt": "Menos de 3,5 goles"
+      "cod": "BTTS",
+      "p": 0.563,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
      },
      {
       "cod": "-11.5",
@@ -1742,6 +1724,30 @@
       "txt": "Más de 2,5 tarjetas"
      }
     ]
+   },
+   "media": {
+    "cuota": 2.15,
+    "p": 0.465,
+    "patas": [
+     {
+      "cod": "+1.5",
+      "p": 0.768,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.563,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.826,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     }
+    ]
    }
   },
   "f": "2026-12-20T14:00:00+00:00",
@@ -1751,9 +1757,9 @@
    1,
    1
   ],
-  "pA": 0.335,
-  "pD": 0.273,
-  "pH": 0.392,
+  "pA": 0.315,
+  "pD": 0.266,
+  "pH": 0.419,
   "v": "Crystal Palace"
  },
  "161": {
@@ -1988,50 +1994,50 @@
   "a": 20,
   "comb": {
    "arriesgada": {
-    "cuota": 3.89,
-    "p": 0.257,
+    "cuota": 3.96,
+    "p": 0.253,
     "patas": [
      {
       "cod": "12",
-      "p": 0.719,
+      "p": 0.718,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
-      "cod": "-2.5",
-      "p": 0.613,
+      "cod": "+1.5",
+      "p": 0.677,
       "tipo": "goles",
-      "txt": "Menos de 2,5 goles"
-     },
-     {
-      "cod": "NOBTTS",
-      "p": 0.575,
-      "tipo": "btts",
-      "txt": "No marcan los dos"
+      "txt": "Más de 1,5 goles"
      },
      {
       "cod": "+7.5",
       "p": 0.693,
       "tipo": "corners",
       "txt": "Más de 7,5 corners"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.729,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
      }
     ]
    },
    "media": {
-    "cuota": 2.06,
-    "p": 0.484,
+    "cuota": 2.22,
+    "p": 0.45,
     "patas": [
      {
-      "cod": "-2.5",
-      "p": 0.613,
+      "cod": "+1.5",
+      "p": 0.677,
       "tipo": "goles",
-      "txt": "Menos de 2,5 goles"
+      "txt": "Más de 1,5 goles"
      },
      {
-      "cod": "NOBTTS",
-      "p": 0.575,
-      "tipo": "btts",
-      "txt": "No marcan los dos"
+      "cod": "-10.5",
+      "p": 0.664,
+      "tipo": "corners",
+      "txt": "Menos de 10,5 corners"
      }
     ]
    }
@@ -2043,9 +2049,9 @@
    1,
    0
   ],
-  "pA": 0.205,
-  "pD": 0.282,
-  "pH": 0.513,
+  "pA": 0.23,
+  "pD": 0.283,
+  "pH": 0.488,
   "v": "Sunderland"
  },
  "165": {
