@@ -1092,18 +1092,18 @@
   "a": 17,
   "comb": {
    "arriesgada": {
-    "cuota": 3.99,
-    "p": 0.251,
+    "cuota": 3.96,
+    "p": 0.253,
     "patas": [
      {
       "cod": "1",
-      "p": 0.57,
+      "p": 0.574,
       "tipo": "res",
       "txt": "Gana Brentford"
      },
      {
       "cod": "+1.5",
-      "p": 0.774,
+      "p": 0.775,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
@@ -1122,30 +1122,42 @@
     ]
    },
    "media": {
-    "cuota": 2.16,
-    "p": 0.464,
+    "cuota": 2.21,
+    "p": 0.452,
     "patas": [
      {
-      "cod": "1",
-      "p": 0.57,
+      "cod": "1X",
+      "p": 0.811,
       "tipo": "res",
-      "txt": "Gana Brentford"
+      "txt": "Brentford gana o empata"
      },
      {
       "cod": "+1.5",
-      "p": 0.774,
+      "p": 0.775,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.817,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.866,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
      }
     ]
    },
    "segura": {
-    "cuota": 1.52,
-    "p": 0.659,
+    "cuota": 1.51,
+    "p": 0.66,
     "patas": [
      {
       "cod": "12",
-      "p": 0.762,
+      "p": 0.763,
       "tipo": "res",
       "txt": "No hay empate"
      },
@@ -1165,27 +1177,27 @@
    1,
    1
   ],
-  "pA": 0.251,
-  "pD": 0.249,
-  "pH": 0.5,
+  "pA": 0.25,
+  "pD": 0.248,
+  "pH": 0.501,
   "v": "Newcastle"
  },
  "154": {
   "a": 12,
   "comb": {
    "arriesgada": {
-    "cuota": 3.92,
-    "p": 0.255,
+    "cuota": 3.93,
+    "p": 0.254,
     "patas": [
      {
       "cod": "1",
-      "p": 0.754,
+      "p": 0.753,
       "tipo": "res",
       "txt": "Gana Brighton"
      },
      {
       "cod": "+2.5",
-      "p": 0.633,
+      "p": 0.632,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
@@ -1205,17 +1217,17 @@
    },
    "media": {
     "cuota": 2.2,
-    "p": 0.455,
+    "p": 0.454,
     "patas": [
      {
       "cod": "12",
-      "p": 0.841,
+      "p": 0.84,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+2.5",
-      "p": 0.633,
+      "p": 0.632,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
@@ -1228,12 +1240,12 @@
     ]
    },
    "segura": {
-    "cuota": 1.51,
-    "p": 0.662,
+    "cuota": 1.52,
+    "p": 0.66,
     "patas": [
      {
       "cod": "1",
-      "p": 0.754,
+      "p": 0.753,
       "tipo": "res",
       "txt": "Gana Brighton"
      },
@@ -1253,9 +1265,9 @@
    2,
    0
   ],
-  "pA": 0.103,
+  "pA": 0.104,
   "pD": 0.168,
-  "pH": 0.729,
+  "pH": 0.728,
   "v": "Ipswich Town"
  },
  "155": {
@@ -1284,10 +1296,10 @@
       "txt": "Ambos marcan"
      },
      {
-      "cod": "-10.5",
+      "cod": "+8.5",
       "p": 0.618,
       "tipo": "corners",
-      "txt": "Menos de 10,5 corners"
+      "txt": "Más de 8,5 corners"
      },
      {
       "cod": "+3.5",
@@ -2069,7 +2081,7 @@
      },
      {
       "cod": "-2.5",
-      "p": 0.594,
+      "p": 0.595,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
@@ -2093,7 +2105,7 @@
     "patas": [
      {
       "cod": "-2.5",
-      "p": 0.594,
+      "p": 0.595,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
@@ -2107,7 +2119,7 @@
    },
    "segura": {
     "cuota": 1.53,
-    "p": 0.652,
+    "p": 0.653,
     "patas": [
      {
       "cod": "-3.5",
@@ -2131,9 +2143,9 @@
    0,
    1
   ],
-  "pA": 0.512,
-  "pD": 0.278,
-  "pH": 0.21,
+  "pA": 0.508,
+  "pD": 0.279,
+  "pH": 0.213,
   "v": "Brighton"
  },
  "166": {
@@ -2227,7 +2239,7 @@
     "patas": [
      {
       "cod": "12",
-      "p": 0.782,
+      "p": 0.783,
       "tipo": "res",
       "txt": "No hay empate"
      },
@@ -2239,7 +2251,7 @@
      },
      {
       "cod": "BTTS",
-      "p": 0.573,
+      "p": 0.571,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
@@ -2258,8 +2270,8 @@
     ]
    },
    "media": {
-    "cuota": 2.12,
-    "p": 0.471,
+    "cuota": 2.13,
+    "p": 0.47,
     "patas": [
      {
       "cod": "+2.5",
@@ -2269,7 +2281,7 @@
      },
      {
       "cod": "BTTS",
-      "p": 0.573,
+      "p": 0.571,
       "tipo": "btts",
       "txt": "Ambos marcan"
      }
@@ -2277,17 +2289,17 @@
    },
    "segura": {
     "cuota": 1.53,
-    "p": 0.653,
+    "p": 0.654,
     "patas": [
      {
       "cod": "12",
-      "p": 0.782,
+      "p": 0.783,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+1.5",
-      "p": 0.821,
+      "p": 0.822,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      }
@@ -2301,9 +2313,9 @@
    1,
    1
   ],
-  "pA": 0.592,
-  "pD": 0.22,
-  "pH": 0.188,
+  "pA": 0.604,
+  "pD": 0.217,
+  "pH": 0.18,
   "v": "Brentford"
  },
  "168": {
