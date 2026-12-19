@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T18:52:15.567904+00:00",
+ "actualizado": "2026-12-19T19:44:22.982251+00:00",
  "tabla": [
   {
    "n": "Arsenal",
@@ -24,6 +24,17 @@
    "forma": "DWDDW"
   },
   {
+   "n": "Liverpool",
+   "pj": 16,
+   "g": 8,
+   "e": 5,
+   "p": 3,
+   "gf": 23,
+   "gc": 16,
+   "pts": 29,
+   "forma": "DWLDW"
+  },
+  {
    "n": "Brighton",
    "pj": 15,
    "g": 8,
@@ -44,17 +55,6 @@
    "gc": 12,
    "pts": 27,
    "forma": "WLWDW"
-  },
-  {
-   "n": "Liverpool",
-   "pj": 15,
-   "g": 7,
-   "e": 5,
-   "p": 3,
-   "gf": 21,
-   "gc": 15,
-   "pts": 26,
-   "forma": "WDWLD"
   },
   {
    "n": "Brentford",
@@ -124,14 +124,14 @@
   },
   {
    "n": "Tottenham",
-   "pj": 15,
+   "pj": 16,
    "g": 5,
    "e": 5,
-   "p": 5,
-   "gf": 16,
-   "gc": 15,
+   "p": 6,
+   "gf": 17,
+   "gc": 17,
    "pts": 20,
-   "forma": "WWDDL"
+   "forma": "WDDLL"
   },
   {
    "n": "Everton",
@@ -288,7 +288,7 @@
    "pD": 0.249,
    "pA": 0.252,
    "modelo": [
-    0.458,
+    0.459,
     0.257,
     0.285
    ],
@@ -300,7 +300,7 @@
    "over": 0.545,
    "btts": 0.576,
    "xg": [
-    1.62,
+    1.63,
     1.24
    ],
    "marcadores": [
@@ -340,7 +340,7 @@
      "pj_pct": 96,
      "xgi_pct": 0,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 5
+     "hace_h": 6
     },
     {
      "n": "Schuster",
@@ -352,7 +352,7 @@
      "pj_pct": 21,
      "xgi_pct": 1,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 196
+     "hace_h": 197
     },
     {
      "n": "Collins",
@@ -364,7 +364,7 @@
      "pj_pct": 17,
      "xgi_pct": 1,
      "news": "Lesión (rodilla) - Vuelve aprox. el 26 dic",
-     "hace_h": 792
+     "hace_h": 793
     },
     {
      "n": "Hickey",
@@ -376,7 +376,7 @@
      "pj_pct": 24,
      "xgi_pct": 0,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 776
+     "hace_h": 777
     }
    ],
    "bajas_v": [
@@ -390,7 +390,7 @@
      "pj_pct": 54,
      "xgi_pct": 11,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 3
+     "hace_h": 4
     },
     {
      "n": "Burn",
@@ -402,7 +402,7 @@
      "pj_pct": 54,
      "xgi_pct": 2,
      "news": "Lesión (tobillo) - 75% de probabilidad de jugar",
-     "hace_h": 5
+     "hace_h": 6
     },
     {
      "n": "Botman",
@@ -414,7 +414,7 @@
      "pj_pct": 46,
      "xgi_pct": 1,
      "news": "Lesión (espalda) - 75% de probabilidad de jugar",
-     "hace_h": 4
+     "hace_h": 5
     }
    ],
    "ultima_hora": [
@@ -429,7 +429,7 @@
      "pj_pct": 96,
      "xgi_pct": 0,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 5
+     "hace_h": 6
     },
     {
      "equipo": "Newcastle",
@@ -442,7 +442,7 @@
      "pj_pct": 54,
      "xgi_pct": 11,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 3
+     "hace_h": 4
     },
     {
      "equipo": "Newcastle",
@@ -455,7 +455,7 @@
      "pj_pct": 54,
      "xgi_pct": 2,
      "news": "Lesión (tobillo) - 75% de probabilidad de jugar",
-     "hace_h": 5
+     "hace_h": 6
     },
     {
      "equipo": "Newcastle",
@@ -468,7 +468,7 @@
      "pj_pct": 46,
      "xgi_pct": 1,
      "news": "Lesión (espalda) - 75% de probabilidad de jugar",
-     "hace_h": 4
+     "hace_h": 5
     }
    ],
    "noticias": [],
@@ -538,17 +538,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.74,
+      0.75,
       0.53
      ],
      "gol": 0.721,
      "mas15": 0.365,
-     "local_marca": 0.525,
+     "local_marca": 0.526,
      "visita_marca": 0.413,
      "resultado": [
-      0.365,
+      0.366,
       0.401,
-      0.234
+      0.233
      ],
      "marcador": [
       0,
@@ -570,7 +570,7 @@
       "por_partido": 3.4,
       "vallas": 4,
       "chance": 100,
-      "esperadas": 3.3
+      "esperadas": 3.2
      }
     ],
     "jugadores_l": [
@@ -590,7 +590,7 @@
       "pos": "Volante",
       "remates": 2.3,
       "al_arco": 0.7,
-      "marca": 0.206,
+      "marca": 0.207,
       "goles": 4,
       "xg": 3.8,
       "chance": 100,
@@ -612,7 +612,7 @@
       "pos": "Volante",
       "remates": 1.8,
       "al_arco": 0.5,
-      "marca": 0.161,
+      "marca": 0.162,
       "goles": 5,
       "xg": 2.9,
       "chance": 100,
@@ -745,8 +745,8 @@
     ],
     "mas15": 0.785,
     "mas35": 0.322,
-    "valla_l": 0.29,
-    "valla_v": 0.197,
+    "valla_l": 0.291,
+    "valla_v": 0.196,
     "corners": {
      "l": 4.3,
      "v": 4.4,
@@ -856,16 +856,16 @@
    "pD": 0.19,
    "pA": 0.129,
    "modelo": [
-    0.646,
-    0.21,
-    0.144
+    0.648,
+    0.209,
+    0.143
    ],
    "mercado": [
     0.683,
     0.189,
     0.129
    ],
-   "over": 0.567,
+   "over": 0.569,
    "btts": 0.515,
    "xg": [
     2.09,
@@ -906,7 +906,7 @@
      "pj_pct": 54,
      "xgi_pct": 6,
      "news": "Lesión (cabeza) - 75% de probabilidad de jugar",
-     "hace_h": 2
+     "hace_h": 3
     }
    ],
    "bajas_v": [
@@ -920,7 +920,7 @@
      "pj_pct": 34,
      "xgi_pct": 10,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 674
+     "hace_h": 675
     }
    ],
    "ultima_hora": [
@@ -935,29 +935,29 @@
      "pj_pct": 54,
      "xgi_pct": 6,
      "news": "Lesión (cabeza) - 75% de probabilidad de jugar",
-     "hace_h": 2
+     "hace_h": 3
     }
    ],
    "noticias": [
     {
      "titulo": "'I don't want to blame anyone' - Rose on late Bournemouth draw",
      "url": "https://www.bbc.co.uk/sport/football/videos/cm0jxj6j8zepo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     },
     {
      "titulo": "Lampard pleased with Coventry fightback",
      "url": "https://www.bbc.co.uk/sport/football/videos/cv36g6rd8jwpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     },
     {
      "titulo": "'I don't want to blame anyone' - Rose on late Bournemouth draw",
      "url": "https://www.bbc.co.uk/sport/football/videos/cm0jxj6j8zepo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     },
     {
      "titulo": "Lampard pleased with Coventry fightback",
      "url": "https://www.bbc.co.uk/sport/football/videos/cv36g6rd8jwpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     }
    ],
    "combinadas": {
@@ -1032,17 +1032,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      1.25,
+      1.26,
       0.34
      ],
-     "gol": 0.797,
-     "mas15": 0.474,
-     "local_marca": 0.714,
+     "gol": 0.798,
+     "mas15": 0.475,
+     "local_marca": 0.715,
      "visita_marca": 0.291,
      "resultado": [
-      0.598,
-      0.3,
-      0.102
+      0.6,
+      0.299,
+      0.101
      ],
      "marcador": [
       1,
@@ -1073,7 +1073,7 @@
       "pos": "Delantero",
       "remates": 4.0,
       "al_arco": 1.3,
-      "marca": 0.352,
+      "marca": 0.353,
       "goles": 6,
       "xg": 6.1,
       "chance": 100,
@@ -1084,7 +1084,7 @@
       "pos": "Volante",
       "remates": 3.2,
       "al_arco": 1.0,
-      "marca": 0.297,
+      "marca": 0.298,
       "goles": 6,
       "xg": 5.0,
       "chance": 100,
@@ -1095,7 +1095,7 @@
       "pos": "Volante",
       "remates": 2.3,
       "al_arco": 0.8,
-      "marca": 0.226,
+      "marca": 0.227,
       "goles": 1,
       "xg": 3.6,
       "chance": 100,
@@ -1117,7 +1117,7 @@
       "pos": "Defensa",
       "remates": 1.8,
       "al_arco": 0.6,
-      "marca": 0.183,
+      "marca": 0.184,
       "goles": 1,
       "xg": 2.9,
       "chance": 100,
@@ -1182,10 +1182,10 @@
      }
     ],
     "h2h": [],
-    "mas15": 0.799,
-    "mas35": 0.344,
-    "valla_l": 0.417,
-    "valla_v": 0.124,
+    "mas15": 0.8,
+    "mas35": 0.345,
+    "valla_l": 0.418,
+    "valla_v": 0.123,
     "corners": {
      "l": 5.9,
      "v": 2.8,
@@ -1260,7 +1260,7 @@
     "descanso": 7,
     "gf_pp": 1.38,
     "gc_pp": 0.75,
-    "xg_pp": 1.59,
+    "xg_pp": 1.61,
     "xga_pp": 1.12
    },
    "v": {
@@ -1289,32 +1289,32 @@
     "gf_pp": 0.94,
     "gc_pp": 1.44,
     "xg_pp": 1.36,
-    "xga_pp": 1.63
+    "xga_pp": 1.65
    },
    "pH": 0.524,
    "pD": 0.269,
    "pA": 0.207,
    "modelo": [
-    0.645,
-    0.243,
-    0.112
+    0.649,
+    0.24,
+    0.11
    ],
    "mercado": [
     0.523,
     0.263,
     0.215
    ],
-   "over": 0.382,
-   "btts": 0.345,
+   "over": 0.387,
+   "btts": 0.347,
    "xg": [
-    1.67,
+    1.69,
     0.54
    ],
    "marcadores": [
     [
      1,
      0,
-     0.178
+     0.176
     ],
     [
      2,
@@ -1324,7 +1324,7 @@
     [
      0,
      0,
-     0.114
+     0.112
     ]
    ],
    "confianza": "media",
@@ -1346,7 +1346,7 @@
      "pj_pct": 51,
      "xgi_pct": 6,
      "news": "Lesión (muslo) - Vuelve aprox. el 1 ene",
-     "hace_h": 336
+     "hace_h": 337
     },
     {
      "n": "Ampadu",
@@ -1358,7 +1358,7 @@
      "pj_pct": 100,
      "xgi_pct": 5,
      "news": "Suspendido hasta el 29 dic",
-     "hace_h": 2
+     "hace_h": 3
     },
     {
      "n": "Aaronson",
@@ -1370,7 +1370,7 @@
      "pj_pct": 26,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 197
+     "hace_h": 198
     }
    ],
    "bajas_v": [
@@ -1384,7 +1384,7 @@
      "pj_pct": 56,
      "xgi_pct": 11,
      "news": "Lesión (ingle) - Vuelve aprox. el 16 ene",
-     "hace_h": 500
+     "hace_h": 501
     },
     {
      "n": "King",
@@ -1396,7 +1396,7 @@
      "pj_pct": 74,
      "xgi_pct": 10,
      "news": "Lesión (tobillo) - Vuelve aprox. el 16 ene",
-     "hace_h": 314
+     "hace_h": 315
     },
     {
      "n": "Charles",
@@ -1408,7 +1408,7 @@
      "pj_pct": 86,
      "xgi_pct": 7,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 2
+     "hace_h": 3
     },
     {
      "n": "Robinson",
@@ -1420,7 +1420,7 @@
      "pj_pct": 80,
      "xgi_pct": 4,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 3
+     "hace_h": 4
     },
     {
      "n": "Sessegnon",
@@ -1432,7 +1432,7 @@
      "pj_pct": 28,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 316
+     "hace_h": 317
     }
    ],
    "ultima_hora": [
@@ -1447,7 +1447,7 @@
      "pj_pct": 100,
      "xgi_pct": 5,
      "news": "Suspendido hasta el 29 dic",
-     "hace_h": 2
+     "hace_h": 3
     },
     {
      "equipo": "Fulham",
@@ -1460,7 +1460,7 @@
      "pj_pct": 86,
      "xgi_pct": 7,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 2
+     "hace_h": 3
     },
     {
      "equipo": "Fulham",
@@ -1473,29 +1473,39 @@
      "pj_pct": 80,
      "xgi_pct": 4,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 3
+     "hace_h": 4
     }
    ],
    "noticias": [
     {
-     "titulo": "Farke post-match interview - Leeds v Fulham",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2g31p0y4o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
-    },
-    {
-     "titulo": "Arbeloa post-match interview - Leeds v Fulham",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cmge3e04xle3o?at_medium=RSS&at_campaign=rss",
+     "titulo": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
      "hace_h": 1
     },
     {
      "titulo": "Farke post-match interview - Leeds v Fulham",
      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2g31p0y4o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     },
     {
      "titulo": "Arbeloa post-match interview - Leeds v Fulham",
      "url": "https://www.bbc.co.uk/sport/football/videos/cmge3e04xle3o?at_medium=RSS&at_campaign=rss",
+     "hace_h": 2
+    },
+    {
+     "titulo": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
      "hace_h": 1
+    },
+    {
+     "titulo": "Farke post-match interview - Leeds v Fulham",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2g31p0y4o?at_medium=RSS&at_campaign=rss",
+     "hace_h": 2
+    },
+    {
+     "titulo": "Arbeloa post-match interview - Leeds v Fulham",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cmge3e04xle3o?at_medium=RSS&at_campaign=rss",
+     "hace_h": 2
     }
    ],
    "combinadas": {
@@ -1584,14 +1594,14 @@
       0.72,
       0.27
      ],
-     "gol": 0.628,
-     "mas15": 0.261,
-     "local_marca": 0.511,
+     "gol": 0.631,
+     "mas15": 0.264,
+     "local_marca": 0.515,
      "visita_marca": 0.24,
      "resultado": [
-      0.423,
-      0.448,
-      0.129
+      0.427,
+      0.446,
+      0.128
      ],
      "marcador": [
       0,
@@ -1622,9 +1632,9 @@
       "pos": "Delantero",
       "remates": 5.5,
       "al_arco": 1.5,
-      "marca": 0.481,
+      "marca": 0.486,
       "goles": 9,
-      "xg": 10.0,
+      "xg": 10.1,
       "chance": 100,
       "min_pct": 96
      },
@@ -1633,9 +1643,9 @@
       "pos": "Defensa",
       "remates": 1.5,
       "al_arco": 0.4,
-      "marca": 0.164,
+      "marca": 0.165,
       "goles": 2,
-      "xg": 2.7,
+      "xg": 2.8,
       "chance": 100,
       "min_pct": 87
      },
@@ -1654,8 +1664,8 @@
       "n": "Stach",
       "pos": "Volante",
       "remates": 0.9,
-      "al_arco": 0.3,
-      "marca": 0.103,
+      "al_arco": 0.2,
+      "marca": 0.101,
       "goles": 1,
       "xg": 1.6,
       "chance": 100,
@@ -1666,7 +1676,7 @@
       "pos": "Defensa",
       "remates": 0.6,
       "al_arco": 0.2,
-      "marca": 0.074,
+      "marca": 0.075,
       "goles": 0,
       "xg": 1.2,
       "chance": 100,
@@ -1721,9 +1731,9 @@
      {
       "n": "Berge",
       "pos": "Volante",
-      "remates": 0.5,
+      "remates": 0.6,
       "al_arco": 0.2,
-      "marca": 0.029,
+      "marca": 0.03,
       "goles": 0,
       "xg": 1.2,
       "chance": 100,
@@ -1750,10 +1760,10 @@
       ]
      }
     ],
-    "mas15": 0.654,
-    "mas35": 0.184,
+    "mas15": 0.659,
+    "mas35": 0.188,
     "valla_l": 0.581,
-    "valla_v": 0.188,
+    "valla_v": 0.184,
     "corners": {
      "l": 4.9,
      "v": 3.9,
@@ -1761,7 +1771,7 @@
      "lineas": {
       "7.5": 0.641,
       "8.5": 0.515,
-      "9.5": 0.392,
+      "9.5": 0.393,
       "10.5": 0.284,
       "11.5": 0.195
      }
@@ -1863,8 +1873,8 @@
    "pD": 0.167,
    "pA": 0.115,
    "modelo": [
-    0.574,
-    0.253,
+    0.575,
+    0.252,
     0.173
    ],
    "mercado": [
@@ -1872,11 +1882,11 @@
     0.145,
     0.098
    ],
-   "over": 0.45,
+   "over": 0.451,
    "btts": 0.455,
    "xg": [
-    1.67,
-    0.81
+    1.68,
+    0.8
    ],
    "marcadores": [
     [
@@ -1898,7 +1908,7 @@
    "confianza": "media",
    "cautela": 0.0,
    "claves": [
-    "El modelo y el mercado no coinciden en Manchester City (57% vs 76%): más incertidumbre de lo normal.",
+    "El modelo y el mercado no coinciden en Manchester City (58% vs 76%): más incertidumbre de lo normal.",
     "Hull City viene rindiendo por encima de lo esperado en sus últimos 3 partidos.",
     "Hull City no tendría a titulares habituales: McBurnie, Giles."
    ],
@@ -1914,7 +1924,7 @@
      "pj_pct": 84,
      "xgi_pct": 23,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 117
+     "hace_h": 118
     },
     {
      "n": "Giles",
@@ -1926,7 +1936,7 @@
      "pj_pct": 65,
      "xgi_pct": 4,
      "news": "Lesión (pantorrilla) - Vuelve aprox. el 26 dic",
-     "hace_h": 45
+     "hace_h": 46
     },
     {
      "n": "Iroegbunam",
@@ -1938,7 +1948,7 @@
      "pj_pct": 28,
      "xgi_pct": 3,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 652
+     "hace_h": 653
     },
     {
      "n": "Stroud",
@@ -1950,7 +1960,7 @@
      "pj_pct": 49,
      "xgi_pct": 2,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 386
+     "hace_h": 387
     }
    ],
    "ultima_hora": [
@@ -1965,34 +1975,34 @@
      "pj_pct": 65,
      "xgi_pct": 4,
      "news": "Lesión (pantorrilla) - Vuelve aprox. el 26 dic",
-     "hace_h": 45
+     "hace_h": 46
     }
    ],
    "noticias": [
     {
+     "titulo": "Donnarumma slips up again to leave questions over Man City keeper",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+     "hace_h": 1
+    },
+    {
      "titulo": "Fernandez v Cherki - Man City's revolving door at number 10",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 11
+     "hace_h": 12
     },
     {
      "titulo": "Will Sheikh Mansour be forced to sell Man City?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 57
-    },
-    {
-     "titulo": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 58
     },
     {
      "titulo": "Football regulator opens investigation into Hull City ",
      "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 26
+     "hace_h": 27
     },
     {
      "titulo": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     }
    ],
    "combinadas": {
@@ -2066,15 +2076,15 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.63,
+      0.64,
       0.38
      ],
      "gol": 0.636,
      "mas15": 0.268,
-     "local_marca": 0.47,
+     "local_marca": 0.471,
      "visita_marca": 0.313,
      "resultado": [
-      0.358,
+      0.359,
       0.456,
       0.185
      ],
@@ -2107,7 +2117,7 @@
       "pos": "Delantero",
       "remates": 6.9,
       "al_arco": 2.6,
-      "marca": 0.481,
+      "marca": 0.483,
       "goles": 15,
       "xg": 12.6,
       "chance": 100,
@@ -2216,10 +2226,10 @@
      }
     ],
     "h2h": [],
-    "mas15": 0.713,
-    "mas35": 0.237,
+    "mas15": 0.714,
+    "mas35": 0.238,
     "valla_l": 0.447,
-    "valla_v": 0.188,
+    "valla_v": 0.187,
     "corners": {
      "l": 8.2,
      "v": 3.4,
@@ -2268,13 +2278,13 @@
    "id": 157,
    "f": "2026-12-19T17:30:00+00:00",
    "fecha": 16,
-   "estado": "en_juego",
+   "estado": "final",
    "l": {
     "n": "Liverpool",
     "c": "LIV",
-    "forma": "WDWLD",
+    "forma": "DWLDW",
     "loc": [
-     3,
+     4,
      3,
      2
     ],
@@ -2284,23 +2294,23 @@
      1
     ],
     "ultimo": {
-     "rival": "Leeds United",
-     "gf": 0,
-     "gc": 0,
+     "rival": "Tottenham",
+     "gf": 2,
+     "gc": 1,
      "local": true,
-     "r": "D",
-     "fecha": "2026-12-12T15:00:00+00:00"
+     "r": "W",
+     "fecha": "2026-12-19T17:30:00+00:00"
     },
     "descanso": 7,
-    "gf_pp": 1.4,
+    "gf_pp": 1.44,
     "gc_pp": 1.0,
-    "xg_pp": 1.92,
-    "xga_pp": 1.34
+    "xg_pp": 1.83,
+    "xga_pp": 1.29
    },
    "v": {
     "n": "Tottenham",
     "c": "TOT",
-    "forma": "WWDDL",
+    "forma": "WDDLL",
     "loc": [
      3,
      3,
@@ -2309,46 +2319,46 @@
     "vis": [
      2,
      2,
-     3
+     4
     ],
     "ultimo": {
-     "rival": "Hull City",
-     "gf": 0,
+     "rival": "Liverpool",
+     "gf": 1,
      "gc": 2,
      "local": false,
      "r": "L",
-     "fecha": "2026-12-14T20:00:00+00:00"
+     "fecha": "2026-12-19T17:30:00+00:00"
     },
     "descanso": 4,
-    "gf_pp": 1.07,
-    "gc_pp": 1.0,
-    "xg_pp": 1.4,
-    "xga_pp": 1.16
+    "gf_pp": 1.06,
+    "gc_pp": 1.06,
+    "xg_pp": 1.35,
+    "xga_pp": 1.12
    },
    "pH": 0.5,
    "pD": 0.259,
    "pA": 0.241,
    "modelo": [
-    0.467,
-    0.296,
-    0.237
+    0.46,
+    0.298,
+    0.241
    ],
    "mercado": [
     0.511,
     0.248,
     0.241
    ],
-   "over": 0.371,
-   "btts": 0.428,
+   "over": 0.366,
+   "btts": 0.425,
    "xg": [
-    1.32,
+    1.3,
     0.86
    ],
    "marcadores": [
     [
      1,
      0,
-     0.143
+     0.144
     ],
     [
      1,
@@ -2358,7 +2368,7 @@
     [
      0,
      0,
-     0.12
+     0.122
     ]
    ],
    "confianza": "media",
@@ -2366,9 +2376,22 @@
    "claves": [
     "Liverpool viene rindiendo por debajo de lo esperado en sus últimos 3 partidos.",
     "Tottenham viene rindiendo por debajo de lo esperado en sus últimos 3 partidos.",
+    "Liverpool no tendría a titulares habituales: Araujo.",
     "Dudas en Liverpool: Virgil (25%)."
    ],
    "bajas_l": [
+    {
+     "n": "Araujo",
+     "pos": "Defensa",
+     "chance": 0,
+     "titular": true,
+     "goles": 0,
+     "asist": 0,
+     "pj_pct": 77,
+     "xgi_pct": 4,
+     "news": "Suspendido hasta el 30 dic",
+     "hace_h": 0
+    },
     {
      "n": "Virgil",
      "pos": "Defensa",
@@ -2376,10 +2399,10 @@
      "titular": true,
      "goles": 0,
      "asist": 0,
-     "pj_pct": 93,
+     "pj_pct": 88,
      "xgi_pct": 3,
      "news": "Lesión (rodilla) - 25% de probabilidad de jugar",
-     "hace_h": 228
+     "hace_h": 229
     },
     {
      "n": "Gravenberch",
@@ -2388,10 +2411,10 @@
      "titular": false,
      "goles": 0,
      "asist": 1,
-     "pj_pct": 25,
+     "pj_pct": 24,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 1106
+     "hace_h": 1107
     }
    ],
    "bajas_v": [
@@ -2402,10 +2425,10 @@
      "titular": false,
      "goles": 1,
      "asist": 1,
-     "pj_pct": 25,
+     "pj_pct": 24,
      "xgi_pct": 5,
      "news": "Fatigue - Vuelve aprox. el 26 dic",
-     "hace_h": 28
+     "hace_h": 29
     },
     {
      "n": "Sávio",
@@ -2414,13 +2437,26 @@
      "titular": false,
      "goles": 0,
      "asist": 0,
-     "pj_pct": 26,
+     "pj_pct": 25,
      "xgi_pct": 4,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 673
+     "hace_h": 674
     }
    ],
    "ultima_hora": [
+    {
+     "equipo": "Liverpool",
+     "n": "Araujo",
+     "pos": "Defensa",
+     "chance": 0,
+     "titular": true,
+     "goles": 0,
+     "asist": 0,
+     "pj_pct": 77,
+     "xgi_pct": 4,
+     "news": "Suspendido hasta el 30 dic",
+     "hace_h": 0
+    },
     {
      "equipo": "Tottenham",
      "n": "Williams-Barnett",
@@ -2429,13 +2465,18 @@
      "titular": false,
      "goles": 1,
      "asist": 1,
-     "pj_pct": 25,
+     "pj_pct": 24,
      "xgi_pct": 5,
      "news": "Fatigue - Vuelve aprox. el 26 dic",
-     "hace_h": 28
+     "hace_h": 29
     }
    ],
    "noticias": [
+    {
+     "titulo": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+     "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+     "hace_h": 0
+    },
     {
      "titulo": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
      "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
@@ -2449,17 +2490,17 @@
     {
      "titulo": "Hull punish Spurs' early errors to extend unbeaten run",
      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 116
+     "hace_h": 117
     },
     {
-     "titulo": "Two men charged as Spurs' Udogie allegedly threatened with gun",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 47
+     "titulo": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+     "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+     "hace_h": 0
     },
     {
      "titulo": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 116
+     "hace_h": 117
     }
    ],
    "combinadas": {
@@ -2515,7 +2556,8 @@
        "tipo": "btts",
        "txt": "No marcan los dos"
       }
-     ]
+     ],
+     "ok": false
     },
     "segura": {
      "cuota": 1.52,
@@ -2539,17 +2581,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.57,
+      0.56,
       0.3
      ],
-     "gol": 0.58,
-     "mas15": 0.216,
-     "local_marca": 0.433,
-     "visita_marca": 0.259,
+     "gol": 0.577,
+     "mas15": 0.213,
+     "local_marca": 0.428,
+     "visita_marca": 0.26,
      "resultado": [
-      0.347,
-      0.494,
-      0.159
+      0.342,
+      0.497,
+      0.161
      ],
      "marcador": [
       0,
@@ -2559,7 +2601,7 @@
     "arqueros": [
      {
       "n": "A.Becker",
-      "atajadas": 45,
+      "atajadas": 47,
       "por_partido": 2.9,
       "vallas": 6,
       "chance": 100,
@@ -2568,7 +2610,7 @@
      {
       "n": "Kinsky",
       "atajadas": 42,
-      "por_partido": 2.7,
+      "por_partido": 2.6,
       "vallas": 6,
       "chance": 100,
       "esperadas": 3.3
@@ -2578,57 +2620,57 @@
      {
       "n": "Isak",
       "pos": "Delantero",
-      "remates": 4.5,
-      "al_arco": 1.3,
-      "marca": 0.312,
+      "remates": 4.4,
+      "al_arco": 1.2,
+      "marca": 0.304,
       "goles": 7,
       "xg": 8.2,
       "chance": 100,
-      "min_pct": 90
+      "min_pct": 85
      },
      {
       "n": "Wirtz",
       "pos": "Volante",
       "remates": 1.9,
       "al_arco": 0.5,
-      "marca": 0.148,
+      "marca": 0.144,
       "goles": 3,
       "xg": 3.5,
       "chance": 100,
-      "min_pct": 96
+      "min_pct": 92
      },
      {
       "n": "Szoboszlai",
       "pos": "Volante",
       "remates": 1.6,
       "al_arco": 0.5,
-      "marca": 0.127,
+      "marca": 0.123,
       "goles": 3,
       "xg": 3.0,
       "chance": 100,
-      "min_pct": 80
+      "min_pct": 76
      },
      {
       "n": "Barcola",
       "pos": "Volante",
       "remates": 1.6,
       "al_arco": 0.4,
-      "marca": 0.122,
+      "marca": 0.121,
       "goles": 1,
-      "xg": 2.8,
+      "xg": 2.9,
       "chance": 100,
-      "min_pct": 65
+      "min_pct": 62
      },
      {
       "n": "Munoz",
       "pos": "Volante",
       "remates": 1.1,
       "al_arco": 0.3,
-      "marca": 0.087,
+      "marca": 0.085,
       "goles": 3,
       "xg": 2.0,
       "chance": 100,
-      "min_pct": 53
+      "min_pct": 51
      }
     ],
     "jugadores_v": [
@@ -2637,55 +2679,55 @@
       "pos": "Delantero",
       "remates": 2.6,
       "al_arco": 0.7,
-      "marca": 0.162,
+      "marca": 0.163,
       "goles": 2,
-      "xg": 4.3,
+      "xg": 4.4,
       "chance": 100,
-      "min_pct": 65
+      "min_pct": 63
      },
      {
       "n": "Maddison",
       "pos": "Volante",
-      "remates": 1.3,
+      "remates": 1.2,
       "al_arco": 0.3,
-      "marca": 0.082,
+      "marca": 0.081,
       "goles": 4,
       "xg": 2.1,
       "chance": 100,
-      "min_pct": 40
+      "min_pct": 39
      },
      {
       "n": "Van Hecke",
       "pos": "Defensa",
-      "remates": 1.1,
+      "remates": 1.2,
       "al_arco": 0.3,
-      "marca": 0.072,
+      "marca": 0.077,
       "goles": 2,
-      "xg": 1.8,
+      "xg": 2.0,
       "chance": 100,
-      "min_pct": 95
+      "min_pct": 91
      },
      {
       "n": "Kudus",
       "pos": "Volante",
       "remates": 1.0,
       "al_arco": 0.3,
-      "marca": 0.066,
+      "marca": 0.067,
       "goles": 1,
       "xg": 1.7,
       "chance": 100,
-      "min_pct": 73
+      "min_pct": 70
      },
      {
-      "n": "Gallagher",
+      "n": "Tonali",
       "pos": "Volante",
       "remates": 0.9,
       "al_arco": 0.2,
-      "marca": 0.058,
-      "goles": 1,
+      "marca": 0.057,
+      "goles": 0,
       "xg": 1.4,
       "chance": 100,
-      "min_pct": 35
+      "min_pct": 86
      }
     ],
     "h2h": [
@@ -2744,10 +2786,10 @@
       ]
      }
     ],
-    "mas15": 0.646,
-    "mas35": 0.176,
-    "valla_l": 0.425,
-    "valla_v": 0.267,
+    "mas15": 0.641,
+    "mas35": 0.172,
+    "valla_l": 0.424,
+    "valla_v": 0.273,
     "corners": {
      "l": 5.5,
      "v": 5.0,
@@ -2761,7 +2803,7 @@
      }
     },
     "remates": {
-     "l": 15.8,
+     "l": 15.7,
      "v": 12.6
     },
     "al_arco": {
@@ -2788,7 +2830,7 @@
     }
    },
    "score": [
-    1,
+    2,
     1
    ]
   },
@@ -2857,19 +2899,19 @@
    "pD": 0.169,
    "pA": 0.104,
    "modelo": [
-    0.745,
-    0.164,
-    0.091
+    0.746,
+    0.163,
+    0.09
    ],
    "mercado": [
     0.722,
     0.17,
     0.108
    ],
-   "over": 0.627,
+   "over": 0.628,
    "btts": 0.488,
    "xg": [
-    2.48,
+    2.49,
     0.75
    ],
    "marcadores": [
@@ -2907,7 +2949,7 @@
      "pj_pct": 62,
      "xgi_pct": 1,
      "news": "Lesión (cadera) - sin fecha de regreso",
-     "hace_h": 484
+     "hace_h": 485
     },
     {
      "n": "Yalcouyé",
@@ -2919,7 +2961,7 @@
      "pj_pct": 24,
      "xgi_pct": 5,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 628
+     "hace_h": 629
     },
     {
      "n": "Struijk",
@@ -2931,7 +2973,7 @@
      "pj_pct": 35,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 26
+     "hace_h": 27
     }
    ],
    "bajas_v": [
@@ -2945,7 +2987,7 @@
      "pj_pct": 64,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 364
+     "hace_h": 365
     }
    ],
    "ultima_hora": [
@@ -2960,26 +3002,26 @@
      "pj_pct": 35,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 26
+     "hace_h": 27
     }
    ],
    "noticias": [
     {
      "titulo": "Ipswich boss O'Neil feels supported despite uncertainty over future ",
      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
-     "hace_h": 26
+     "hace_h": 27
     }
    ],
    "combinadas": {
     "segura": {
-     "p": 0.654,
+     "p": 0.655,
      "cuota": 1.53,
      "patas": [
       {
        "tipo": "res",
        "cod": "1",
        "txt": "Gana Brighton",
-       "p": 0.748
+       "p": 0.749
       },
       {
        "tipo": "goles",
@@ -2990,44 +3032,44 @@
      ]
     },
     "media": {
-     "p": 0.482,
-     "cuota": 2.07,
+     "p": 0.45,
+     "cuota": 2.22,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.837
+       "p": 0.838
       },
       {
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.627
+       "p": 0.628
       },
       {
-       "tipo": "corners",
-       "cod": "-11.5",
-       "txt": "Menos de 11,5 corners",
-       "p": 0.826
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.769
       }
      ]
     },
     "arriesgada": {
-     "p": 0.251,
-     "cuota": 3.98,
+     "p": 0.252,
+     "cuota": 3.97,
      "patas": [
       {
        "tipo": "res",
        "cod": "1",
        "txt": "Gana Brighton",
-       "p": 0.748
+       "p": 0.749
       },
       {
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.627
+       "p": 0.628
       },
       {
        "tipo": "corners",
@@ -3050,13 +3092,13 @@
       1.29,
       0.33
      ],
-     "gol": 0.802,
-     "mas15": 0.482,
-     "local_marca": 0.723,
-     "visita_marca": 0.285,
+     "gol": 0.803,
+     "mas15": 0.483,
+     "local_marca": 0.724,
+     "visita_marca": 0.284,
      "resultado": [
-      0.611,
-      0.293,
+      0.613,
+      0.292,
       0.096
      ],
      "marcador": [
@@ -3110,7 +3152,7 @@
       "pos": "Defensa",
       "remates": 2.4,
       "al_arco": 0.8,
-      "marca": 0.262,
+      "marca": 0.263,
       "goles": 2,
       "xg": 3.5,
       "chance": 100,
@@ -3121,7 +3163,7 @@
       "pos": "Volante",
       "remates": 2.3,
       "al_arco": 0.7,
-      "marca": 0.248,
+      "marca": 0.249,
       "goles": 3,
       "xg": 3.3,
       "chance": 100,
@@ -3132,7 +3174,7 @@
       "pos": "Volante",
       "remates": 2.0,
       "al_arco": 0.7,
-      "marca": 0.221,
+      "marca": 0.222,
       "goles": 2,
       "xg": 2.9,
       "chance": 100,
@@ -3217,9 +3259,9 @@
      }
     ],
     "mas15": 0.837,
-    "mas35": 0.405,
+    "mas35": 0.406,
     "valla_l": 0.471,
-    "valla_v": 0.084,
+    "valla_v": 0.083,
     "corners": {
      "l": 5.6,
      "v": 2.9,
@@ -3227,7 +3269,7 @@
      "lineas": {
       "7.5": 0.611,
       "8.5": 0.483,
-      "9.5": 0.361,
+      "9.5": 0.362,
       "10.5": 0.257,
       "11.5": 0.173
      }
@@ -3325,13 +3367,13 @@
     "xg_pp": 1.34,
     "xga_pp": 1.58
    },
-   "pH": 0.434,
+   "pH": 0.435,
    "pD": 0.287,
    "pA": 0.279,
    "modelo": [
-    0.415,
-    0.295,
-    0.291
+    0.416,
+    0.294,
+    0.29
    ],
    "mercado": [
     0.439,
@@ -3377,7 +3419,7 @@
      "pj_pct": 74,
      "xgi_pct": 9,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 2 ene",
-     "hace_h": 407
+     "hace_h": 408
     },
     {
      "n": "Murillo",
@@ -3389,7 +3431,7 @@
      "pj_pct": 100,
      "xgi_pct": 6,
      "news": "Suspendido hasta el 27 dic",
-     "hace_h": 147
+     "hace_h": 148
     },
     {
      "n": "Wood",
@@ -3401,7 +3443,7 @@
      "pj_pct": 15,
      "xgi_pct": 4,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 5 ene",
-     "hace_h": 28
+     "hace_h": 29
     }
    ],
    "bajas_v": [
@@ -3415,7 +3457,7 @@
      "pj_pct": 36,
      "xgi_pct": 2,
      "news": "Golpe - 75% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     }
    ],
    "ultima_hora": [
@@ -3430,7 +3472,7 @@
      "pj_pct": 15,
      "xgi_pct": 4,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 5 ene",
-     "hace_h": 28
+     "hace_h": 29
     },
     {
      "equipo": "Everton",
@@ -3443,7 +3485,7 @@
      "pj_pct": 36,
      "xgi_pct": 2,
      "news": "Golpe - 75% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     }
    ],
    "noticias": [],
@@ -3467,7 +3509,7 @@
      ]
     },
     "media": {
-     "p": 0.456,
+     "p": 0.457,
      "cuota": 2.19,
      "patas": [
       {
@@ -3492,7 +3534,7 @@
        "tipo": "res",
        "cod": "X2",
        "txt": "Everton gana o empata",
-       "p": 0.586
+       "p": 0.585
       },
       {
        "tipo": "goles",
@@ -3521,13 +3563,13 @@
       0.64,
       0.34
      ],
-     "gol": 0.627,
+     "gol": 0.628,
      "mas15": 0.26,
-     "local_marca": 0.474,
-     "visita_marca": 0.292,
+     "local_marca": 0.475,
+     "visita_marca": 0.291,
      "resultado": [
-      0.37,
-      0.46,
+      0.371,
+      0.459,
       0.17
      ],
      "marcador": [
@@ -3559,7 +3601,7 @@
       "pos": "Volante",
       "remates": 3.6,
       "al_arco": 0.8,
-      "marca": 0.233,
+      "marca": 0.234,
       "goles": 3,
       "xg": 5.1,
       "chance": 100,
@@ -3725,8 +3767,8 @@
     ],
     "mas15": 0.674,
     "mas35": 0.199,
-    "valla_l": 0.36,
-    "valla_v": 0.281,
+    "valla_l": 0.361,
+    "valla_v": 0.28,
     "corners": {
      "l": 5.0,
      "v": 4.1,
@@ -3836,16 +3878,16 @@
    "pD": 0.282,
    "pA": 0.303,
    "modelo": [
-    0.437,
-    0.266,
-    0.298
+    0.438,
+    0.265,
+    0.297
    ],
    "mercado": [
     0.41,
     0.286,
     0.304
    ],
-   "over": 0.516,
+   "over": 0.517,
    "btts": 0.557,
    "xg": [
     1.52,
@@ -3887,7 +3929,7 @@
      "pj_pct": 76,
      "xgi_pct": 19,
      "news": "Lesión (rodilla) - 50% de probabilidad de jugar",
-     "hace_h": 482
+     "hace_h": 483
     },
     {
      "n": "Xhaka",
@@ -3899,7 +3941,7 @@
      "pj_pct": 60,
      "xgi_pct": 6,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 988
+     "hace_h": 989
     },
     {
      "n": "Sadiki",
@@ -3911,7 +3953,7 @@
      "pj_pct": 89,
      "xgi_pct": 4,
      "news": "Lesión (pantorrilla) - 75% de probabilidad de jugar",
-     "hace_h": 213
+     "hace_h": 214
     },
     {
      "n": "Isidor",
@@ -3923,7 +3965,7 @@
      "pj_pct": 47,
      "xgi_pct": 13,
      "news": "Lesión (isquiotibial) - 75% de probabilidad de jugar",
-     "hace_h": 146
+     "hace_h": 147
     },
     {
      "n": "Talbi",
@@ -3935,7 +3977,7 @@
      "pj_pct": 37,
      "xgi_pct": 3,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 16 ene",
-     "hace_h": 148
+     "hace_h": 149
     },
     {
      "n": "Rigg",
@@ -3947,7 +3989,7 @@
      "pj_pct": 39,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 61
+     "hace_h": 62
     },
     {
      "n": "Ballard",
@@ -3959,7 +4001,7 @@
      "pj_pct": 33,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 2 ene",
-     "hace_h": 2037
+     "hace_h": 2038
     },
     {
      "n": "Alderete",
@@ -3971,7 +4013,7 @@
      "pj_pct": 15,
      "xgi_pct": 0,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 457
+     "hace_h": 458
     }
    ],
    "bajas_v": [
@@ -3985,7 +4027,7 @@
      "pj_pct": 81,
      "xgi_pct": 6,
      "news": "Lesión (rodilla) - 25% de probabilidad de jugar",
-     "hace_h": 386
+     "hace_h": 387
     },
     {
      "n": "Timber",
@@ -3997,7 +4039,7 @@
      "pj_pct": 44,
      "xgi_pct": 3,
      "news": "Lesión (tobillo) - Vuelve aprox. el 2 ene",
-     "hace_h": 28
+     "hace_h": 29
     }
    ],
    "ultima_hora": [
@@ -4012,14 +4054,14 @@
      "pj_pct": 44,
      "xgi_pct": 3,
      "news": "Lesión (tobillo) - Vuelve aprox. el 2 ene",
-     "hace_h": 28
+     "hace_h": 29
     }
    ],
    "noticias": [
     {
      "titulo": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss",
-     "hace_h": 26
+     "hace_h": 27
     }
    ],
    "combinadas": {
@@ -4048,14 +4090,14 @@
      ]
     },
     "arriesgada": {
-     "p": 0.256,
-     "cuota": 3.91,
+     "p": 0.255,
+     "cuota": 3.92,
      "patas": [
       {
        "tipo": "res",
        "cod": "X2",
        "txt": "Crystal Palace gana o empata",
-       "p": 0.563
+       "p": 0.562
       },
       {
        "tipo": "goles",
@@ -4085,11 +4127,11 @@
       0.59
      ],
      "gol": 0.754,
-     "mas15": 0.409,
+     "mas15": 0.41,
      "local_marca": 0.556,
      "visita_marca": 0.447,
      "resultado": [
-      0.376,
+      0.377,
       0.379,
       0.245
      ],
@@ -4166,7 +4208,7 @@
       "pos": "Defensa",
       "remates": 1.0,
       "al_arco": 0.3,
-      "marca": 0.093,
+      "marca": 0.094,
       "goles": 1,
       "xg": 1.3,
       "chance": 100,
@@ -4179,7 +4221,7 @@
       "pos": "Delantero",
       "remates": 2.5,
       "al_arco": 0.8,
-      "marca": 0.255,
+      "marca": 0.254,
       "goles": 5,
       "xg": 4.9,
       "chance": 100,
@@ -4212,7 +4254,7 @@
       "pos": "Delantero",
       "remates": 1.1,
       "al_arco": 0.4,
-      "marca": 0.121,
+      "marca": 0.12,
       "goles": 1,
       "xg": 2.1,
       "chance": 100,
@@ -4363,9 +4405,9 @@
    "pD": 0.179,
    "pA": 0.129,
    "modelo": [
-    0.699,
-    0.184,
-    0.117
+    0.7,
+    0.183,
+    0.116
    ],
    "mercado": [
     0.69,
@@ -4375,7 +4417,7 @@
    "over": 0.617,
    "btts": 0.514,
    "xg": [
-    2.35,
+    2.36,
     0.83
    ],
    "marcadores": [
@@ -4392,7 +4434,7 @@
     [
      1,
      0,
-     0.094
+     0.093
     ]
    ],
    "confianza": "alta",
@@ -4411,7 +4453,7 @@
      "pj_pct": 44,
      "xgi_pct": 10,
      "news": "Lesión (muslo) - Vuelve aprox. el 27 dic",
-     "hace_h": 1414
+     "hace_h": 1415
     }
    ],
    "bajas_v": [
@@ -4425,7 +4467,7 @@
      "pj_pct": 65,
      "xgi_pct": 9,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 144
+     "hace_h": 145
     },
     {
      "n": "Martinez",
@@ -4437,7 +4479,7 @@
      "pj_pct": 59,
      "xgi_pct": 3,
      "news": "Unspecified lesión - 50% de probabilidad de jugar",
-     "hace_h": 292
+     "hace_h": 293
     },
     {
      "n": "Yoro",
@@ -4449,7 +4491,7 @@
      "pj_pct": 47,
      "xgi_pct": 1,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 338
+     "hace_h": 339
     },
     {
      "n": "De Ligt",
@@ -4461,7 +4503,7 @@
      "pj_pct": 19,
      "xgi_pct": 1,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 144
+     "hace_h": 145
     },
     {
      "n": "Baleba",
@@ -4473,7 +4515,7 @@
      "pj_pct": 17,
      "xgi_pct": 0,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 1 feb",
-     "hace_h": 1101
+     "hace_h": 1102
     }
    ],
    "ultima_hora": [],
@@ -4481,34 +4523,29 @@
     {
      "titulo": "The evolution of Arsenal - what is the next step for Arteta?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
-     "hace_h": 58
-    },
-    {
-     "titulo": "'Bring on relegation' - why some Man Utd fans want the drop",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 35
+     "hace_h": 59
     },
     {
      "titulo": "Man Utd boss Pochettino happy with Rashford talks",
      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 31
+     "hace_h": 32
     },
     {
-     "titulo": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 55
+     "titulo": "'Bring on relegation' - why some Man Utd fans want the drop",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
+     "hace_h": 36
     }
    ],
    "combinadas": {
     "segura": {
-     "p": 0.659,
+     "p": 0.66,
      "cuota": 1.52,
      "patas": [
       {
        "tipo": "res",
        "cod": "1X",
        "txt": "Arsenal gana o empata",
-       "p": 0.889
+       "p": 0.89
       },
       {
        "tipo": "corners",
@@ -4526,7 +4563,7 @@
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.82
+       "p": 0.821
       },
       {
        "tipo": "goles",
@@ -4543,14 +4580,14 @@
      ]
     },
     "arriesgada": {
-     "p": 0.266,
-     "cuota": 3.76,
+     "p": 0.25,
+     "cuota": 4.0,
      "patas": [
       {
        "tipo": "res",
        "cod": "1",
        "txt": "Gana Arsenal",
-       "p": 0.709
+       "p": 0.71
       },
       {
        "tipo": "goles",
@@ -4560,15 +4597,15 @@
       },
       {
        "tipo": "corners",
-       "cod": "-10.5",
-       "txt": "Menos de 10,5 corners",
-       "p": 0.641
+       "cod": "-11.5",
+       "txt": "Menos de 11,5 corners",
+       "p": 0.741
       },
       {
        "tipo": "tarjetas",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 tarjetas",
-       "p": 0.828
+       "cod": "+3.5",
+       "txt": "Más de 3,5 tarjetas",
+       "p": 0.672
       }
      ]
     }
@@ -4581,11 +4618,11 @@
      ],
      "gol": 0.703,
      "mas15": 0.343,
-     "local_marca": 0.59,
+     "local_marca": 0.591,
      "visita_marca": 0.276,
      "resultado": [
-      0.482,
-      0.389,
+      0.483,
+      0.388,
       0.129
      ],
      "marcador": [
@@ -4628,7 +4665,7 @@
       "pos": "Volante",
       "remates": 1.8,
       "al_arco": 0.8,
-      "marca": 0.274,
+      "marca": 0.275,
       "goles": 5,
       "xg": 3.7,
       "chance": 100,
@@ -4783,7 +4820,7 @@
     ],
     "mas15": 0.831,
     "mas35": 0.394,
-    "valla_l": 0.436,
+    "valla_l": 0.437,
     "valla_v": 0.095,
     "corners": {
      "l": 5.4,
@@ -4890,23 +4927,23 @@
     "xg_pp": 1.6,
     "xga_pp": 1.55
    },
-   "pH": 0.466,
+   "pH": 0.467,
    "pD": 0.246,
-   "pA": 0.288,
+   "pA": 0.287,
    "modelo": [
-    0.428,
-    0.238,
-    0.335
+    0.429,
+    0.237,
+    0.334
    ],
    "mercado": [
     0.476,
     0.248,
     0.276
    ],
-   "over": 0.649,
+   "over": 0.65,
    "btts": 0.662,
    "xg": [
-    1.78,
+    1.79,
     1.56
    ],
    "marcadores": [
@@ -4945,7 +4982,7 @@
      "pj_pct": 39,
      "xgi_pct": 10,
      "news": "Lesión (muslo) - 75% de probabilidad de jugar",
-     "hace_h": 1346
+     "hace_h": 1347
     },
     {
      "n": "Emegha",
@@ -4957,7 +4994,7 @@
      "pj_pct": 19,
      "xgi_pct": 9,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 169
+     "hace_h": 170
     },
     {
      "n": "James",
@@ -4969,7 +5006,7 @@
      "pj_pct": 22,
      "xgi_pct": 2,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 1685
+     "hace_h": 1686
     },
     {
      "n": "Hato",
@@ -4981,7 +5018,7 @@
      "pj_pct": 31,
      "xgi_pct": 1,
      "news": "Lesión (espalda) - sin fecha de regreso",
-     "hace_h": 1221
+     "hace_h": 1222
     }
    ],
    "bajas_v": [
@@ -4995,7 +5032,7 @@
      "pj_pct": 91,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 2 ene",
-     "hace_h": 145
+     "hace_h": 146
     },
     {
      "n": "Goretzka",
@@ -5007,7 +5044,7 @@
      "pj_pct": 23,
      "xgi_pct": 3,
      "news": "Unspecified lesión - Vuelve aprox. el 16 ene",
-     "hace_h": 146
+     "hace_h": 147
     }
    ],
    "ultima_hora": [],
@@ -5015,12 +5052,7 @@
     {
      "titulo": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
      "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 36
-    },
-    {
-     "titulo": "Can Palmer salvage his season with Chelsea?",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
-     "hace_h": 60
+     "hace_h": 37
     }
    ],
    "combinadas": {
@@ -5032,7 +5064,7 @@
        "tipo": "goles",
        "cod": "+1.5",
        "txt": "Más de 1,5 goles",
-       "p": 0.851
+       "p": 0.852
       },
       {
        "tipo": "btts",
@@ -5043,7 +5075,7 @@
      ]
     },
     "media": {
-     "p": 0.465,
+     "p": 0.466,
      "cuota": 2.15,
      "patas": [
       {
@@ -5056,7 +5088,7 @@
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.649
+       "p": 0.65
       },
       {
        "tipo": "btts",
@@ -5067,8 +5099,8 @@
      ]
     },
     "arriesgada": {
-     "p": 0.254,
-     "cuota": 3.94,
+     "p": 0.25,
+     "cuota": 4.0,
      "patas": [
       {
        "tipo": "res",
@@ -5080,7 +5112,7 @@
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.649
+       "p": 0.65
       },
       {
        "tipo": "btts",
@@ -5090,9 +5122,9 @@
       },
       {
        "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.733
+       "cod": "-11.5",
+       "txt": "Menos de 11,5 corners",
+       "p": 0.721
       },
       {
        "tipo": "tarjetas",
@@ -5106,17 +5138,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.72,
+      0.73,
       0.64
      ],
      "gol": 0.746,
      "mas15": 0.398,
-     "local_marca": 0.515,
+     "local_marca": 0.516,
      "visita_marca": 0.475,
      "resultado": [
-      0.33,
-      0.388,
-      0.282
+      0.331,
+      0.387,
+      0.281
      ],
      "marcador": [
       0,
@@ -5158,7 +5190,7 @@
       "pos": "Volante",
       "remates": 2.4,
       "al_arco": 0.9,
-      "marca": 0.243,
+      "marca": 0.244,
       "goles": 4,
       "xg": 3.5,
       "chance": 100,
@@ -5180,7 +5212,7 @@
       "pos": "Volante",
       "remates": 1.4,
       "al_arco": 0.5,
-      "marca": 0.15,
+      "marca": 0.151,
       "goles": 3,
       "xg": 2.0,
       "chance": 100,
@@ -5191,7 +5223,7 @@
       "pos": "Defensa",
       "remates": 1.1,
       "al_arco": 0.4,
-      "marca": 0.123,
+      "marca": 0.124,
       "goles": 2,
       "xg": 1.6,
       "chance": 100,
@@ -5204,7 +5236,7 @@
       "pos": "Delantero",
       "remates": 3.1,
       "al_arco": 1.2,
-      "marca": 0.344,
+      "marca": 0.343,
       "goles": 9,
       "xg": 6.5,
       "chance": 100,
@@ -5311,8 +5343,8 @@
       ]
      }
     ],
-    "mas15": 0.851,
-    "mas35": 0.429,
+    "mas15": 0.852,
+    "mas35": 0.43,
     "valla_l": 0.21,
     "valla_v": 0.168,
     "corners": {
@@ -5417,29 +5449,29 @@
     "descanso": 6,
     "gf_pp": 1.38,
     "gc_pp": 0.75,
-    "xg_pp": 1.59,
+    "xg_pp": 1.61,
     "xga_pp": 1.12
    },
    "pH": 0.366,
-   "pD": 0.286,
+   "pD": 0.285,
    "pA": 0.349,
    "modelo": [
     0.366,
-    0.286,
+    0.285,
     0.349
    ],
    "mercado": null,
-   "over": 0.445,
-   "btts": 0.507,
+   "over": 0.448,
+   "btts": 0.509,
    "xg": [
     1.25,
-    1.21
+    1.22
    ],
    "marcadores": [
     [
      1,
      1,
-     0.136
+     0.135
     ],
     [
      1,
@@ -5470,7 +5502,7 @@
      "pj_pct": 91,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 2 ene",
-     "hace_h": 145
+     "hace_h": 146
     },
     {
      "n": "Goretzka",
@@ -5482,7 +5514,7 @@
      "pj_pct": 23,
      "xgi_pct": 3,
      "news": "Unspecified lesión - Vuelve aprox. el 16 ene",
-     "hace_h": 146
+     "hace_h": 147
     }
    ],
    "bajas_v": [
@@ -5496,7 +5528,7 @@
      "pj_pct": 51,
      "xgi_pct": 6,
      "news": "Lesión (muslo) - Vuelve aprox. el 1 ene",
-     "hace_h": 336
+     "hace_h": 337
     },
     {
      "n": "Ampadu",
@@ -5508,7 +5540,7 @@
      "pj_pct": 100,
      "xgi_pct": 5,
      "news": "Suspendido hasta el 29 dic",
-     "hace_h": 2
+     "hace_h": 3
     },
     {
      "n": "Aaronson",
@@ -5520,7 +5552,7 @@
      "pj_pct": 26,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 197
+     "hace_h": 198
     }
    ],
    "ultima_hora": [
@@ -5535,19 +5567,24 @@
      "pj_pct": 100,
      "xgi_pct": 5,
      "news": "Suspendido hasta el 29 dic",
-     "hace_h": 2
+     "hace_h": 3
     }
    ],
    "noticias": [
     {
+     "titulo": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+     "hace_h": 1
+    },
+    {
      "titulo": "Farke post-match interview - Leeds v Fulham",
      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2g31p0y4o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     },
     {
      "titulo": "Arbeloa post-match interview - Leeds v Fulham",
      "url": "https://www.bbc.co.uk/sport/football/videos/cmge3e04xle3o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     }
    ],
    "combinadas": {
@@ -5570,20 +5607,14 @@
      ]
     },
     "media": {
-     "p": 0.45,
-     "cuota": 2.22,
+     "p": 0.454,
+     "cuota": 2.2,
      "patas": [
       {
-       "tipo": "goles",
-       "cod": "-3.5",
-       "txt": "Menos de 3,5 goles",
-       "p": 0.766
-      },
-      {
-       "tipo": "corners",
-       "cod": "-11.5",
-       "txt": "Menos de 11,5 corners",
-       "p": 0.842
+       "tipo": "res",
+       "cod": "1X",
+       "txt": "Aston Villa gana o empata",
+       "p": 0.651
       },
       {
        "tipo": "tarjetas",
@@ -5594,8 +5625,8 @@
      ]
     },
     "arriesgada": {
-     "p": 0.253,
-     "cuota": 3.96,
+     "p": 0.251,
+     "cuota": 3.98,
      "patas": [
       {
        "tipo": "res",
@@ -5607,7 +5638,7 @@
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.555
+       "p": 0.552
       },
       {
        "tipo": "tarjetas",
@@ -5624,14 +5655,14 @@
       0.52,
       0.52
      ],
-     "gol": 0.644,
-     "mas15": 0.277,
-     "local_marca": 0.403,
-     "visita_marca": 0.404,
+     "gol": 0.646,
+     "mas15": 0.278,
+     "local_marca": 0.404,
+     "visita_marca": 0.406,
      "resultado": [
-      0.27,
-      0.457,
-      0.272
+      0.271,
+      0.456,
+      0.273
      ],
      "marcador": [
       0,
@@ -5662,7 +5693,7 @@
       "pos": "Delantero",
       "remates": 3.8,
       "al_arco": 1.2,
-      "marca": 0.286,
+      "marca": 0.287,
       "goles": 9,
       "xg": 6.5,
       "chance": 100,
@@ -5673,7 +5704,7 @@
       "pos": "Volante",
       "remates": 2.0,
       "al_arco": 0.7,
-      "marca": 0.165,
+      "marca": 0.166,
       "goles": 2,
       "xg": 3.5,
       "chance": 100,
@@ -5706,7 +5737,7 @@
       "pos": "Volante",
       "remates": 1.0,
       "al_arco": 0.3,
-      "marca": 0.084,
+      "marca": 0.085,
       "goles": 6,
       "xg": 1.7,
       "chance": 100,
@@ -5719,9 +5750,9 @@
       "pos": "Delantero",
       "remates": 4.8,
       "al_arco": 1.3,
-      "marca": 0.378,
+      "marca": 0.381,
       "goles": 9,
-      "xg": 10.0,
+      "xg": 10.1,
       "chance": 100,
       "min_pct": 96
      },
@@ -5730,16 +5761,16 @@
       "pos": "Defensa",
       "remates": 1.3,
       "al_arco": 0.4,
-      "marca": 0.121,
+      "marca": 0.122,
       "goles": 2,
-      "xg": 2.7,
+      "xg": 2.8,
       "chance": 100,
       "min_pct": 87
      },
      {
       "n": "Tanaka",
       "pos": "Volante",
-      "remates": 1.0,
+      "remates": 0.9,
       "al_arco": 0.3,
       "marca": 0.091,
       "goles": 0,
@@ -5752,7 +5783,7 @@
       "pos": "Volante",
       "remates": 0.8,
       "al_arco": 0.2,
-      "marca": 0.075,
+      "marca": 0.074,
       "goles": 1,
       "xg": 1.6,
       "chance": 100,
@@ -5790,10 +5821,10 @@
       ]
      }
     ],
-    "mas15": 0.71,
-    "mas35": 0.234,
-    "valla_l": 0.298,
-    "valla_v": 0.287,
+    "mas15": 0.712,
+    "mas35": 0.236,
+    "valla_l": 0.296,
+    "valla_v": 0.286,
     "corners": {
      "l": 4.7,
      "v": 3.7,
@@ -5899,20 +5930,20 @@
     "xg_pp": 1.38,
     "xga_pp": 1.66
    },
-   "pH": 0.482,
-   "pD": 0.285,
-   "pA": 0.233,
+   "pH": 0.483,
+   "pD": 0.284,
+   "pA": 0.232,
    "modelo": [
-    0.482,
-    0.285,
-    0.233
+    0.483,
+    0.284,
+    0.232
    ],
    "mercado": null,
    "over": 0.402,
    "btts": 0.45,
    "xg": [
     1.41,
-    0.89
+    0.88
    ],
    "marcadores": [
     [
@@ -5948,7 +5979,7 @@
      "pj_pct": 36,
      "xgi_pct": 2,
      "news": "Golpe - 75% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     }
    ],
    "bajas_v": [
@@ -5962,7 +5993,7 @@
      "pj_pct": 76,
      "xgi_pct": 19,
      "news": "Lesión (rodilla) - 50% de probabilidad de jugar",
-     "hace_h": 482
+     "hace_h": 483
     },
     {
      "n": "Xhaka",
@@ -5974,7 +6005,7 @@
      "pj_pct": 60,
      "xgi_pct": 6,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 988
+     "hace_h": 989
     },
     {
      "n": "Sadiki",
@@ -5986,7 +6017,7 @@
      "pj_pct": 89,
      "xgi_pct": 4,
      "news": "Lesión (pantorrilla) - 75% de probabilidad de jugar",
-     "hace_h": 213
+     "hace_h": 214
     },
     {
      "n": "Isidor",
@@ -5998,7 +6029,7 @@
      "pj_pct": 47,
      "xgi_pct": 13,
      "news": "Lesión (isquiotibial) - 75% de probabilidad de jugar",
-     "hace_h": 146
+     "hace_h": 147
     },
     {
      "n": "Talbi",
@@ -6010,7 +6041,7 @@
      "pj_pct": 37,
      "xgi_pct": 3,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 16 ene",
-     "hace_h": 148
+     "hace_h": 149
     },
     {
      "n": "Rigg",
@@ -6022,7 +6053,7 @@
      "pj_pct": 39,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 61
+     "hace_h": 62
     },
     {
      "n": "Ballard",
@@ -6034,7 +6065,7 @@
      "pj_pct": 33,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 2 ene",
-     "hace_h": 2037
+     "hace_h": 2038
     },
     {
      "n": "Alderete",
@@ -6046,7 +6077,7 @@
      "pj_pct": 15,
      "xgi_pct": 0,
      "news": "Enfermedad - 75% de probabilidad de jugar",
-     "hace_h": 457
+     "hace_h": 458
     }
    ],
    "ultima_hora": [
@@ -6061,14 +6092,14 @@
      "pj_pct": 36,
      "xgi_pct": 2,
      "news": "Golpe - 75% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     }
    ],
    "noticias": [],
    "combinadas": {
     "media": {
-     "p": 0.455,
-     "cuota": 2.2,
+     "p": 0.466,
+     "cuota": 2.15,
      "patas": [
       {
        "tipo": "goles",
@@ -6077,16 +6108,16 @@
        "p": 0.598
       },
       {
-       "tipo": "corners",
-       "cod": "-11.5",
-       "txt": "Menos de 11,5 corners",
-       "p": 0.761
+       "tipo": "btts",
+       "cod": "NOBTTS",
+       "txt": "No marcan los dos",
+       "p": 0.55
       }
      ]
     },
     "arriesgada": {
-     "p": 0.251,
-     "cuota": 3.99,
+     "p": 0.261,
+     "cuota": 3.83,
      "patas": [
       {
        "tipo": "res",
@@ -6096,15 +6127,15 @@
       },
       {
        "tipo": "goles",
-       "cod": "+1.5",
-       "txt": "Más de 1,5 goles",
-       "p": 0.674
+       "cod": "-2.5",
+       "txt": "Menos de 2,5 goles",
+       "p": 0.598
       },
       {
-       "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.693
+       "tipo": "btts",
+       "cod": "NOBTTS",
+       "txt": "No marcan los dos",
+       "p": 0.55
       },
       {
        "tipo": "tarjetas",
@@ -6126,9 +6157,9 @@
      "local_marca": 0.379,
      "visita_marca": 0.376,
      "resultado": [
-      0.261,
+      0.262,
       0.48,
-      0.259
+      0.258
      ],
      "marcador": [
       0,
@@ -6159,7 +6190,7 @@
       "pos": "Delantero",
       "remates": 7.3,
       "al_arco": 2.3,
-      "marca": 0.477,
+      "marca": 0.478,
       "goles": 7,
       "xg": 9.2,
       "chance": 100,
@@ -6203,7 +6234,7 @@
       "pos": "Volante",
       "remates": 0.8,
       "al_arco": 0.3,
-      "marca": 0.072,
+      "marca": 0.073,
       "goles": 0,
       "xg": 1.1,
       "chance": 100,
@@ -6289,8 +6320,8 @@
     ],
     "mas15": 0.674,
     "mas35": 0.199,
-    "valla_l": 0.412,
-    "valla_v": 0.245,
+    "valla_l": 0.413,
+    "valla_v": 0.244,
     "corners": {
      "l": 5.9,
      "v": 3.4,
@@ -6366,7 +6397,7 @@
     "gf_pp": 0.94,
     "gc_pp": 1.44,
     "xg_pp": 1.36,
-    "xga_pp": 1.63
+    "xga_pp": 1.65
    },
    "v": {
     "n": "Brighton",
@@ -6397,25 +6428,25 @@
     "xga_pp": 1.35
    },
    "pH": 0.161,
-   "pD": 0.253,
-   "pA": 0.586,
+   "pD": 0.252,
+   "pA": 0.587,
    "modelo": [
     0.161,
-    0.253,
-    0.586
+    0.252,
+    0.587
    ],
    "mercado": null,
-   "over": 0.428,
-   "btts": 0.426,
+   "over": 0.431,
+   "btts": 0.428,
    "xg": [
-    0.73,
-    1.66
+    0.74,
+    1.67
    ],
    "marcadores": [
     [
      0,
      1,
-     0.146
+     0.145
     ],
     [
      0,
@@ -6446,7 +6477,7 @@
      "pj_pct": 56,
      "xgi_pct": 11,
      "news": "Lesión (ingle) - Vuelve aprox. el 16 ene",
-     "hace_h": 500
+     "hace_h": 501
     },
     {
      "n": "King",
@@ -6458,7 +6489,7 @@
      "pj_pct": 74,
      "xgi_pct": 10,
      "news": "Lesión (tobillo) - Vuelve aprox. el 16 ene",
-     "hace_h": 314
+     "hace_h": 315
     },
     {
      "n": "Charles",
@@ -6470,7 +6501,7 @@
      "pj_pct": 86,
      "xgi_pct": 7,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 2
+     "hace_h": 3
     },
     {
      "n": "Robinson",
@@ -6482,7 +6513,7 @@
      "pj_pct": 80,
      "xgi_pct": 4,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 3
+     "hace_h": 4
     },
     {
      "n": "Sessegnon",
@@ -6494,7 +6525,7 @@
      "pj_pct": 28,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 316
+     "hace_h": 317
     }
    ],
    "bajas_v": [
@@ -6508,7 +6539,7 @@
      "pj_pct": 62,
      "xgi_pct": 1,
      "news": "Lesión (cadera) - sin fecha de regreso",
-     "hace_h": 484
+     "hace_h": 485
     },
     {
      "n": "Yalcouyé",
@@ -6520,7 +6551,7 @@
      "pj_pct": 24,
      "xgi_pct": 5,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 628
+     "hace_h": 629
     },
     {
      "n": "Struijk",
@@ -6532,7 +6563,7 @@
      "pj_pct": 35,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 26
+     "hace_h": 27
     }
    ],
    "ultima_hora": [
@@ -6547,7 +6578,7 @@
      "pj_pct": 86,
      "xgi_pct": 7,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 2
+     "hace_h": 3
     },
     {
      "equipo": "Fulham",
@@ -6560,7 +6591,7 @@
      "pj_pct": 80,
      "xgi_pct": 4,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 3
+     "hace_h": 4
     },
     {
      "equipo": "Brighton",
@@ -6573,19 +6604,24 @@
      "pj_pct": 35,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 26
+     "hace_h": 27
     }
    ],
    "noticias": [
     {
+     "titulo": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+     "hace_h": 1
+    },
+    {
      "titulo": "Farke post-match interview - Leeds v Fulham",
      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2g31p0y4o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     },
     {
      "titulo": "Arbeloa post-match interview - Leeds v Fulham",
      "url": "https://www.bbc.co.uk/sport/football/videos/cmge3e04xle3o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     }
    ],
    "combinadas": {
@@ -6608,44 +6644,44 @@
      ]
     },
     "media": {
-     "p": 0.455,
-     "cuota": 2.2,
+     "p": 0.453,
+     "cuota": 2.21,
      "patas": [
       {
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.572
+       "p": 0.569
       },
       {
        "tipo": "btts",
        "cod": "NOBTTS",
        "txt": "No marcan los dos",
-       "p": 0.574
+       "p": 0.572
       }
      ]
     },
     "arriesgada": {
-     "p": 0.252,
-     "cuota": 3.97,
+     "p": 0.251,
+     "cuota": 3.99,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.747
+       "p": 0.748
       },
       {
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.572
+       "p": 0.569
       },
       {
        "tipo": "btts",
        "cod": "NOBTTS",
        "txt": "No marcan los dos",
-       "p": 0.574
+       "p": 0.572
       },
       {
        "tipo": "corners",
@@ -6662,14 +6698,14 @@
       0.37,
       0.86
      ],
-     "gol": 0.708,
-     "mas15": 0.349,
-     "local_marca": 0.31,
-     "visita_marca": 0.577,
+     "gol": 0.709,
+     "mas15": 0.35,
+     "local_marca": 0.311,
+     "visita_marca": 0.578,
      "resultado": [
       0.152,
-      0.393,
-      0.455
+      0.392,
+      0.456
      ],
      "marcador": [
       0,
@@ -6744,7 +6780,7 @@
       "pos": "Volante",
       "remates": 0.6,
       "al_arco": 0.2,
-      "marca": 0.039,
+      "marca": 0.041,
       "goles": 0,
       "xg": 1.2,
       "chance": 100,
@@ -6757,7 +6793,7 @@
       "pos": "Volante",
       "remates": 2.3,
       "al_arco": 0.6,
-      "marca": 0.231,
+      "marca": 0.232,
       "goles": 5,
       "xg": 4.5,
       "chance": 100,
@@ -6768,7 +6804,7 @@
       "pos": "Delantero",
       "remates": 1.8,
       "al_arco": 0.5,
-      "marca": 0.188,
+      "marca": 0.189,
       "goles": 4,
       "xg": 3.6,
       "chance": 100,
@@ -6779,7 +6815,7 @@
       "pos": "Defensa",
       "remates": 1.8,
       "al_arco": 0.5,
-      "marca": 0.184,
+      "marca": 0.185,
       "goles": 2,
       "xg": 3.5,
       "chance": 100,
@@ -6864,10 +6900,10 @@
       ]
      }
     ],
-    "mas15": 0.696,
-    "mas35": 0.22,
-    "valla_l": 0.19,
-    "valla_v": 0.48,
+    "mas15": 0.697,
+    "mas35": 0.222,
+    "valla_l": 0.189,
+    "valla_v": 0.479,
     "corners": {
      "l": 5.2,
      "v": 4.2,
@@ -6973,26 +7009,26 @@
     "xg_pp": 1.68,
     "xga_pp": 1.65
    },
-   "pH": 0.254,
+   "pH": 0.255,
    "pD": 0.233,
-   "pA": 0.513,
+   "pA": 0.511,
    "modelo": [
-    0.254,
+    0.255,
     0.233,
-    0.513
+    0.511
    ],
    "mercado": null,
    "over": 0.621,
-   "btts": 0.623,
+   "btts": 0.624,
    "xg": [
-    1.29,
+    1.3,
     1.91
    ],
    "marcadores": [
     [
      1,
      1,
-     0.105
+     0.106
     ],
     [
      1,
@@ -7024,7 +7060,7 @@
      "pj_pct": 64,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 364
+     "hace_h": 365
     }
    ],
    "bajas_v": [
@@ -7038,7 +7074,7 @@
      "pj_pct": 96,
      "xgi_pct": 0,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 5
+     "hace_h": 6
     },
     {
      "n": "Schuster",
@@ -7050,7 +7086,7 @@
      "pj_pct": 21,
      "xgi_pct": 1,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 196
+     "hace_h": 197
     },
     {
      "n": "Hickey",
@@ -7062,7 +7098,7 @@
      "pj_pct": 24,
      "xgi_pct": 0,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 776
+     "hace_h": 777
     }
    ],
    "ultima_hora": [
@@ -7077,26 +7113,26 @@
      "pj_pct": 96,
      "xgi_pct": 0,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 5
+     "hace_h": 6
     }
    ],
    "noticias": [
     {
      "titulo": "Ipswich boss O'Neil feels supported despite uncertainty over future ",
      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
-     "hace_h": 26
+     "hace_h": 27
     }
    ],
    "combinadas": {
     "segura": {
-     "p": 0.651,
+     "p": 0.65,
      "cuota": 1.54,
      "patas": [
       {
        "tipo": "res",
        "cod": "X2",
        "txt": "Brentford gana o empata",
-       "p": 0.746
+       "p": 0.745
       },
       {
        "tipo": "corners",
@@ -7120,7 +7156,7 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.623
+       "p": 0.624
       },
       {
        "tipo": "corners",
@@ -7131,7 +7167,7 @@
      ]
     },
     "arriesgada": {
-     "p": 0.25,
+     "p": 0.251,
      "cuota": 3.99,
      "patas": [
       {
@@ -7150,7 +7186,7 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.623
+       "p": 0.624
       },
       {
        "tipo": "tarjetas",
@@ -7170,11 +7206,11 @@
      "gol": 0.766,
      "mas15": 0.425,
      "local_marca": 0.438,
-     "visita_marca": 0.583,
+     "visita_marca": 0.582,
      "resultado": [
       0.228,
       0.368,
-      0.404
+      0.403
      ],
      "marcador": [
       0,
@@ -7205,7 +7241,7 @@
       "pos": "Delantero",
       "remates": 2.9,
       "al_arco": 0.9,
-      "marca": 0.231,
+      "marca": 0.232,
       "goles": 3,
       "xg": 3.5,
       "chance": 100,
@@ -7216,7 +7252,7 @@
       "pos": "Volante",
       "remates": 2.4,
       "al_arco": 0.7,
-      "marca": 0.19,
+      "marca": 0.191,
       "goles": 2,
       "xg": 2.8,
       "chance": 100,
@@ -7262,7 +7298,7 @@
       "pos": "Delantero",
       "remates": 3.1,
       "al_arco": 1.0,
-      "marca": 0.36,
+      "marca": 0.359,
       "goles": 3,
       "xg": 6.3,
       "chance": 100,
@@ -7273,7 +7309,7 @@
       "pos": "Volante",
       "remates": 1.9,
       "al_arco": 0.6,
-      "marca": 0.238,
+      "marca": 0.237,
       "goles": 4,
       "xg": 3.8,
       "chance": 100,
@@ -7306,7 +7342,7 @@
       "pos": "Volante",
       "remates": 1.3,
       "al_arco": 0.4,
-      "marca": 0.168,
+      "marca": 0.167,
       "goles": 3,
       "xg": 2.6,
       "chance": 100,
@@ -7335,8 +7371,8 @@
     ],
     "mas15": 0.834,
     "mas35": 0.398,
-    "valla_l": 0.148,
-    "valla_v": 0.274,
+    "valla_l": 0.149,
+    "valla_v": 0.273,
     "corners": {
      "l": 4.0,
      "v": 4.0,
@@ -7389,7 +7425,7 @@
    "l": {
     "n": "Tottenham",
     "c": "TOT",
-    "forma": "WWDDL",
+    "forma": "WDDLL",
     "loc": [
      3,
      3,
@@ -7398,21 +7434,21 @@
     "vis": [
      2,
      2,
-     3
+     4
     ],
     "ultimo": {
-     "rival": "Hull City",
-     "gf": 0,
+     "rival": "Liverpool",
+     "gf": 1,
      "gc": 2,
      "local": false,
      "r": "L",
-     "fecha": "2026-12-14T20:00:00+00:00"
+     "fecha": "2026-12-19T17:30:00+00:00"
     },
-    "descanso": 11,
-    "gf_pp": 1.07,
-    "gc_pp": 1.0,
-    "xg_pp": 1.4,
-    "xga_pp": 1.16
+    "descanso": 6,
+    "gf_pp": 1.06,
+    "gc_pp": 1.06,
+    "xg_pp": 1.35,
+    "xga_pp": 1.12
    },
    "v": {
     "n": "Bournemouth",
@@ -7442,26 +7478,26 @@
     "xg_pp": 1.84,
     "xga_pp": 1.36
    },
-   "pH": 0.408,
+   "pH": 0.406,
    "pD": 0.297,
-   "pA": 0.296,
+   "pA": 0.297,
    "modelo": [
-    0.408,
+    0.406,
     0.297,
-    0.296
+    0.297
    ],
    "mercado": null,
-   "over": 0.396,
+   "over": 0.395,
    "btts": 0.463,
    "xg": [
-    1.25,
+    1.24,
     1.02
    ],
    "marcadores": [
     [
      1,
      1,
-     0.138
+     0.139
     ],
     [
      1,
@@ -7489,10 +7525,10 @@
      "titular": false,
      "goles": 0,
      "asist": 0,
-     "pj_pct": 26,
+     "pj_pct": 25,
      "xgi_pct": 4,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 673
+     "hace_h": 674
     }
    ],
    "bajas_v": [
@@ -7506,7 +7542,7 @@
      "pj_pct": 54,
      "xgi_pct": 6,
      "news": "Lesión (cabeza) - 75% de probabilidad de jugar",
-     "hace_h": 2
+     "hace_h": 3
     }
    ],
    "ultima_hora": [
@@ -7521,34 +7557,34 @@
      "pj_pct": 54,
      "xgi_pct": 6,
      "news": "Lesión (cabeza) - 75% de probabilidad de jugar",
-     "hace_h": 2
+     "hace_h": 3
     }
    ],
    "noticias": [
     {
      "titulo": "Hull punish Spurs' early errors to extend unbeaten run",
      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 116
+     "hace_h": 117
     },
     {
-     "titulo": "Two men charged as Spurs' Udogie allegedly threatened with gun",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 47
+     "titulo": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+     "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+     "hace_h": 0
     },
     {
      "titulo": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 116
+     "hace_h": 117
     },
     {
      "titulo": "'I don't want to blame anyone' - Rose on late Bournemouth draw",
      "url": "https://www.bbc.co.uk/sport/football/videos/cm0jxj6j8zepo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     },
     {
      "titulo": "Lampard pleased with Coventry fightback",
      "url": "https://www.bbc.co.uk/sport/football/videos/cv36g6rd8jwpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     }
    ],
    "combinadas": {
@@ -7560,31 +7596,31 @@
        "tipo": "res",
        "cod": "1X",
        "txt": "Tottenham gana o empata",
-       "p": 0.704
+       "p": 0.702
       },
       {
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.604
+       "p": 0.605
       }
      ]
     },
     "arriesgada": {
-     "p": 0.253,
-     "cuota": 3.96,
+     "p": 0.254,
+     "cuota": 3.94,
      "patas": [
       {
        "tipo": "res",
        "cod": "X2",
        "txt": "Bournemouth gana o empata",
-       "p": 0.593
+       "p": 0.595
       },
       {
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.604
+       "p": 0.605
       },
       {
        "tipo": "corners",
@@ -7601,14 +7637,14 @@
       0.44,
       0.61
      ],
-     "gol": 0.651,
+     "gol": 0.65,
      "mas15": 0.283,
-     "local_marca": 0.354,
+     "local_marca": 0.353,
      "visita_marca": 0.459,
      "resultado": [
-      0.217,
+      0.216,
       0.45,
-      0.333
+      0.334
      ],
      "marcador": [
       0,
@@ -7619,7 +7655,7 @@
      {
       "n": "Kinsky",
       "atajadas": 42,
-      "por_partido": 2.7,
+      "por_partido": 2.6,
       "vallas": 6,
       "chance": 100,
       "esperadas": 2.6
@@ -7639,55 +7675,55 @@
       "pos": "Delantero",
       "remates": 2.8,
       "al_arco": 0.9,
-      "marca": 0.228,
+      "marca": 0.227,
       "goles": 2,
-      "xg": 4.3,
+      "xg": 4.4,
       "chance": 100,
-      "min_pct": 65
+      "min_pct": 63
      },
      {
       "n": "Maddison",
       "pos": "Volante",
-      "remates": 1.4,
+      "remates": 1.3,
       "al_arco": 0.4,
-      "marca": 0.117,
+      "marca": 0.115,
       "goles": 4,
       "xg": 2.1,
       "chance": 100,
-      "min_pct": 40
+      "min_pct": 39
      },
      {
       "n": "Van Hecke",
       "pos": "Defensa",
-      "remates": 1.2,
+      "remates": 1.3,
       "al_arco": 0.4,
-      "marca": 0.104,
+      "marca": 0.109,
       "goles": 2,
-      "xg": 1.8,
+      "xg": 2.0,
       "chance": 100,
-      "min_pct": 95
+      "min_pct": 91
      },
      {
       "n": "Kudus",
       "pos": "Volante",
       "remates": 1.1,
       "al_arco": 0.3,
-      "marca": 0.095,
+      "marca": 0.096,
       "goles": 1,
       "xg": 1.7,
       "chance": 100,
-      "min_pct": 73
+      "min_pct": 70
      },
      {
-      "n": "Gallagher",
+      "n": "Tonali",
       "pos": "Volante",
       "remates": 0.9,
       "al_arco": 0.3,
-      "marca": 0.083,
-      "goles": 1,
+      "marca": 0.081,
+      "goles": 0,
       "xg": 1.4,
       "chance": 100,
-      "min_pct": 35
+      "min_pct": 86
      }
     ],
     "jugadores_v": [
@@ -7740,7 +7776,7 @@
       "pos": "Defensa",
       "remates": 1.1,
       "al_arco": 0.3,
-      "marca": 0.094,
+      "marca": 0.095,
       "goles": 1,
       "xg": 2.9,
       "chance": 100,
@@ -7803,10 +7839,10 @@
       ]
      }
     ],
-    "mas15": 0.669,
-    "mas35": 0.195,
-    "valla_l": 0.36,
-    "valla_v": 0.287,
+    "mas15": 0.668,
+    "mas35": 0.194,
+    "valla_l": 0.359,
+    "valla_v": 0.289,
     "corners": {
      "l": 6.0,
      "v": 3.6,
@@ -7814,7 +7850,7 @@
      "lineas": {
       "7.5": 0.726,
       "8.5": 0.611,
-      "9.5": 0.49,
+      "9.5": 0.489,
       "10.5": 0.374,
       "11.5": 0.272
      }
@@ -7887,9 +7923,9 @@
    "v": {
     "n": "Liverpool",
     "c": "LIV",
-    "forma": "WDWLD",
+    "forma": "DWLDW",
     "loc": [
-     3,
+     4,
      3,
      2
     ],
@@ -7899,33 +7935,33 @@
      1
     ],
     "ultimo": {
-     "rival": "Leeds United",
-     "gf": 0,
-     "gc": 0,
+     "rival": "Tottenham",
+     "gf": 2,
+     "gc": 1,
      "local": true,
-     "r": "D",
-     "fecha": "2026-12-12T15:00:00+00:00"
+     "r": "W",
+     "fecha": "2026-12-19T17:30:00+00:00"
     },
-    "descanso": 14,
-    "gf_pp": 1.4,
+    "descanso": 7,
+    "gf_pp": 1.44,
     "gc_pp": 1.0,
-    "xg_pp": 1.92,
-    "xga_pp": 1.34
+    "xg_pp": 1.83,
+    "xga_pp": 1.29
    },
-   "pH": 0.319,
-   "pD": 0.314,
-   "pA": 0.367,
+   "pH": 0.328,
+   "pD": 0.315,
+   "pA": 0.357,
    "modelo": [
-    0.319,
-    0.314,
-    0.367
+    0.328,
+    0.315,
+    0.357
    ],
    "mercado": null,
-   "over": 0.344,
-   "btts": 0.423,
+   "over": 0.342,
+   "btts": 0.422,
    "xg": [
-    0.99,
-    1.09
+    1.0,
+    1.07
    ],
    "marcadores": [
     [
@@ -7936,12 +7972,12 @@
     [
      0,
      0,
-     0.132
+     0.133
     ],
     [
      0,
      1,
-     0.13
+     0.128
     ]
    ],
    "confianza": "baja",
@@ -7950,6 +7986,7 @@
     "Hull City viene rindiendo por encima de lo esperado en sus últimos 3 partidos.",
     "Liverpool viene rindiendo por debajo de lo esperado en sus últimos 3 partidos.",
     "Hull City no tendría a titulares habituales: McBurnie.",
+    "Liverpool no tendría a titulares habituales: Araujo.",
     "Dudas en Liverpool: Virgil (75%)."
    ],
    "bajas_l": [
@@ -7963,7 +8000,7 @@
      "pj_pct": 84,
      "xgi_pct": 23,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 117
+     "hace_h": 118
     },
     {
      "n": "Iroegbunam",
@@ -7975,7 +8012,7 @@
      "pj_pct": 28,
      "xgi_pct": 3,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 652
+     "hace_h": 653
     },
     {
      "n": "Stroud",
@@ -7987,10 +8024,22 @@
      "pj_pct": 49,
      "xgi_pct": 2,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 386
+     "hace_h": 387
     }
    ],
    "bajas_v": [
+    {
+     "n": "Araujo",
+     "pos": "Defensa",
+     "chance": 0,
+     "titular": true,
+     "goles": 0,
+     "asist": 0,
+     "pj_pct": 77,
+     "xgi_pct": 4,
+     "news": "Suspendido hasta el 30 dic",
+     "hace_h": 0
+    },
     {
      "n": "Virgil",
      "pos": "Defensa",
@@ -7998,10 +8047,10 @@
      "titular": true,
      "goles": 0,
      "asist": 0,
-     "pj_pct": 93,
+     "pj_pct": 88,
      "xgi_pct": 3,
      "news": "Lesión (rodilla) - 25% de probabilidad de jugar",
-     "hace_h": 228
+     "hace_h": 229
     },
     {
      "n": "Gravenberch",
@@ -8010,23 +8059,42 @@
      "titular": false,
      "goles": 0,
      "asist": 1,
-     "pj_pct": 25,
+     "pj_pct": 24,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 1106
+     "hace_h": 1107
     }
    ],
-   "ultima_hora": [],
+   "ultima_hora": [
+    {
+     "equipo": "Liverpool",
+     "n": "Araujo",
+     "pos": "Defensa",
+     "chance": 0,
+     "titular": true,
+     "goles": 0,
+     "asist": 0,
+     "pj_pct": 77,
+     "xgi_pct": 4,
+     "news": "Suspendido hasta el 30 dic",
+     "hace_h": 0
+    }
+   ],
    "noticias": [
     {
      "titulo": "Football regulator opens investigation into Hull City ",
      "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 26
+     "hace_h": 27
     },
     {
      "titulo": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
+    },
+    {
+     "titulo": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+     "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+     "hace_h": 0
     },
     {
      "titulo": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
@@ -8041,14 +8109,14 @@
    ],
    "combinadas": {
     "segura": {
-     "p": 0.689,
-     "cuota": 1.45,
+     "p": 0.683,
+     "cuota": 1.46,
      "patas": [
       {
        "tipo": "corners",
        "cod": "+7.5",
        "txt": "Más de 7,5 corners",
-       "p": 0.832
+       "p": 0.825
       },
       {
        "tipo": "tarjetas",
@@ -8059,44 +8127,44 @@
      ]
     },
     "media": {
-     "p": 0.514,
+     "p": 0.516,
      "cuota": 1.94,
      "patas": [
       {
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.656
+       "p": 0.658
       },
       {
        "tipo": "btts",
        "cod": "NOBTTS",
        "txt": "No marcan los dos",
-       "p": 0.577
+       "p": 0.578
       }
      ]
     },
     "arriesgada": {
-     "p": 0.254,
-     "cuota": 3.93,
+     "p": 0.255,
+     "cuota": 3.92,
      "patas": [
       {
        "tipo": "res",
        "cod": "12",
        "txt": "No hay empate",
-       "p": 0.686
+       "p": 0.684
       },
       {
        "tipo": "goles",
        "cod": "-2.5",
        "txt": "Menos de 2,5 goles",
-       "p": 0.656
+       "p": 0.658
       },
       {
        "tipo": "btts",
        "cod": "NOBTTS",
        "txt": "No marcan los dos",
-       "p": 0.577
+       "p": 0.578
       },
       {
        "tipo": "tarjetas",
@@ -8110,17 +8178,17 @@
    "completo": {
     "primer_tiempo": {
      "xg": [
-      0.46,
-      0.47
+      0.47,
+      0.46
      ],
-     "gol": 0.605,
-     "mas15": 0.238,
-     "local_marca": 0.369,
-     "visita_marca": 0.375,
+     "gol": 0.604,
+     "mas15": 0.237,
+     "local_marca": 0.373,
+     "visita_marca": 0.368,
      "resultado": [
-      0.255,
-      0.485,
-      0.261
+      0.26,
+      0.486,
+      0.255
      ],
      "marcador": [
       0,
@@ -8138,7 +8206,7 @@
      },
      {
       "n": "A.Becker",
-      "atajadas": 45,
+      "atajadas": 47,
       "por_partido": 2.9,
       "vallas": 6,
       "chance": 100,
@@ -8151,7 +8219,7 @@
       "pos": "Volante",
       "remates": 2.2,
       "al_arco": 0.7,
-      "marca": 0.178,
+      "marca": 0.18,
       "goles": 4,
       "xg": 3.3,
       "chance": 100,
@@ -8162,7 +8230,7 @@
       "pos": "Volante",
       "remates": 0.8,
       "al_arco": 0.3,
-      "marca": 0.072,
+      "marca": 0.073,
       "goles": 1,
       "xg": 1.2,
       "chance": 100,
@@ -8173,7 +8241,7 @@
       "pos": "Defensa",
       "remates": 0.7,
       "al_arco": 0.2,
-      "marca": 0.064,
+      "marca": 0.065,
       "goles": 1,
       "xg": 1.1,
       "chance": 100,
@@ -8184,7 +8252,7 @@
       "pos": "Volante",
       "remates": 0.7,
       "al_arco": 0.2,
-      "marca": 0.064,
+      "marca": 0.065,
       "goles": 1,
       "xg": 1.1,
       "chance": 100,
@@ -8195,7 +8263,7 @@
       "pos": "Volante",
       "remates": 0.5,
       "al_arco": 0.2,
-      "marca": 0.046,
+      "marca": 0.047,
       "goles": 1,
       "xg": 0.8,
       "chance": 100,
@@ -8206,83 +8274,83 @@
      {
       "n": "Isak",
       "pos": "Delantero",
-      "remates": 4.6,
-      "al_arco": 1.5,
-      "marca": 0.266,
+      "remates": 4.5,
+      "al_arco": 1.4,
+      "marca": 0.257,
       "goles": 7,
       "xg": 8.2,
       "chance": 100,
-      "min_pct": 90
+      "min_pct": 85
      },
      {
       "n": "Wirtz",
       "pos": "Volante",
-      "remates": 2.0,
+      "remates": 1.9,
       "al_arco": 0.6,
-      "marca": 0.124,
+      "marca": 0.12,
       "goles": 3,
       "xg": 3.5,
       "chance": 100,
-      "min_pct": 96
+      "min_pct": 92
      },
      {
       "n": "Szoboszlai",
       "pos": "Volante",
-      "remates": 1.7,
+      "remates": 1.6,
       "al_arco": 0.5,
-      "marca": 0.107,
+      "marca": 0.103,
       "goles": 3,
       "xg": 3.0,
       "chance": 100,
-      "min_pct": 80
+      "min_pct": 76
      },
      {
       "n": "Barcola",
       "pos": "Volante",
       "remates": 1.6,
       "al_arco": 0.5,
-      "marca": 0.102,
+      "marca": 0.1,
       "goles": 1,
-      "xg": 2.8,
+      "xg": 2.9,
       "chance": 100,
-      "min_pct": 65
+      "min_pct": 62
      },
      {
       "n": "Munoz",
       "pos": "Volante",
       "remates": 1.1,
-      "al_arco": 0.4,
-      "marca": 0.073,
+      "al_arco": 0.3,
+      "marca": 0.07,
       "goles": 3,
       "xg": 2.0,
       "chance": 100,
-      "min_pct": 53
+      "min_pct": 51
      }
     ],
     "h2h": [],
-    "mas15": 0.621,
-    "mas35": 0.157,
-    "valla_l": 0.336,
-    "valla_v": 0.373,
+    "mas15": 0.619,
+    "mas35": 0.156,
+    "valla_l": 0.344,
+    "valla_v": 0.367,
     "corners": {
      "l": 4.2,
      "v": 6.7,
-     "total": 10.9,
+     "total": 10.8,
      "lineas": {
       "7.5": 0.828,
       "8.5": 0.736,
-      "9.5": 0.629,
+      "9.5": 0.628,
       "10.5": 0.515,
-      "11.5": 0.404
+      "11.5": 0.403
      }
     },
     "remates": {
      "l": 11.1,
-     "v": 16.3
+     "v": 16.1
     },
     "al_arco": {
      "l": 3.5,
-     "v": 5.2
+     "v": 5.1
     },
     "tarjetas": {
      "l": 2.4,
@@ -8369,17 +8437,17 @@
     "xg_pp": 2.0,
     "xga_pp": 1.25
    },
-   "pH": 0.337,
+   "pH": 0.338,
    "pD": 0.265,
-   "pA": 0.398,
+   "pA": 0.397,
    "modelo": [
-    0.337,
+    0.338,
     0.265,
-    0.398
+    0.397
    ],
    "mercado": null,
    "over": 0.528,
-   "btts": 0.57,
+   "btts": 0.571,
    "xg": [
     1.32,
     1.47
@@ -8419,7 +8487,7 @@
      "pj_pct": 54,
      "xgi_pct": 11,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 3
+     "hace_h": 4
     },
     {
      "n": "Burn",
@@ -8431,7 +8499,7 @@
      "pj_pct": 54,
      "xgi_pct": 2,
      "news": "Lesión (tobillo) - 75% de probabilidad de jugar",
-     "hace_h": 5
+     "hace_h": 6
     },
     {
      "n": "Botman",
@@ -8443,7 +8511,7 @@
      "pj_pct": 46,
      "xgi_pct": 1,
      "news": "Lesión (espalda) - 75% de probabilidad de jugar",
-     "hace_h": 4
+     "hace_h": 5
     }
    ],
    "bajas_v": [],
@@ -8459,7 +8527,7 @@
      "pj_pct": 54,
      "xgi_pct": 11,
      "news": "Suspendido hasta el 30 dic",
-     "hace_h": 3
+     "hace_h": 4
     },
     {
      "equipo": "Newcastle",
@@ -8472,7 +8540,7 @@
      "pj_pct": 54,
      "xgi_pct": 2,
      "news": "Lesión (tobillo) - 75% de probabilidad de jugar",
-     "hace_h": 5
+     "hace_h": 6
     },
     {
      "equipo": "Newcastle",
@@ -8485,29 +8553,29 @@
      "pj_pct": 46,
      "xgi_pct": 1,
      "news": "Lesión (espalda) - 75% de probabilidad de jugar",
-     "hace_h": 4
+     "hace_h": 5
     }
    ],
    "noticias": [
     {
+     "titulo": "Donnarumma slips up again to leave questions over Man City keeper",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+     "hace_h": 1
+    },
+    {
      "titulo": "Fernandez v Cherki - Man City's revolving door at number 10",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 11
+     "hace_h": 12
     },
     {
      "titulo": "Will Sheikh Mansour be forced to sell Man City?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 57
-    },
-    {
-     "titulo": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 58
     }
    ],
    "combinadas": {
     "media": {
-     "p": 0.472,
+     "p": 0.473,
      "cuota": 2.12,
      "patas": [
       {
@@ -8520,7 +8588,7 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.57
+       "p": 0.571
       },
       {
        "tipo": "tarjetas",
@@ -8538,7 +8606,7 @@
        "tipo": "res",
        "cod": "X2",
        "txt": "Manchester City gana o empata",
-       "p": 0.665
+       "p": 0.664
       },
       {
        "tipo": "goles",
@@ -8550,7 +8618,7 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.57
+       "p": 0.571
       },
       {
        "tipo": "corners",
@@ -8568,12 +8636,12 @@
       0.56
      ],
      "gol": 0.676,
-     "mas15": 0.31,
-     "local_marca": 0.434,
+     "mas15": 0.311,
+     "local_marca": 0.435,
      "visita_marca": 0.427,
      "resultado": [
-      0.286,
-      0.436,
+      0.287,
+      0.435,
       0.278
      ],
      "marcador": [
@@ -8770,9 +8838,9 @@
      }
     ],
     "mas15": 0.773,
-    "mas35": 0.305,
+    "mas35": 0.306,
     "valla_l": 0.231,
-    "valla_v": 0.267,
+    "valla_v": 0.266,
     "corners": {
      "l": 5.0,
      "v": 4.8,
@@ -8878,20 +8946,20 @@
     "xg_pp": 1.48,
     "xga_pp": 1.6
    },
-   "pH": 0.251,
+   "pH": 0.252,
    "pD": 0.24,
-   "pA": 0.509,
+   "pA": 0.508,
    "modelo": [
-    0.251,
+    0.252,
     0.24,
-    0.509
+    0.508
    ],
    "mercado": null,
-   "over": 0.586,
-   "btts": 0.596,
+   "over": 0.587,
+   "btts": 0.597,
    "xg": [
     1.22,
-    1.83
+    1.82
    ],
    "marcadores": [
     [
@@ -8928,7 +8996,7 @@
      "pj_pct": 34,
      "xgi_pct": 10,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 674
+     "hace_h": 675
     }
    ],
    "bajas_v": [
@@ -8942,7 +9010,7 @@
      "pj_pct": 39,
      "xgi_pct": 10,
      "news": "Lesión (muslo) - 75% de probabilidad de jugar",
-     "hace_h": 1346
+     "hace_h": 1347
     },
     {
      "n": "Emegha",
@@ -8954,7 +9022,7 @@
      "pj_pct": 19,
      "xgi_pct": 9,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 169
+     "hace_h": 170
     },
     {
      "n": "James",
@@ -8966,7 +9034,7 @@
      "pj_pct": 22,
      "xgi_pct": 2,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 1685
+     "hace_h": 1686
     },
     {
      "n": "Hato",
@@ -8978,7 +9046,7 @@
      "pj_pct": 31,
      "xgi_pct": 1,
      "news": "Lesión (espalda) - sin fecha de regreso",
-     "hace_h": 1221
+     "hace_h": 1222
     }
    ],
    "ultima_hora": [],
@@ -8986,22 +9054,17 @@
     {
      "titulo": "'I don't want to blame anyone' - Rose on late Bournemouth draw",
      "url": "https://www.bbc.co.uk/sport/football/videos/cm0jxj6j8zepo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     },
     {
      "titulo": "Lampard pleased with Coventry fightback",
      "url": "https://www.bbc.co.uk/sport/football/videos/cv36g6rd8jwpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 1
+     "hace_h": 2
     },
     {
      "titulo": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
      "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 36
-    },
-    {
-     "titulo": "Can Palmer salvage his season with Chelsea?",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
-     "hace_h": 60
+     "hace_h": 37
     }
    ],
    "combinadas": {
@@ -9013,19 +9076,19 @@
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.586
+       "p": 0.587
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.596
+       "p": 0.597
       }
      ]
     },
     "arriesgada": {
-     "p": 0.257,
-     "cuota": 3.89,
+     "p": 0.258,
+     "cuota": 3.88,
      "patas": [
       {
        "tipo": "res",
@@ -9037,13 +9100,13 @@
        "tipo": "goles",
        "cod": "+2.5",
        "txt": "Más de 2,5 goles",
-       "p": 0.586
+       "p": 0.587
       },
       {
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.596
+       "p": 0.597
       },
       {
        "tipo": "tarjetas",
@@ -9061,13 +9124,13 @@
       0.74
      ],
      "gol": 0.706,
-     "mas15": 0.345,
-     "local_marca": 0.381,
+     "mas15": 0.346,
+     "local_marca": 0.382,
      "visita_marca": 0.524,
      "resultado": [
-      0.213,
+      0.214,
       0.409,
-      0.378
+      0.377
      ],
      "marcador": [
       0,
@@ -9098,7 +9161,7 @@
       "pos": "Delantero",
       "remates": 2.7,
       "al_arco": 1.1,
-      "marca": 0.24,
+      "marca": 0.241,
       "goles": 2,
       "xg": 4.0,
       "chance": 100,
@@ -9109,7 +9172,7 @@
       "pos": "Volante",
       "remates": 2.4,
       "al_arco": 1.0,
-      "marca": 0.215,
+      "marca": 0.216,
       "goles": 4,
       "xg": 3.5,
       "chance": 100,
@@ -9166,7 +9229,7 @@
       "pos": "Volante",
       "remates": 2.2,
       "al_arco": 0.8,
-      "marca": 0.249,
+      "marca": 0.248,
       "goles": 4,
       "xg": 3.5,
       "chance": 100,
@@ -9188,7 +9251,7 @@
       "pos": "Volante",
       "remates": 1.3,
       "al_arco": 0.5,
-      "marca": 0.154,
+      "marca": 0.153,
       "goles": 3,
       "xg": 2.0,
       "chance": 100,
@@ -9208,9 +9271,9 @@
     ],
     "h2h": [],
     "mas15": 0.813,
-    "mas35": 0.362,
+    "mas35": 0.363,
     "valla_l": 0.161,
-    "valla_v": 0.296,
+    "valla_v": 0.295,
     "corners": {
      "l": 4.1,
      "v": 5.0,
@@ -9316,19 +9379,19 @@
     "xg_pp": 1.61,
     "xga_pp": 1.39
    },
-   "pH": 0.374,
+   "pH": 0.375,
    "pD": 0.264,
-   "pA": 0.363,
+   "pA": 0.362,
    "modelo": [
-    0.374,
+    0.375,
     0.264,
-    0.363
+    0.362
    ],
    "mercado": null,
-   "over": 0.538,
+   "over": 0.539,
    "btts": 0.58,
    "xg": [
-    1.42,
+    1.43,
     1.41
    ],
    "marcadores": [
@@ -9365,7 +9428,7 @@
      "pj_pct": 65,
      "xgi_pct": 9,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 144
+     "hace_h": 145
     },
     {
      "n": "Martinez",
@@ -9377,7 +9440,7 @@
      "pj_pct": 59,
      "xgi_pct": 3,
      "news": "Unspecified lesión - 50% de probabilidad de jugar",
-     "hace_h": 292
+     "hace_h": 293
     },
     {
      "n": "Yoro",
@@ -9389,7 +9452,7 @@
      "pj_pct": 47,
      "xgi_pct": 1,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 338
+     "hace_h": 339
     },
     {
      "n": "De Ligt",
@@ -9401,7 +9464,7 @@
      "pj_pct": 19,
      "xgi_pct": 1,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 144
+     "hace_h": 145
     },
     {
      "n": "Baleba",
@@ -9413,7 +9476,7 @@
      "pj_pct": 17,
      "xgi_pct": 0,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 1 feb",
-     "hace_h": 1101
+     "hace_h": 1102
     }
    ],
    "bajas_v": [
@@ -9427,7 +9490,7 @@
      "pj_pct": 74,
      "xgi_pct": 9,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 2 ene",
-     "hace_h": 407
+     "hace_h": 408
     },
     {
      "n": "Wood",
@@ -9439,7 +9502,7 @@
      "pj_pct": 15,
      "xgi_pct": 4,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 5 ene",
-     "hace_h": 28
+     "hace_h": 29
     }
    ],
    "ultima_hora": [
@@ -9454,36 +9517,31 @@
      "pj_pct": 15,
      "xgi_pct": 4,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 5 ene",
-     "hace_h": 28
+     "hace_h": 29
     }
    ],
    "noticias": [
     {
-     "titulo": "'Bring on relegation' - why some Man Utd fans want the drop",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 35
-    },
-    {
      "titulo": "Man Utd boss Pochettino happy with Rashford talks",
      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 31
+     "hace_h": 32
     },
     {
-     "titulo": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 55
+     "titulo": "'Bring on relegation' - why some Man Utd fans want the drop",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
+     "hace_h": 36
     }
    ],
    "combinadas": {
     "media": {
      "p": 0.458,
-     "cuota": 2.19,
+     "cuota": 2.18,
      "patas": [
       {
        "tipo": "goles",
        "cod": "+1.5",
        "txt": "Más de 1,5 goles",
-       "p": 0.78
+       "p": 0.781
       },
       {
        "tipo": "btts",
@@ -9507,13 +9565,13 @@
        "tipo": "res",
        "cod": "X2",
        "txt": "Nottingham Forest gana o empata",
-       "p": 0.628
+       "p": 0.627
       },
       {
        "tipo": "goles",
        "cod": "+1.5",
        "txt": "Más de 1,5 goles",
-       "p": 0.78
+       "p": 0.781
       },
       {
        "tipo": "btts",
@@ -9538,10 +9596,10 @@
      ],
      "gol": 0.718,
      "mas15": 0.361,
-     "local_marca": 0.425,
-     "visita_marca": 0.51,
+     "local_marca": 0.426,
+     "visita_marca": 0.509,
      "resultado": [
-      0.248,
+      0.249,
       0.405,
       0.347
      ],
@@ -9574,7 +9632,7 @@
       "pos": "Volante",
       "remates": 4.1,
       "al_arco": 1.2,
-      "marca": 0.29,
+      "marca": 0.291,
       "goles": 5,
       "xg": 6.6,
       "chance": 100,
@@ -9738,10 +9796,10 @@
       ]
      }
     ],
-    "mas15": 0.78,
-    "mas35": 0.315,
-    "valla_l": 0.244,
-    "valla_v": 0.241,
+    "mas15": 0.781,
+    "mas35": 0.316,
+    "valla_l": 0.245,
+    "valla_v": 0.24,
     "corners": {
      "l": 5.7,
      "v": 3.4,
@@ -9847,20 +9905,20 @@
     "xg_pp": 1.81,
     "xga_pp": 1.0
    },
-   "pH": 0.169,
-   "pD": 0.213,
-   "pA": 0.618,
+   "pH": 0.17,
+   "pD": 0.214,
+   "pA": 0.617,
    "modelo": [
-    0.169,
-    0.213,
-    0.618
+    0.17,
+    0.214,
+    0.617
    ],
    "mercado": null,
    "over": 0.594,
-   "btts": 0.553,
+   "btts": 0.554,
    "xg": [
     0.98,
-    2.1
+    2.09
    ],
    "marcadores": [
     [
@@ -9896,7 +9954,7 @@
      "pj_pct": 81,
      "xgi_pct": 6,
      "news": "Lesión (rodilla) - 25% de probabilidad de jugar",
-     "hace_h": 386
+     "hace_h": 387
     },
     {
      "n": "Timber",
@@ -9908,7 +9966,7 @@
      "pj_pct": 44,
      "xgi_pct": 3,
      "news": "Lesión (tobillo) - Vuelve aprox. el 2 ene",
-     "hace_h": 28
+     "hace_h": 29
     }
    ],
    "bajas_v": [],
@@ -9924,25 +9982,25 @@
      "pj_pct": 44,
      "xgi_pct": 3,
      "news": "Lesión (tobillo) - Vuelve aprox. el 2 ene",
-     "hace_h": 28
+     "hace_h": 29
     }
    ],
    "noticias": [
     {
      "titulo": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss",
-     "hace_h": 26
+     "hace_h": 27
     },
     {
      "titulo": "The evolution of Arsenal - what is the next step for Arteta?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
-     "hace_h": 58
+     "hace_h": 59
     }
    ],
    "combinadas": {
     "segura": {
      "p": 0.656,
-     "cuota": 1.52,
+     "cuota": 1.53,
      "patas": [
       {
        "tipo": "res",
@@ -9972,7 +10030,7 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.553
+       "p": 0.554
       }
      ]
     },
@@ -9990,7 +10048,7 @@
        "tipo": "btts",
        "cod": "BTTS",
        "txt": "Ambos marcan",
-       "p": 0.553
+       "p": 0.554
       },
       {
        "tipo": "corners",
@@ -10084,7 +10142,7 @@
       "pos": "Delantero",
       "remates": 1.2,
       "al_arco": 0.4,
-      "marca": 0.098,
+      "marca": 0.099,
       "goles": 1,
       "xg": 2.1,
       "chance": 100,
@@ -10119,7 +10177,7 @@
       "pos": "Volante",
       "remates": 2.1,
       "al_arco": 0.8,
-      "marca": 0.249,
+      "marca": 0.248,
       "goles": 5,
       "xg": 3.7,
       "chance": 100,
@@ -10262,11 +10320,991 @@
     null,
     null
    ]
+  },
+  {
+   "id": 176,
+   "f": "2026-12-29T19:30:00+00:00",
+   "fecha": 18,
+   "estado": "pendiente",
+   "l": {
+    "n": "Hull City",
+    "c": "HUL",
+    "forma": "WDWWL",
+    "loc": [
+     3,
+     5,
+     0
+    ],
+    "vis": [
+     3,
+     1,
+     4
+    ],
+    "ultimo": {
+     "rival": "Manchester City",
+     "gf": 1,
+     "gc": 2,
+     "local": false,
+     "r": "L",
+     "fecha": "2026-12-19T15:00:00+00:00"
+    },
+    "descanso": 10,
+    "gf_pp": 1.38,
+    "gc_pp": 1.0,
+    "xg_pp": 1.07,
+    "xga_pp": 1.51
+   },
+   "v": {
+    "n": "Leeds United",
+    "c": "LEE",
+    "forma": "WLWDW",
+    "loc": [
+     5,
+     3,
+     0
+    ],
+    "vis": [
+     2,
+     3,
+     3
+    ],
+    "ultimo": {
+     "rival": "Fulham",
+     "gf": 3,
+     "gc": 0,
+     "local": true,
+     "r": "W",
+     "fecha": "2026-12-19T15:00:00+00:00"
+    },
+    "descanso": 10,
+    "gf_pp": 1.38,
+    "gc_pp": 0.75,
+    "xg_pp": 1.61,
+    "xga_pp": 1.12
+   },
+   "pH": 0.272,
+   "pD": 0.338,
+   "pA": 0.39,
+   "modelo": [
+    0.272,
+    0.338,
+    0.39
+   ],
+   "mercado": null,
+   "over": 0.272,
+   "btts": 0.356,
+   "xg": [
+    0.8,
+    1.01
+   ],
+   "marcadores": [
+    [
+     0,
+     0,
+     0.17
+    ],
+    [
+     0,
+     1,
+     0.159
+    ],
+    [
+     1,
+     1,
+     0.139
+    ]
+   ],
+   "confianza": "baja",
+   "cautela": 0.0,
+   "claves": [
+    "Hull City viene rindiendo por encima de lo esperado en sus últimos 3 partidos.",
+    "Hull City no tendría a titulares habituales: McBurnie.",
+    "Leeds United no tendría a titulares habituales: Okafor."
+   ],
+   "bajas_l": [
+    {
+     "n": "McBurnie",
+     "pos": "Delantero",
+     "chance": 0,
+     "titular": true,
+     "goles": 7,
+     "asist": 4,
+     "pj_pct": 84,
+     "xgi_pct": 23,
+     "news": "Lesión (muslo) - sin fecha de regreso",
+     "hace_h": 118
+    },
+    {
+     "n": "Iroegbunam",
+     "pos": "Volante",
+     "chance": 0,
+     "titular": false,
+     "goles": 1,
+     "asist": 1,
+     "pj_pct": 28,
+     "xgi_pct": 3,
+     "news": "Lesión (isquiotibial) - sin fecha de regreso",
+     "hace_h": 653
+    },
+    {
+     "n": "Stroud",
+     "pos": "Volante",
+     "chance": 0,
+     "titular": false,
+     "goles": 0,
+     "asist": 1,
+     "pj_pct": 49,
+     "xgi_pct": 2,
+     "news": "Lesión (pantorrilla) - sin fecha de regreso",
+     "hace_h": 387
+    }
+   ],
+   "bajas_v": [
+    {
+     "n": "Okafor",
+     "pos": "Volante",
+     "chance": 0,
+     "titular": true,
+     "goles": 4,
+     "asist": 0,
+     "pj_pct": 51,
+     "xgi_pct": 6,
+     "news": "Lesión (muslo) - Vuelve aprox. el 1 ene",
+     "hace_h": 337
+    },
+    {
+     "n": "Aaronson",
+     "pos": "Volante",
+     "chance": 0,
+     "titular": false,
+     "goles": 1,
+     "asist": 0,
+     "pj_pct": 26,
+     "xgi_pct": 1,
+     "news": "Lesión (pie) - sin fecha de regreso",
+     "hace_h": 198
+    }
+   ],
+   "ultima_hora": [],
+   "noticias": [
+    {
+     "titulo": "Football regulator opens investigation into Hull City ",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
+     "hace_h": 27
+    },
+    {
+     "titulo": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
+     "hace_h": 2
+    },
+    {
+     "titulo": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+     "hace_h": 1
+    },
+    {
+     "titulo": "Farke post-match interview - Leeds v Fulham",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2g31p0y4o?at_medium=RSS&at_campaign=rss",
+     "hace_h": 2
+    },
+    {
+     "titulo": "Arbeloa post-match interview - Leeds v Fulham",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cmge3e04xle3o?at_medium=RSS&at_campaign=rss",
+     "hace_h": 2
+    }
+   ],
+   "combinadas": {
+    "segura": {
+     "p": 0.695,
+     "cuota": 1.44,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "-3.5",
+       "txt": "Menos de 3,5 goles",
+       "p": 0.89
+      },
+      {
+       "tipo": "corners",
+       "cod": "-11.5",
+       "txt": "Menos de 11,5 corners",
+       "p": 0.781
+      }
+     ]
+    },
+    "media": {
+     "p": 0.46,
+     "cuota": 2.17,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "-2.5",
+       "txt": "Menos de 2,5 goles",
+       "p": 0.728
+      },
+      {
+       "tipo": "btts",
+       "cod": "NOBTTS",
+       "txt": "No marcan los dos",
+       "p": 0.644
+      },
+      {
+       "tipo": "corners",
+       "cod": "-11.5",
+       "txt": "Menos de 11,5 corners",
+       "p": 0.781
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.263,
+     "cuota": 3.8,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.662
+      },
+      {
+       "tipo": "goles",
+       "cod": "-2.5",
+       "txt": "Menos de 2,5 goles",
+       "p": 0.728
+      },
+      {
+       "tipo": "btts",
+       "cod": "NOBTTS",
+       "txt": "No marcan los dos",
+       "p": 0.644
+      },
+      {
+       "tipo": "corners",
+       "cod": "-11.5",
+       "txt": "Menos de 11,5 corners",
+       "p": 0.781
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "-5.5",
+       "txt": "Menos de 5,5 tarjetas",
+       "p": 0.804
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.37,
+      0.43
+     ],
+     "gol": 0.553,
+     "mas15": 0.193,
+     "local_marca": 0.31,
+     "visita_marca": 0.352,
+     "resultado": [
+      0.216,
+      0.522,
+      0.261
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "arqueros": [
+     {
+      "n": "Tzolakis",
+      "atajadas": 68,
+      "por_partido": 4.2,
+      "vallas": 6,
+      "chance": 100,
+      "esperadas": 3.2
+     },
+     {
+      "n": "Trafford",
+      "atajadas": 51,
+      "por_partido": 3.2,
+      "vallas": 7,
+      "chance": 100,
+      "esperadas": 3.0
+     }
+    ],
+    "jugadores_l": [
+     {
+      "n": "Belloumi",
+      "pos": "Volante",
+      "remates": 2.1,
+      "al_arco": 0.7,
+      "marca": 0.146,
+      "goles": 4,
+      "xg": 3.3,
+      "chance": 100,
+      "min_pct": 74
+     },
+     {
+      "n": "Gelhardt",
+      "pos": "Volante",
+      "remates": 0.8,
+      "al_arco": 0.3,
+      "marca": 0.058,
+      "goles": 1,
+      "xg": 1.2,
+      "chance": 100,
+      "min_pct": 9
+     },
+     {
+      "n": "Ajayi",
+      "pos": "Defensa",
+      "remates": 0.7,
+      "al_arco": 0.2,
+      "marca": 0.052,
+      "goles": 1,
+      "xg": 1.1,
+      "chance": 100,
+      "min_pct": 97
+     },
+     {
+      "n": "Cho",
+      "pos": "Volante",
+      "remates": 0.7,
+      "al_arco": 0.2,
+      "marca": 0.052,
+      "goles": 1,
+      "xg": 1.1,
+      "chance": 100,
+      "min_pct": 23
+     },
+     {
+      "n": "Thomas",
+      "pos": "Volante",
+      "remates": 0.5,
+      "al_arco": 0.2,
+      "marca": 0.037,
+      "goles": 1,
+      "xg": 0.8,
+      "chance": 100,
+      "min_pct": 46
+     }
+    ],
+    "jugadores_v": [
+     {
+      "n": "Calvert-Lewin",
+      "pos": "Delantero",
+      "remates": 5.1,
+      "al_arco": 1.6,
+      "marca": 0.329,
+      "goles": 9,
+      "xg": 10.1,
+      "chance": 100,
+      "min_pct": 96
+     },
+     {
+      "n": "Bogle",
+      "pos": "Defensa",
+      "remates": 1.4,
+      "al_arco": 0.4,
+      "marca": 0.103,
+      "goles": 2,
+      "xg": 2.8,
+      "chance": 100,
+      "min_pct": 87
+     },
+     {
+      "n": "Tanaka",
+      "pos": "Volante",
+      "remates": 1.0,
+      "al_arco": 0.3,
+      "marca": 0.076,
+      "goles": 0,
+      "xg": 2.0,
+      "chance": 100,
+      "min_pct": 73
+     },
+     {
+      "n": "Stach",
+      "pos": "Volante",
+      "remates": 0.8,
+      "al_arco": 0.3,
+      "marca": 0.062,
+      "goles": 1,
+      "xg": 1.6,
+      "chance": 100,
+      "min_pct": 55
+     },
+     {
+      "n": "Muharemović",
+      "pos": "Defensa",
+      "remates": 0.6,
+      "al_arco": 0.2,
+      "marca": 0.045,
+      "goles": 0,
+      "xg": 1.2,
+      "chance": 100,
+      "min_pct": 100
+     }
+    ],
+    "h2h": [],
+    "mas15": 0.546,
+    "mas35": 0.11,
+    "valla_l": 0.363,
+    "valla_v": 0.451,
+    "corners": {
+     "l": 4.1,
+     "v": 5.0,
+     "total": 9.1,
+     "lineas": {
+      "7.5": 0.666,
+      "8.5": 0.542,
+      "9.5": 0.419,
+      "10.5": 0.308,
+      "11.5": 0.215
+     }
+    },
+    "remates": {
+     "l": 10.6,
+     "v": 12.9
+    },
+    "al_arco": {
+     "l": 3.7,
+     "v": 4.1
+    },
+    "tarjetas": {
+     "l": 2.2,
+     "v": 1.6,
+     "total": 3.8,
+     "arbitro": null,
+     "arbitro_factor": null,
+     "roja": 0.038,
+     "lineas": {
+      "2.5": 0.708,
+      "3.5": 0.511,
+      "4.5": 0.331,
+      "5.5": 0.194
+     }
+    },
+    "faltas": {
+     "l": 11.0,
+     "v": 10.7
+    }
+   },
+   "score": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": 180,
+   "f": "2026-12-29T19:30:00+00:00",
+   "fecha": 18,
+   "estado": "pendiente",
+   "l": {
+    "n": "Tottenham",
+    "c": "TOT",
+    "forma": "WDDLL",
+    "loc": [
+     3,
+     3,
+     2
+    ],
+    "vis": [
+     2,
+     2,
+     4
+    ],
+    "ultimo": {
+     "rival": "Liverpool",
+     "gf": 1,
+     "gc": 2,
+     "local": false,
+     "r": "L",
+     "fecha": "2026-12-19T17:30:00+00:00"
+    },
+    "descanso": 10,
+    "gf_pp": 1.06,
+    "gc_pp": 1.06,
+    "xg_pp": 1.35,
+    "xga_pp": 1.12
+   },
+   "v": {
+    "n": "Brighton",
+    "c": "BHA",
+    "forma": "LLDDW",
+    "loc": [
+     5,
+     1,
+     1
+    ],
+    "vis": [
+     3,
+     2,
+     3
+    ],
+    "ultimo": {
+     "rival": "Everton",
+     "gf": 2,
+     "gc": 1,
+     "local": true,
+     "r": "W",
+     "fecha": "2026-12-13T14:00:00+00:00"
+    },
+    "descanso": 16,
+    "gf_pp": 1.87,
+    "gc_pp": 0.73,
+    "xg_pp": 1.9,
+    "xga_pp": 1.35
+   },
+   "pH": 0.291,
+   "pD": 0.307,
+   "pA": 0.402,
+   "modelo": [
+    0.291,
+    0.307,
+    0.402
+   ],
+   "mercado": null,
+   "over": 0.361,
+   "btts": 0.434,
+   "xg": [
+    0.96,
+    1.18
+   ],
+   "marcadores": [
+    [
+     1,
+     1,
+     0.14
+    ],
+    [
+     0,
+     1,
+     0.132
+    ],
+    [
+     0,
+     0,
+     0.124
+    ]
+   ],
+   "confianza": "baja",
+   "cautela": 0.01,
+   "claves": [
+    "Tottenham viene rindiendo por debajo de lo esperado en sus últimos 3 partidos.",
+    "Brighton no tendría a titulares habituales: Dunk."
+   ],
+   "bajas_l": [
+    {
+     "n": "Sávio",
+     "pos": "Volante",
+     "chance": 0,
+     "titular": false,
+     "goles": 0,
+     "asist": 0,
+     "pj_pct": 25,
+     "xgi_pct": 4,
+     "news": "Lesión (isquiotibial) - sin fecha de regreso",
+     "hace_h": 674
+    }
+   ],
+   "bajas_v": [
+    {
+     "n": "Dunk",
+     "pos": "Defensa",
+     "chance": 0,
+     "titular": true,
+     "goles": 1,
+     "asist": 0,
+     "pj_pct": 62,
+     "xgi_pct": 1,
+     "news": "Lesión (cadera) - sin fecha de regreso",
+     "hace_h": 485
+    },
+    {
+     "n": "Yalcouyé",
+     "pos": "Volante",
+     "chance": 0,
+     "titular": false,
+     "goles": 2,
+     "asist": 0,
+     "pj_pct": 24,
+     "xgi_pct": 5,
+     "news": "Lesión (rodilla) - sin fecha de regreso",
+     "hace_h": 629
+    },
+    {
+     "n": "Struijk",
+     "pos": "Defensa",
+     "chance": 75,
+     "titular": false,
+     "goles": 0,
+     "asist": 0,
+     "pj_pct": 35,
+     "xgi_pct": 2,
+     "news": "Unspecified lesión - 75% de probabilidad de jugar",
+     "hace_h": 27
+    }
+   ],
+   "ultima_hora": [
+    {
+     "equipo": "Brighton",
+     "n": "Struijk",
+     "pos": "Defensa",
+     "chance": 75,
+     "titular": false,
+     "goles": 0,
+     "asist": 0,
+     "pj_pct": 35,
+     "xgi_pct": 2,
+     "news": "Unspecified lesión - 75% de probabilidad de jugar",
+     "hace_h": 27
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Hull punish Spurs' early errors to extend unbeaten run",
+     "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
+     "hace_h": 117
+    },
+    {
+     "titulo": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+     "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+     "hace_h": 0
+    },
+    {
+     "titulo": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi ",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss",
+     "hace_h": 117
+    }
+   ],
+   "combinadas": {
+    "segura": {
+     "p": 0.65,
+     "cuota": 1.54,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "-3.5",
+       "txt": "Menos de 3,5 goles",
+       "p": 0.831
+      },
+      {
+       "tipo": "tarjetas",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 tarjetas",
+       "p": 0.782
+      }
+     ]
+    },
+    "media": {
+     "p": 0.499,
+     "cuota": 2.0,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "-2.5",
+       "txt": "Menos de 2,5 goles",
+       "p": 0.639
+      },
+      {
+       "tipo": "btts",
+       "cod": "NOBTTS",
+       "txt": "No marcan los dos",
+       "p": 0.566
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.254,
+     "cuota": 3.93,
+     "patas": [
+      {
+       "tipo": "res",
+       "cod": "12",
+       "txt": "No hay empate",
+       "p": 0.693
+      },
+      {
+       "tipo": "goles",
+       "cod": "-2.5",
+       "txt": "Menos de 2,5 goles",
+       "p": 0.639
+      },
+      {
+       "tipo": "btts",
+       "cod": "NOBTTS",
+       "txt": "No marcan los dos",
+       "p": 0.566
+      },
+      {
+       "tipo": "corners",
+       "cod": "-11.5",
+       "txt": "Menos de 11,5 corners",
+       "p": 0.679
+      }
+     ]
+    }
+   },
+   "completo": {
+    "primer_tiempo": {
+     "xg": [
+      0.34,
+      0.61
+     ],
+     "gol": 0.613,
+     "mas15": 0.245,
+     "local_marca": 0.285,
+     "visita_marca": 0.458,
+     "resultado": [
+      0.17,
+      0.471,
+      0.358
+     ],
+     "marcador": [
+      0,
+      0
+     ]
+    },
+    "arqueros": [
+     {
+      "n": "Kinsky",
+      "atajadas": 42,
+      "por_partido": 2.6,
+      "vallas": 6,
+      "chance": 100,
+      "esperadas": 2.5
+     },
+     {
+      "n": "Verbruggen",
+      "atajadas": 38,
+      "por_partido": 2.5,
+      "vallas": 9,
+      "chance": 100,
+      "esperadas": 3.1
+     }
+    ],
+    "jugadores_l": [
+     {
+      "n": "Solanke",
+      "pos": "Delantero",
+      "remates": 2.9,
+      "al_arco": 0.8,
+      "marca": 0.18,
+      "goles": 2,
+      "xg": 4.4,
+      "chance": 100,
+      "min_pct": 63
+     },
+     {
+      "n": "Maddison",
+      "pos": "Volante",
+      "remates": 1.4,
+      "al_arco": 0.4,
+      "marca": 0.09,
+      "goles": 4,
+      "xg": 2.1,
+      "chance": 100,
+      "min_pct": 39
+     },
+     {
+      "n": "Van Hecke",
+      "pos": "Defensa",
+      "remates": 1.3,
+      "al_arco": 0.4,
+      "marca": 0.085,
+      "goles": 2,
+      "xg": 2.0,
+      "chance": 100,
+      "min_pct": 91
+     },
+     {
+      "n": "Kudus",
+      "pos": "Volante",
+      "remates": 1.1,
+      "al_arco": 0.3,
+      "marca": 0.075,
+      "goles": 1,
+      "xg": 1.7,
+      "chance": 100,
+      "min_pct": 70
+     },
+     {
+      "n": "Tonali",
+      "pos": "Volante",
+      "remates": 0.9,
+      "al_arco": 0.3,
+      "marca": 0.063,
+      "goles": 0,
+      "xg": 1.4,
+      "chance": 100,
+      "min_pct": 86
+     }
+    ],
+    "jugadores_v": [
+     {
+      "n": "Groß",
+      "pos": "Volante",
+      "remates": 2.0,
+      "al_arco": 0.6,
+      "marca": 0.171,
+      "goles": 5,
+      "xg": 4.5,
+      "chance": 100,
+      "min_pct": 99
+     },
+     {
+      "n": "Kostoulas",
+      "pos": "Delantero",
+      "remates": 1.6,
+      "al_arco": 0.5,
+      "marca": 0.138,
+      "goles": 4,
+      "xg": 3.6,
+      "chance": 100,
+      "min_pct": 68
+     },
+     {
+      "n": "De Cuyper",
+      "pos": "Defensa",
+      "remates": 1.6,
+      "al_arco": 0.4,
+      "marca": 0.135,
+      "goles": 2,
+      "xg": 3.5,
+      "chance": 100,
+      "min_pct": 91
+     },
+     {
+      "n": "Hinshelwood",
+      "pos": "Volante",
+      "remates": 1.5,
+      "al_arco": 0.4,
+      "marca": 0.127,
+      "goles": 3,
+      "xg": 3.3,
+      "chance": 100,
+      "min_pct": 25
+     },
+     {
+      "n": "Gomez",
+      "pos": "Volante",
+      "remates": 1.3,
+      "al_arco": 0.4,
+      "marca": 0.112,
+      "goles": 2,
+      "xg": 2.9,
+      "chance": 100,
+      "min_pct": 94
+     }
+    ],
+    "h2h": [
+     {
+      "fecha": "2026-04-18",
+      "l": "Tottenham",
+      "v": "Brighton",
+      "g": [
+       2,
+       2
+      ]
+     },
+     {
+      "fecha": "2025-09-20",
+      "l": "Brighton",
+      "v": "Tottenham",
+      "g": [
+       2,
+       2
+      ]
+     },
+     {
+      "fecha": "2025-05-25",
+      "l": "Tottenham",
+      "v": "Brighton",
+      "g": [
+       1,
+       4
+      ]
+     },
+     {
+      "fecha": "2024-10-06",
+      "l": "Brighton",
+      "v": "Tottenham",
+      "g": [
+       3,
+       2
+      ]
+     },
+     {
+      "fecha": "2024-02-10",
+      "l": "Tottenham",
+      "v": "Brighton",
+      "g": [
+       2,
+       1
+      ]
+     },
+     {
+      "fecha": "2023-12-28",
+      "l": "Brighton",
+      "v": "Tottenham",
+      "g": [
+       4,
+       2
+      ]
+     }
+    ],
+    "mas15": 0.637,
+    "mas35": 0.169,
+    "valla_l": 0.307,
+    "valla_v": 0.384,
+    "corners": {
+     "l": 6.6,
+     "v": 3.5,
+     "total": 10.1,
+     "lineas": {
+      "7.5": 0.77,
+      "8.5": 0.663,
+      "9.5": 0.546,
+      "10.5": 0.429,
+      "11.5": 0.322
+     }
+    },
+    "remates": {
+     "l": 13.9,
+     "v": 12.8
+    },
+    "al_arco": {
+     "l": 4.0,
+     "v": 3.6
+    },
+    "tarjetas": {
+     "l": 1.4,
+     "v": 2.9,
+     "total": 4.3,
+     "arbitro": null,
+     "arbitro_factor": null,
+     "roja": 0.327,
+     "lineas": {
+      "2.5": 0.786,
+      "3.5": 0.611,
+      "4.5": 0.43,
+      "5.5": 0.275
+     }
+    },
+    "faltas": {
+     "l": 11.5,
+     "v": 13.9
+    }
+   },
+   "score": [
+    null,
+    null
+   ]
   }
  ],
  "rendimiento": {
-  "n": 14,
-  "aciertos": 7,
+  "n": 15,
+  "aciertos": 8,
   "exactos": 0,
   "combinadas": {
    "segura": {
@@ -10275,15 +11313,108 @@
    },
    "media": {
     "ok": 6,
-    "n": 12
+    "n": 13
    },
    "arriesgada": {
     "ok": 2,
     "n": 10
    }
   },
-  "brier": 0.612,
+  "brier": 0.596,
   "ultimos": [
+   {
+    "a": 19,
+    "comb": {
+     "arriesgada": {
+      "cuota": 3.93,
+      "p": 0.255,
+      "patas": [
+       {
+        "cod": "12",
+        "p": 0.694,
+        "tipo": "res",
+        "txt": "No hay empate"
+       },
+       {
+        "cod": "-2.5",
+        "p": 0.656,
+        "tipo": "goles",
+        "txt": "Menos de 2,5 goles"
+       },
+       {
+        "cod": "NOBTTS",
+        "p": 0.592,
+        "tipo": "btts",
+        "txt": "No marcan los dos"
+       },
+       {
+        "cod": "+7.5",
+        "p": 0.802,
+        "tipo": "corners",
+        "txt": "Más de 7,5 corners"
+       },
+       {
+        "cod": "+2.5",
+        "p": 0.818,
+        "tipo": "tarjetas",
+        "txt": "Más de 2,5 tarjetas"
+       }
+      ]
+     },
+     "media": {
+      "cuota": 1.92,
+      "p": 0.52,
+      "patas": [
+       {
+        "cod": "-2.5",
+        "p": 0.656,
+        "tipo": "goles",
+        "txt": "Menos de 2,5 goles"
+       },
+       {
+        "cod": "NOBTTS",
+        "p": 0.592,
+        "tipo": "btts",
+        "txt": "No marcan los dos"
+       }
+      ],
+      "ok": false
+     },
+     "segura": {
+      "cuota": 1.52,
+      "p": 0.656,
+      "patas": [
+       {
+        "cod": "+7.5",
+        "p": 0.802,
+        "tipo": "corners",
+        "txt": "Más de 7,5 corners"
+       },
+       {
+        "cod": "+2.5",
+        "p": 0.818,
+        "tipo": "tarjetas",
+        "txt": "Más de 2,5 tarjetas"
+       }
+      ]
+     }
+    },
+    "f": "2026-12-19T17:30:00+00:00",
+    "h": 14,
+    "l": "Liverpool",
+    "marcador": [
+     1,
+     0
+    ],
+    "pA": 0.241,
+    "pD": 0.259,
+    "pH": 0.5,
+    "v": "Tottenham",
+    "res": [
+     2,
+     1
+    ]
+   },
    {
     "a": 7,
     "comb": {
@@ -11300,93 +12431,23 @@
      3
     ],
     "v": "Chelsea"
-   },
-   {
-    "a": 4,
-    "comb": {
-     "arriesgada": {
-      "cuota": 3.98,
-      "ok": true,
-      "p": 0.251,
-      "patas": [
-       {
-        "cod": "12",
-        "p": 0.725,
-        "tipo": "res",
-        "txt": "No hay empate"
-       },
-       {
-        "cod": "+1.5",
-        "p": 0.705,
-        "tipo": "goles",
-        "txt": "Más de 1,5 goles"
-       },
-       {
-        "cod": "+7.5",
-        "p": 0.703,
-        "tipo": "corners",
-        "txt": "Más de 7,5 corners"
-       },
-       {
-        "cod": "-4.5",
-        "p": 0.684,
-        "tipo": "tarjetas",
-        "txt": "Menos de 4,5 tarjetas"
-       }
-      ]
-     },
-     "media": {
-      "cuota": 2.22,
-      "ok": true,
-      "p": 0.451,
-      "patas": [
-       {
-        "cod": "-3.5",
-        "p": 0.772,
-        "tipo": "goles",
-        "txt": "Menos de 3,5 goles"
-       },
-       {
-        "cod": "+8.5",
-        "p": 0.584,
-        "tipo": "corners",
-        "txt": "Más de 8,5 corners"
-       }
-      ]
-     }
-    },
-    "f": "2026-12-12T15:00:00+00:00",
-    "h": 10,
-    "l": "Fulham",
-    "marcador": [
-     1,
-     1
-    ],
-    "pA": 0.431,
-    "pD": 0.271,
-    "pH": 0.297,
-    "res": [
-     0,
-     2
-    ],
-    "v": "Brentford"
    }
   ]
  },
  "prueba": {
-  "n": 94,
-  "modelo": 45,
-  "mercado": 45,
-  "combinado": 46,
-  "n_mercado": 94,
-  "brier_modelo": 0.635,
-  "brier_combinado": 0.621
+  "n": 95,
+  "modelo": 46,
+  "mercado": 46,
+  "combinado": 47,
+  "n_mercado": 95,
+  "brier_modelo": 0.633,
+  "brier_combinado": 0.618
  },
  "combinada_dia": {
   "2026-12-20": {
    "segura": {
-    "p": 0.618,
-    "cuota": 1.62,
+    "p": 0.62,
+    "cuota": 1.61,
     "patas": [
      {
       "partido": "Arsenal - Manchester United",
@@ -11394,7 +12455,7 @@
       "tipo": "res",
       "cod": "1X",
       "txt": "Arsenal gana o empata",
-      "p": 0.889
+      "p": 0.89
      },
      {
       "partido": "Brighton - Ipswich Town",
@@ -11402,7 +12463,7 @@
       "tipo": "res",
       "cod": "12",
       "txt": "No hay empate",
-      "p": 0.837
+      "p": 0.838
      },
      {
       "partido": "Nottingham Forest - Everton",
@@ -11415,8 +12476,8 @@
     ]
    },
    "arriesgada": {
-    "p": 0.511,
-    "cuota": 1.96,
+    "p": 0.512,
+    "cuota": 1.95,
     "patas": [
      {
       "partido": "Arsenal - Manchester United",
@@ -11424,7 +12485,7 @@
       "tipo": "res",
       "cod": "1X",
       "txt": "Arsenal gana o empata",
-      "p": 0.889
+      "p": 0.89
      },
      {
       "partido": "Brighton - Ipswich Town",
@@ -11432,7 +12493,7 @@
       "tipo": "res",
       "cod": "12",
       "txt": "No hay empate",
-      "p": 0.837
+      "p": 0.838
      },
      {
       "partido": "Nottingham Forest - Everton",
@@ -11455,7 +12516,7 @@
   },
   "2026-12-26": {
    "segura": {
-    "p": 0.62,
+    "p": 0.621,
     "cuota": 1.61,
     "patas": [
      {
@@ -11467,19 +12528,19 @@
       "p": 0.873
      },
      {
-      "partido": "Fulham - Brighton",
-      "id": 165,
-      "tipo": "res",
-      "cod": "X2",
-      "txt": "Brighton gana o empata",
-      "p": 0.843
-     },
-     {
       "partido": "Hull City - Liverpool",
       "id": 166,
       "tipo": "goles",
       "cod": "-3.5",
       "txt": "Menos de 3,5 goles",
+      "p": 0.844
+     },
+     {
+      "partido": "Fulham - Brighton",
+      "id": 165,
+      "tipo": "res",
+      "cod": "X2",
+      "txt": "Brighton gana o empata",
       "p": 0.843
      }
     ]
@@ -11497,19 +12558,19 @@
       "p": 0.873
      },
      {
-      "partido": "Fulham - Brighton",
-      "id": 165,
-      "tipo": "res",
-      "cod": "X2",
-      "txt": "Brighton gana o empata",
-      "p": 0.843
-     },
-     {
       "partido": "Hull City - Liverpool",
       "id": 166,
       "tipo": "goles",
       "cod": "-3.5",
       "txt": "Menos de 3,5 goles",
+      "p": 0.844
+     },
+     {
+      "partido": "Fulham - Brighton",
+      "id": 165,
+      "tipo": "res",
+      "cod": "X2",
+      "txt": "Brighton gana o empata",
       "p": 0.843
      },
      {
@@ -11542,7 +12603,7 @@
       "tipo": "res",
       "cod": "X2",
       "txt": "Arsenal gana o empata",
-      "p": 0.837
+      "p": 0.836
      },
      {
       "partido": "Coventry City - Chelsea",
@@ -11555,7 +12616,7 @@
     ]
    },
    "arriesgada": {
-    "p": 0.538,
+    "p": 0.537,
     "cuota": 1.86,
     "patas": [
      {
@@ -11564,7 +12625,7 @@
       "tipo": "res",
       "cod": "X2",
       "txt": "Arsenal gana o empata",
-      "p": 0.837
+      "p": 0.836
      },
      {
       "partido": "Coventry City - Chelsea",
@@ -11581,6 +12642,30 @@
       "cod": "-11.5",
       "txt": "Menos de 11,5 corners",
       "p": 0.79
+     }
+    ]
+   }
+  },
+  "2026-12-29": {
+   "segura": {
+    "p": 0.74,
+    "cuota": 1.35,
+    "patas": [
+     {
+      "partido": "Hull City - Leeds United",
+      "id": 176,
+      "tipo": "goles",
+      "cod": "-3.5",
+      "txt": "Menos de 3,5 goles",
+      "p": 0.89
+     },
+     {
+      "partido": "Tottenham - Brighton",
+      "id": 180,
+      "tipo": "goles",
+      "cod": "-3.5",
+      "txt": "Menos de 3,5 goles",
+      "p": 0.831
      }
     ]
    }
@@ -11654,9 +12739,9 @@
   "prom_local": 1.56,
   "prom_visita": 1.25,
   "base": [
-   0.428,
-   0.289,
-   0.284
+   0.431,
+   0.287,
+   0.282
   ],
   "partidos_fd": 150,
   "primer_tiempo": 0.442
