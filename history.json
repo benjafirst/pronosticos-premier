@@ -3404,5 +3404,87 @@
   "pD": 0.301,
   "pH": 0.264,
   "v": "Brighton"
+ },
+ "186": {
+  "a": 9,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.95,
+    "p": 0.253,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.743,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "-2.5",
+      "p": 0.584,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "NOBTTS",
+      "p": 0.581,
+      "tipo": "btts",
+      "txt": "No marcan los dos"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.694,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.15,
+    "p": 0.466,
+    "patas": [
+     {
+      "cod": "-2.5",
+      "p": 0.584,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "NOBTTS",
+      "p": 0.581,
+      "tipo": "btts",
+      "txt": "No marcan los dos"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.51,
+    "p": 0.664,
+    "patas": [
+     {
+      "cod": "1X",
+      "p": 0.84,
+      "tipo": "res",
+      "txt": "Leeds United gana o empata"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.79,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     }
+    ]
+   }
+  },
+  "f": "2027-01-01T20:00:00+00:00",
+  "h": 13,
+  "l": "Leeds United",
+  "marcador": [
+   1,
+   0
+  ],
+  "pA": 0.16,
+  "pD": 0.257,
+  "pH": 0.583,
+  "v": "Everton"
  }
 }
