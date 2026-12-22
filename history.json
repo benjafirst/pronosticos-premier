@@ -1987,24 +1987,24 @@
   "a": 1,
   "comb": {
    "arriesgada": {
-    "cuota": 3.77,
+    "cuota": 3.78,
     "p": 0.265,
     "patas": [
      {
       "cod": "12",
-      "p": 0.784,
+      "p": 0.787,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+2.5",
-      "p": 0.605,
+      "p": 0.606,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.574,
+      "p": 0.57,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
@@ -2017,36 +2017,36 @@
     ]
    },
    "media": {
-    "cuota": 2.11,
-    "p": 0.474,
+    "cuota": 2.12,
+    "p": 0.471,
     "patas": [
      {
       "cod": "+2.5",
-      "p": 0.605,
+      "p": 0.606,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.574,
+      "p": 0.57,
       "tipo": "btts",
       "txt": "Ambos marcan"
      }
     ]
    },
    "segura": {
-    "cuota": 1.52,
-    "p": 0.656,
+    "cuota": 1.51,
+    "p": 0.66,
     "patas": [
      {
       "cod": "12",
-      "p": 0.784,
+      "p": 0.787,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+1.5",
-      "p": 0.824,
+      "p": 0.825,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      }
@@ -2058,61 +2058,61 @@
   "l": "Crystal Palace",
   "marcador": [
    1,
-   1
+   2
   ],
-  "pA": 0.588,
-  "pD": 0.219,
-  "pH": 0.192,
+  "pA": 0.598,
+  "pD": 0.216,
+  "pH": 0.186,
   "v": "Arsenal"
  },
  "164": {
   "a": 20,
   "comb": {
    "arriesgada": {
-    "cuota": 3.94,
-    "p": 0.254,
+    "cuota": 4.0,
+    "p": 0.25,
     "patas": [
      {
-      "cod": "1X",
-      "p": 0.75,
+      "cod": "12",
+      "p": 0.709,
       "tipo": "res",
-      "txt": "Everton gana o empata"
+      "txt": "No hay empate"
      },
      {
       "cod": "-2.5",
-      "p": 0.605,
+      "p": 0.611,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "NOBTTS",
+      "p": 0.556,
+      "tipo": "btts",
+      "txt": "No marcan los dos"
      },
      {
       "cod": "-10.5",
       "p": 0.687,
       "tipo": "corners",
       "txt": "Menos de 10,5 corners"
-     },
-     {
-      "cod": "+2.5",
-      "p": 0.782,
-      "tipo": "tarjetas",
-      "txt": "Más de 2,5 tarjetas"
      }
     ]
    },
    "media": {
-    "cuota": 2.12,
-    "p": 0.472,
+    "cuota": 2.1,
+    "p": 0.477,
     "patas": [
      {
-      "cod": "1X",
-      "p": 0.75,
-      "tipo": "res",
-      "txt": "Everton gana o empata"
-     },
-     {
       "cod": "-2.5",
-      "p": 0.605,
+      "p": 0.611,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "NOBTTS",
+      "p": 0.556,
+      "tipo": "btts",
+      "txt": "No marcan los dos"
      }
     ]
    }
@@ -2122,11 +2122,11 @@
   "l": "Everton",
   "marcador": [
    1,
-   1
+   0
   ],
-  "pA": 0.252,
-  "pD": 0.29,
-  "pH": 0.458,
+  "pA": 0.243,
+  "pD": 0.291,
+  "pH": 0.466,
   "v": "Sunderland"
  },
  "165": {
@@ -2215,7 +2215,7 @@
   "a": 14,
   "comb": {
    "arriesgada": {
-    "cuota": 3.93,
+    "cuota": 3.94,
     "p": 0.254,
     "patas": [
      {
@@ -2226,13 +2226,13 @@
      },
      {
       "cod": "-2.5",
-      "p": 0.656,
+      "p": 0.654,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.576,
+      "p": 0.575,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
@@ -2245,18 +2245,18 @@
     ]
    },
    "media": {
-    "cuota": 1.94,
-    "p": 0.514,
+    "cuota": 1.95,
+    "p": 0.513,
     "patas": [
      {
       "cod": "-2.5",
-      "p": 0.656,
+      "p": 0.654,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.576,
+      "p": 0.575,
       "tipo": "btts",
       "txt": "No marcan los dos"
      }
@@ -2288,9 +2288,9 @@
    1,
    1
   ],
-  "pA": 0.354,
+  "pA": 0.348,
   "pD": 0.314,
-  "pH": 0.331,
+  "pH": 0.338,
   "v": "Liverpool"
  },
  "167": {
@@ -2385,7 +2385,7 @@
   "a": 18,
   "comb": {
    "arriesgada": {
-    "cuota": 3.94,
+    "cuota": 3.93,
     "p": 0.254,
     "patas": [
      {
@@ -2396,13 +2396,13 @@
      },
      {
       "cod": "+2.5",
-      "p": 0.568,
+      "p": 0.569,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.602,
+      "p": 0.603,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
@@ -2416,17 +2416,17 @@
    },
    "media": {
     "cuota": 2.07,
-    "p": 0.483,
+    "p": 0.484,
     "patas": [
      {
       "cod": "+2.5",
-      "p": 0.568,
+      "p": 0.569,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.602,
+      "p": 0.603,
       "tipo": "btts",
       "txt": "Ambos marcan"
      }
@@ -2440,9 +2440,9 @@
    1,
    1
   ],
-  "pA": 0.356,
+  "pA": 0.359,
   "pD": 0.256,
-  "pH": 0.387,
+  "pH": 0.385,
   "v": "Nottingham Forest"
  },
  "169": {
