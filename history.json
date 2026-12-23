@@ -2215,24 +2215,24 @@
   "a": 14,
   "comb": {
    "arriesgada": {
-    "cuota": 3.94,
-    "p": 0.254,
+    "cuota": 3.95,
+    "p": 0.253,
     "patas": [
      {
       "cod": "12",
-      "p": 0.685,
+      "p": 0.687,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "-2.5",
-      "p": 0.655,
+      "p": 0.652,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.575,
+      "p": 0.573,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
@@ -2245,18 +2245,18 @@
     ]
    },
    "media": {
-    "cuota": 1.95,
-    "p": 0.513,
+    "cuota": 1.96,
+    "p": 0.51,
     "patas": [
      {
       "cod": "-2.5",
-      "p": 0.655,
+      "p": 0.652,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.575,
+      "p": 0.573,
       "tipo": "btts",
       "txt": "No marcan los dos"
      }
@@ -2288,9 +2288,9 @@
    1,
    1
   ],
-  "pA": 0.354,
-  "pD": 0.313,
-  "pH": 0.333,
+  "pA": 0.364,
+  "pD": 0.312,
+  "pH": 0.323,
   "v": "Liverpool"
  },
  "167": {
@@ -3404,6 +3404,88 @@
   "pD": 0.301,
   "pH": 0.264,
   "v": "Brighton"
+ },
+ "184": {
+  "a": 16,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.9,
+    "p": 0.256,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.832,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.682,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.569,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "+3.5",
+      "p": 0.589,
+      "tipo": "tarjetas",
+      "txt": "Más de 3,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.03,
+    "p": 0.493,
+    "patas": [
+     {
+      "cod": "+2.5",
+      "p": 0.682,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.569,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.52,
+    "p": 0.66,
+    "patas": [
+     {
+      "cod": "1X",
+      "p": 0.886,
+      "tipo": "res",
+      "txt": "Brighton gana o empata"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.745,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
+     }
+    ]
+   }
+  },
+  "f": "2027-01-02T12:30:00+00:00",
+  "h": 5,
+  "l": "Brighton",
+  "marcador": [
+   2,
+   0
+  ],
+  "pA": 0.117,
+  "pD": 0.17,
+  "pH": 0.714,
+  "v": "Manchester United"
  },
  "186": {
   "a": 9,
