@@ -1981,66 +1981,66 @@
   "a": 1,
   "comb": {
    "arriesgada": {
-    "cuota": 3.91,
-    "p": 0.256,
+    "cuota": 3.98,
+    "p": 0.251,
     "patas": [
      {
       "cod": "12",
-      "p": 0.775,
+      "p": 0.776,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+2.5",
-      "p": 0.582,
+      "p": 0.559,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
-     },
-     {
-      "cod": "BTTS",
-      "p": 0.563,
-      "tipo": "btts",
-      "txt": "Ambos marcan"
      },
      {
       "cod": "-10.5",
       "p": 0.653,
       "tipo": "corners",
       "txt": "Menos de 10,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.769,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
      }
     ]
    },
    "media": {
-    "cuota": 2.19,
-    "p": 0.458,
+    "cuota": 2.0,
+    "p": 0.5,
     "patas": [
      {
-      "cod": "+2.5",
-      "p": 0.582,
-      "tipo": "goles",
-      "txt": "Más de 2,5 goles"
+      "cod": "12",
+      "p": 0.776,
+      "tipo": "res",
+      "txt": "No hay empate"
      },
      {
-      "cod": "BTTS",
-      "p": 0.563,
-      "tipo": "btts",
-      "txt": "Ambos marcan"
+      "cod": "+2.5",
+      "p": 0.559,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
      }
     ]
    },
    "segura": {
     "cuota": 1.5,
-    "p": 0.666,
+    "p": 0.668,
     "patas": [
      {
       "cod": "X2",
-      "p": 0.811,
+      "p": 0.828,
       "tipo": "res",
       "txt": "Arsenal gana o empata"
      },
      {
       "cod": "+1.5",
-      "p": 0.809,
+      "p": 0.794,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      }
@@ -2054,9 +2054,9 @@
    1,
    1
   ],
-  "pA": 0.571,
-  "pD": 0.228,
-  "pH": 0.201,
+  "pA": 0.594,
+  "pD": 0.226,
+  "pH": 0.18,
   "v": "Arsenal"
  },
  "164": {
@@ -2747,80 +2747,50 @@
   "a": 3,
   "comb": {
    "arriesgada": {
-    "cuota": 3.97,
-    "p": 0.252,
+    "cuota": 3.95,
+    "p": 0.253,
     "patas": [
      {
       "cod": "12",
-      "p": 0.759,
+      "p": 0.756,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+2.5",
-      "p": 0.619,
+      "p": 0.591,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.636,
+      "p": 0.609,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
      {
-      "cod": "+7.5",
-      "p": 0.723,
+      "cod": "+8.5",
+      "p": 0.607,
       "tipo": "corners",
-      "txt": "Más de 7,5 corners"
-     },
-     {
-      "cod": "-5.5",
-      "p": 0.789,
-      "tipo": "tarjetas",
-      "txt": "Menos de 5,5 tarjetas"
+      "txt": "Más de 8,5 corners"
      }
     ]
    },
    "media": {
-    "cuota": 2.21,
-    "p": 0.453,
+    "cuota": 2.01,
+    "p": 0.496,
     "patas": [
      {
-      "cod": "X2",
-      "p": 0.691,
-      "tipo": "res",
-      "txt": "Bournemouth gana o empata"
-     },
-     {
-      "cod": "+1.5",
-      "p": 0.834,
+      "cod": "+2.5",
+      "p": 0.591,
       "tipo": "goles",
-      "txt": "Más de 1,5 goles"
+      "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.636,
+      "p": 0.609,
       "tipo": "btts",
       "txt": "Ambos marcan"
-     }
-    ]
-   },
-   "segura": {
-    "cuota": 1.52,
-    "p": 0.658,
-    "patas": [
-     {
-      "cod": "+1.5",
-      "p": 0.834,
-      "tipo": "goles",
-      "txt": "Más de 1,5 goles"
-     },
-     {
-      "cod": "-5.5",
-      "p": 0.789,
-      "tipo": "tarjetas",
-      "txt": "Menos de 5,5 tarjetas"
      }
     ]
    }
@@ -2832,9 +2802,9 @@
    1,
    1
   ],
-  "pA": 0.442,
-  "pD": 0.244,
-  "pH": 0.315,
+  "pA": 0.472,
+  "pD": 0.245,
+  "pH": 0.283,
   "v": "Bournemouth"
  },
  "174": {
@@ -3487,70 +3457,158 @@
   "pH": 0.78,
   "v": "Ipswich Town"
  },
- "183": {
-  "a": 8,
+ "182": {
+  "a": 2,
   "comb": {
    "arriesgada": {
-    "cuota": 3.88,
-    "p": 0.258,
+    "cuota": 3.74,
+    "p": 0.267,
     "patas": [
      {
-      "cod": "1",
-      "p": 0.655,
+      "cod": "12",
+      "p": 0.743,
       "tipo": "res",
-      "txt": "Gana Brentford"
+      "txt": "No hay empate"
      },
      {
       "cod": "+2.5",
-      "p": 0.687,
+      "p": 0.562,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.619,
+      "p": 0.597,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
      {
+      "cod": "-11.5",
+      "p": 0.781,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
       "cod": "+2.5",
-      "p": 0.711,
+      "p": 0.857,
       "tipo": "tarjetas",
       "txt": "Más de 2,5 tarjetas"
      }
     ]
    },
    "media": {
-    "cuota": 2.16,
-    "p": 0.464,
+    "cuota": 2.09,
+    "p": 0.477,
     "patas": [
      {
-      "cod": "12",
-      "p": 0.812,
-      "tipo": "res",
-      "txt": "No hay empate"
-     },
-     {
       "cod": "+2.5",
-      "p": 0.687,
+      "p": 0.562,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.619,
+      "p": 0.597,
       "tipo": "btts",
       "txt": "Ambos marcan"
      }
     ]
    },
    "segura": {
-    "cuota": 1.53,
-    "p": 0.652,
+    "cuota": 1.49,
+    "p": 0.669,
+    "patas": [
+     {
+      "cod": "-11.5",
+      "p": 0.781,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.857,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   }
+  },
+  "f": "2027-01-02T17:30:00+00:00",
+  "h": 3,
+  "l": "Bournemouth",
+  "marcador": [
+   1,
+   1
+  ],
+  "pA": 0.347,
+  "pD": 0.257,
+  "pH": 0.396,
+  "v": "Aston Villa"
+ },
+ "183": {
+  "a": 8,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.91,
+    "p": 0.256,
     "patas": [
      {
       "cod": "12",
-      "p": 0.812,
+      "p": 0.816,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.668,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.588,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "+7.5",
+      "p": 0.723,
+      "tipo": "corners",
+      "txt": "Más de 7,5 corners"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.804,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 1.98,
+    "p": 0.505,
+    "patas": [
+     {
+      "cod": "+2.5",
+      "p": 0.668,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.588,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.52,
+    "p": 0.656,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.816,
       "tipo": "res",
       "txt": "No hay empate"
      },
@@ -3570,9 +3628,9 @@
    2,
    1
   ],
-  "pA": 0.163,
-  "pD": 0.193,
-  "pH": 0.644,
+  "pA": 0.143,
+  "pD": 0.187,
+  "pH": 0.669,
   "v": "Crystal Palace"
  },
  "184": {
