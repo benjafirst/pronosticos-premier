@@ -1917,8 +1917,8 @@
   "a": 6,
   "comb": {
    "arriesgada": {
-    "cuota": 3.85,
-    "p": 0.26,
+    "cuota": 3.92,
+    "p": 0.255,
     "patas": [
      {
       "cod": "12",
@@ -1928,13 +1928,13 @@
      },
      {
       "cod": "+2.5",
-      "p": 0.571,
+      "p": 0.562,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.595,
+      "p": 0.585,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
@@ -1947,18 +1947,18 @@
     ]
    },
    "media": {
-    "cuota": 2.09,
-    "p": 0.478,
+    "cuota": 2.14,
+    "p": 0.468,
     "patas": [
      {
       "cod": "+2.5",
-      "p": 0.571,
+      "p": 0.562,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.595,
+      "p": 0.585,
       "tipo": "btts",
       "txt": "Ambos marcan"
      }
@@ -1972,9 +1972,9 @@
    1,
    1
   ],
-  "pA": 0.464,
-  "pD": 0.25,
-  "pH": 0.286,
+  "pA": 0.472,
+  "pD": 0.251,
+  "pH": 0.277,
   "v": "Chelsea"
  },
  "163": {
@@ -2379,48 +2379,54 @@
   "a": 18,
   "comb": {
    "arriesgada": {
-    "cuota": 3.93,
-    "p": 0.254,
+    "cuota": 3.98,
+    "p": 0.251,
     "patas": [
      {
       "cod": "12",
-      "p": 0.744,
+      "p": 0.746,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+2.5",
-      "p": 0.569,
+      "p": 0.577,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.603,
+      "p": 0.61,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
      {
-      "cod": "-4.5",
-      "p": 0.629,
+      "cod": "-11.5",
+      "p": 0.79,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.775,
       "tipo": "tarjetas",
-      "txt": "Menos de 4,5 tarjetas"
+      "txt": "Menos de 5,5 tarjetas"
      }
     ]
    },
    "media": {
-    "cuota": 2.07,
-    "p": 0.484,
+    "cuota": 2.03,
+    "p": 0.492,
     "patas": [
      {
       "cod": "+2.5",
-      "p": 0.569,
+      "p": 0.577,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.603,
+      "p": 0.61,
       "tipo": "btts",
       "txt": "Ambos marcan"
      }
@@ -2434,9 +2440,9 @@
    1,
    1
   ],
-  "pA": 0.359,
-  "pD": 0.256,
-  "pH": 0.385,
+  "pA": 0.374,
+  "pD": 0.255,
+  "pH": 0.371,
   "v": "Nottingham Forest"
  },
  "169": {
@@ -2659,32 +2665,26 @@
   "a": 4,
   "comb": {
    "arriesgada": {
-    "cuota": 3.94,
-    "p": 0.254,
+    "cuota": 3.8,
+    "p": 0.263,
     "patas": [
      {
-      "cod": "12",
-      "p": 0.76,
+      "cod": "2",
+      "p": 0.554,
       "tipo": "res",
-      "txt": "No hay empate"
+      "txt": "Gana Brentford"
      },
      {
-      "cod": "+2.5",
-      "p": 0.553,
+      "cod": "+1.5",
+      "p": 0.785,
       "tipo": "goles",
-      "txt": "Más de 2,5 goles"
+      "txt": "Más de 1,5 goles"
      },
      {
-      "cod": "BTTS",
-      "p": 0.557,
-      "tipo": "btts",
-      "txt": "Ambos marcan"
-     },
-     {
-      "cod": "-10.5",
-      "p": 0.752,
+      "cod": "-9.5",
+      "p": 0.649,
       "tipo": "corners",
-      "txt": "Menos de 10,5 corners"
+      "txt": "Menos de 9,5 corners"
      },
      {
       "cod": "-5.5",
@@ -2695,38 +2695,32 @@
     ]
    },
    "media": {
-    "cuota": 2.15,
-    "p": 0.465,
+    "cuota": 2.2,
+    "p": 0.455,
     "patas": [
      {
+      "cod": "2",
+      "p": 0.554,
+      "tipo": "res",
+      "txt": "Gana Brentford"
+     },
+     {
       "cod": "+1.5",
-      "p": 0.79,
+      "p": 0.785,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
-     },
-     {
-      "cod": "BTTS",
-      "p": 0.557,
-      "tipo": "btts",
-      "txt": "Ambos marcan"
-     },
-     {
-      "cod": "-11.5",
-      "p": 0.834,
-      "tipo": "corners",
-      "txt": "Menos de 11,5 corners"
      }
     ]
    },
    "segura": {
     "cuota": 1.53,
-    "p": 0.653,
+    "p": 0.655,
     "patas": [
      {
-      "cod": "X2",
-      "p": 0.783,
-      "tipo": "res",
-      "txt": "Brentford gana o empata"
+      "cod": "+1.5",
+      "p": 0.785,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
      },
      {
       "cod": "-11.5",
@@ -2744,9 +2738,9 @@
    1,
    1
   ],
-  "pA": 0.543,
+  "pA": 0.548,
   "pD": 0.24,
-  "pH": 0.217,
+  "pH": 0.212,
   "v": "Brentford"
  },
  "173": {
@@ -3251,32 +3245,26 @@
   "a": 18,
   "comb": {
    "arriesgada": {
-    "cuota": 3.97,
-    "p": 0.252,
+    "cuota": 3.94,
+    "p": 0.254,
     "patas": [
      {
-      "cod": "1X",
-      "p": 0.736,
+      "cod": "X2",
+      "p": 0.553,
       "tipo": "res",
-      "txt": "Newcastle gana o empata"
+      "txt": "Nottingham Forest gana o empata"
      },
      {
       "cod": "-3.5",
-      "p": 0.76,
+      "p": 0.755,
       "tipo": "goles",
       "txt": "Menos de 3,5 goles"
      },
      {
-      "cod": "-9.5",
-      "p": 0.661,
+      "cod": "+7.5",
+      "p": 0.589,
       "tipo": "corners",
-      "txt": "Menos de 9,5 corners"
-     },
-     {
-      "cod": "+3.5",
-      "p": 0.687,
-      "tipo": "tarjetas",
-      "txt": "Más de 3,5 tarjetas"
+      "txt": "Más de 7,5 corners"
      }
     ]
    },
@@ -3324,9 +3312,9 @@
    1,
    1
   ],
-  "pA": 0.264,
+  "pA": 0.277,
   "pD": 0.277,
-  "pH": 0.459,
+  "pH": 0.446,
   "v": "Nottingham Forest"
  },
  "180": {
@@ -3755,18 +3743,18 @@
   "a": 7,
   "comb": {
    "arriesgada": {
-    "cuota": 3.83,
-    "p": 0.261,
+    "cuota": 3.84,
+    "p": 0.26,
     "patas": [
      {
       "cod": "12",
-      "p": 0.806,
+      "p": 0.809,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+2.5",
-      "p": 0.557,
+      "p": 0.553,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
@@ -3785,18 +3773,18 @@
     ]
    },
    "media": {
-    "cuota": 2.2,
-    "p": 0.454,
+    "cuota": 2.19,
+    "p": 0.456,
     "patas": [
      {
       "cod": "1",
-      "p": 0.695,
+      "p": 0.703,
       "tipo": "res",
       "txt": "Gana Liverpool"
      },
      {
       "cod": "+2.5",
-      "p": 0.557,
+      "p": 0.553,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      }
@@ -3808,13 +3796,13 @@
     "patas": [
      {
       "cod": "12",
-      "p": 0.806,
+      "p": 0.809,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+1.5",
-      "p": 0.792,
+      "p": 0.789,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      }
@@ -3828,69 +3816,69 @@
    2,
    0
   ],
-  "pA": 0.115,
-  "pD": 0.196,
-  "pH": 0.689,
+  "pA": 0.113,
+  "pD": 0.195,
+  "pH": 0.692,
   "v": "Coventry City"
  },
  "189": {
   "a": 10,
   "comb": {
    "arriesgada": {
-    "cuota": 3.64,
-    "p": 0.274,
+    "cuota": 3.98,
+    "p": 0.251,
     "patas": [
      {
       "cod": "12",
-      "p": 0.741,
+      "p": 0.739,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "-2.5",
-      "p": 0.579,
+      "p": 0.584,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.572,
+      "p": 0.573,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
      {
-      "cod": "-10.5",
-      "p": 0.763,
-      "tipo": "corners",
-      "txt": "Menos de 10,5 corners"
+      "cod": "+2.5",
+      "p": 0.694,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
      }
     ]
    },
    "media": {
-    "cuota": 2.18,
-    "p": 0.46,
+    "cuota": 2.16,
+    "p": 0.463,
     "patas": [
      {
       "cod": "-2.5",
-      "p": 0.579,
+      "p": 0.584,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.572,
+      "p": 0.573,
       "tipo": "btts",
       "txt": "No marcan los dos"
      }
     ]
    },
    "segura": {
-    "cuota": 1.51,
-    "p": 0.662,
+    "cuota": 1.5,
+    "p": 0.665,
     "patas": [
      {
       "cod": "-3.5",
-      "p": 0.786,
+      "p": 0.79,
       "tipo": "goles",
       "txt": "Menos de 3,5 goles"
      },
@@ -3910,9 +3898,9 @@
    1,
    0
   ],
-  "pA": 0.167,
-  "pD": 0.259,
-  "pH": 0.574,
+  "pA": 0.172,
+  "pD": 0.262,
+  "pH": 0.566,
   "v": "Fulham"
  },
  "190": {
