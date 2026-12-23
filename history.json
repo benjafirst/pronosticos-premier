@@ -1835,18 +1835,18 @@
   "a": 13,
   "comb": {
    "arriesgada": {
-    "cuota": 3.87,
-    "p": 0.259,
+    "cuota": 3.9,
+    "p": 0.256,
     "patas": [
      {
       "cod": "X2",
-      "p": 0.625,
+      "p": 0.618,
       "tipo": "res",
       "txt": "Leeds United gana o empata"
      },
      {
       "cod": "-2.5",
-      "p": 0.57,
+      "p": 0.569,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
@@ -1866,25 +1866,19 @@
    },
    "media": {
     "cuota": 2.22,
-    "p": 0.45,
+    "p": 0.451,
     "patas": [
      {
       "cod": "1X",
-      "p": 0.664,
+      "p": 0.671,
       "tipo": "res",
       "txt": "Aston Villa gana o empata"
      },
      {
-      "cod": "-3.5",
-      "p": 0.779,
-      "tipo": "goles",
-      "txt": "Menos de 3,5 goles"
-     },
-     {
-      "cod": "-11.5",
-      "p": 0.866,
-      "tipo": "corners",
-      "txt": "Menos de 11,5 corners"
+      "cod": "+3.5",
+      "p": 0.672,
+      "tipo": "tarjetas",
+      "txt": "Más de 3,5 tarjetas"
      }
     ]
    },
@@ -1914,9 +1908,9 @@
    1,
    1
   ],
-  "pA": 0.336,
+  "pA": 0.327,
   "pD": 0.289,
-  "pH": 0.375,
+  "pH": 0.384,
   "v": "Leeds United"
  },
  "162": {
@@ -2069,48 +2063,48 @@
   "a": 20,
   "comb": {
    "arriesgada": {
-    "cuota": 4.0,
-    "p": 0.25,
+    "cuota": 3.97,
+    "p": 0.252,
     "patas": [
      {
       "cod": "12",
-      "p": 0.709,
+      "p": 0.707,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "-2.5",
-      "p": 0.611,
+      "p": 0.628,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.556,
+      "p": 0.576,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
      {
-      "cod": "-10.5",
-      "p": 0.687,
+      "cod": "+7.5",
+      "p": 0.671,
       "tipo": "corners",
-      "txt": "Menos de 10,5 corners"
+      "txt": "Más de 7,5 corners"
      }
     ]
    },
    "media": {
-    "cuota": 2.1,
-    "p": 0.477,
+    "cuota": 2.02,
+    "p": 0.495,
     "patas": [
      {
       "cod": "-2.5",
-      "p": 0.611,
+      "p": 0.628,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.556,
+      "p": 0.576,
       "tipo": "btts",
       "txt": "No marcan los dos"
      }
@@ -2124,9 +2118,9 @@
    1,
    0
   ],
-  "pA": 0.243,
-  "pD": 0.291,
-  "pH": 0.466,
+  "pA": 0.227,
+  "pD": 0.292,
+  "pH": 0.481,
   "v": "Sunderland"
  },
  "165": {
@@ -2297,18 +2291,18 @@
   "a": 4,
   "comb": {
    "arriesgada": {
-    "cuota": 3.91,
-    "p": 0.256,
+    "cuota": 3.92,
+    "p": 0.255,
     "patas": [
      {
       "cod": "12",
-      "p": 0.773,
+      "p": 0.771,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+2.5",
-      "p": 0.631,
+      "p": 0.629,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
@@ -2332,7 +2326,7 @@
     "patas": [
      {
       "cod": "+2.5",
-      "p": 0.631,
+      "p": 0.629,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
@@ -2351,18 +2345,18 @@
     ]
    },
    "segura": {
-    "cuota": 1.52,
-    "p": 0.656,
+    "cuota": 1.53,
+    "p": 0.654,
     "patas": [
      {
       "cod": "12",
-      "p": 0.773,
+      "p": 0.771,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+1.5",
-      "p": 0.84,
+      "p": 0.839,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      }
@@ -2376,9 +2370,9 @@
    1,
    1
   ],
-  "pA": 0.527,
-  "pD": 0.229,
-  "pH": 0.244,
+  "pA": 0.522,
+  "pD": 0.23,
+  "pH": 0.248,
   "v": "Brentford"
  },
  "168": {
@@ -2670,13 +2664,13 @@
     "patas": [
      {
       "cod": "12",
-      "p": 0.761,
+      "p": 0.76,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+2.5",
-      "p": 0.555,
+      "p": 0.553,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
@@ -2706,7 +2700,7 @@
     "patas": [
      {
       "cod": "+1.5",
-      "p": 0.791,
+      "p": 0.79,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
@@ -2725,12 +2719,12 @@
     ]
    },
    "segura": {
-    "cuota": 1.52,
-    "p": 0.656,
+    "cuota": 1.53,
+    "p": 0.653,
     "patas": [
      {
       "cod": "X2",
-      "p": 0.787,
+      "p": 0.783,
       "tipo": "res",
       "txt": "Brentford gana o empata"
      },
@@ -2750,9 +2744,9 @@
    1,
    1
   ],
-  "pA": 0.548,
-  "pD": 0.239,
-  "pH": 0.213,
+  "pA": 0.543,
+  "pD": 0.24,
+  "pH": 0.217,
   "v": "Brentford"
  },
  "173": {
@@ -3005,24 +2999,24 @@
   "a": 13,
   "comb": {
    "arriesgada": {
-    "cuota": 3.91,
-    "p": 0.256,
+    "cuota": 3.92,
+    "p": 0.255,
     "patas": [
      {
       "cod": "12",
-      "p": 0.663,
+      "p": 0.664,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "-2.5",
-      "p": 0.726,
+      "p": 0.722,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.642,
+      "p": 0.639,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
@@ -3035,18 +3029,18 @@
     ]
    },
    "media": {
-    "cuota": 2.16,
-    "p": 0.464,
+    "cuota": 2.17,
+    "p": 0.461,
     "patas": [
      {
       "cod": "-2.5",
-      "p": 0.726,
+      "p": 0.722,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.642,
+      "p": 0.639,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
@@ -3060,11 +3054,11 @@
    },
    "segura": {
     "cuota": 1.43,
-    "p": 0.701,
+    "p": 0.7,
     "patas": [
      {
       "cod": "-3.5",
-      "p": 0.888,
+      "p": 0.886,
       "tipo": "goles",
       "txt": "Menos de 3,5 goles"
      },
@@ -3085,8 +3079,8 @@
    0
   ],
   "pA": 0.388,
-  "pD": 0.337,
-  "pH": 0.275,
+  "pD": 0.333,
+  "pH": 0.279,
   "v": "Leeds United"
  },
  "177": {
@@ -3181,50 +3175,62 @@
   "a": 20,
   "comb": {
    "arriesgada": {
-    "cuota": 3.95,
-    "p": 0.253,
+    "cuota": 3.97,
+    "p": 0.252,
     "patas": [
      {
-      "cod": "12",
-      "p": 0.753,
+      "cod": "1X",
+      "p": 0.771,
       "tipo": "res",
-      "txt": "No hay empate"
+      "txt": "Manchester United gana o empata"
      },
      {
-      "cod": "+2.5",
-      "p": 0.556,
+      "cod": "+1.5",
+      "p": 0.78,
       "tipo": "goles",
-      "txt": "Más de 2,5 goles"
+      "txt": "Más de 1,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.572,
+      "p": 0.551,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
      {
-      "cod": "+3.5",
-      "p": 0.656,
+      "cod": "+7.5",
+      "p": 0.713,
+      "tipo": "corners",
+      "txt": "Más de 7,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.818,
       "tipo": "tarjetas",
-      "txt": "Más de 3,5 tarjetas"
+      "txt": "Más de 2,5 tarjetas"
      }
     ]
    },
    "media": {
-    "cuota": 2.19,
-    "p": 0.456,
+    "cuota": 2.22,
+    "p": 0.451,
     "patas": [
      {
-      "cod": "+2.5",
-      "p": 0.556,
+      "cod": "+1.5",
+      "p": 0.78,
       "tipo": "goles",
-      "txt": "Más de 2,5 goles"
+      "txt": "Más de 1,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.572,
+      "p": 0.551,
       "tipo": "btts",
       "txt": "Ambos marcan"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.818,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
      }
     ]
    }
@@ -3236,9 +3242,9 @@
    1,
    1
   ],
-  "pA": 0.249,
+  "pA": 0.231,
   "pD": 0.249,
-  "pH": 0.503,
+  "pH": 0.52,
   "v": "Sunderland"
  },
  "179": {
@@ -3405,6 +3411,182 @@
   "pH": 0.264,
   "v": "Brighton"
  },
+ "181": {
+  "a": 12,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.82,
+    "p": 0.262,
+    "patas": [
+     {
+      "cod": "1",
+      "p": 0.79,
+      "tipo": "res",
+      "txt": "Gana Arsenal"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.655,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "-10.5",
+      "p": 0.698,
+      "tipo": "corners",
+      "txt": "Menos de 10,5 corners"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.649,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.19,
+    "p": 0.457,
+    "patas": [
+     {
+      "cod": "1",
+      "p": 0.79,
+      "tipo": "res",
+      "txt": "Gana Arsenal"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.655,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.79,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.51,
+    "p": 0.662,
+    "patas": [
+     {
+      "cod": "1",
+      "p": 0.79,
+      "tipo": "res",
+      "txt": "Gana Arsenal"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.838,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   }
+  },
+  "f": "2027-01-02T15:00:00+00:00",
+  "h": 1,
+  "l": "Arsenal",
+  "marcador": [
+   2,
+   0
+  ],
+  "pA": 0.075,
+  "pD": 0.145,
+  "pH": 0.78,
+  "v": "Ipswich Town"
+ },
+ "183": {
+  "a": 8,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.88,
+    "p": 0.258,
+    "patas": [
+     {
+      "cod": "1",
+      "p": 0.655,
+      "tipo": "res",
+      "txt": "Gana Brentford"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.687,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.619,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.711,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.16,
+    "p": 0.464,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.812,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.687,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.619,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.53,
+    "p": 0.652,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.812,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.804,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
+     }
+    ]
+   }
+  },
+  "f": "2027-01-02T15:00:00+00:00",
+  "h": 4,
+  "l": "Brentford",
+  "marcador": [
+   2,
+   1
+  ],
+  "pA": 0.163,
+  "pD": 0.193,
+  "pH": 0.644,
+  "v": "Crystal Palace"
+ },
  "184": {
   "a": 16,
   "comb": {
@@ -3491,18 +3673,18 @@
   "a": 9,
   "comb": {
    "arriesgada": {
-    "cuota": 3.95,
-    "p": 0.253,
+    "cuota": 3.99,
+    "p": 0.251,
     "patas": [
      {
       "cod": "12",
-      "p": 0.743,
+      "p": 0.738,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "-2.5",
-      "p": 0.584,
+      "p": 0.591,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
@@ -3513,20 +3695,20 @@
       "txt": "No marcan los dos"
      },
      {
-      "cod": "+2.5",
-      "p": 0.694,
+      "cod": "-4.5",
+      "p": 0.684,
       "tipo": "tarjetas",
-      "txt": "Más de 2,5 tarjetas"
+      "txt": "Menos de 4,5 tarjetas"
      }
     ]
    },
    "media": {
-    "cuota": 2.15,
-    "p": 0.466,
+    "cuota": 2.12,
+    "p": 0.471,
     "patas": [
      {
       "cod": "-2.5",
-      "p": 0.584,
+      "p": 0.591,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
@@ -3539,20 +3721,20 @@
     ]
    },
    "segura": {
-    "cuota": 1.51,
-    "p": 0.664,
+    "cuota": 1.54,
+    "p": 0.651,
     "patas": [
      {
-      "cod": "1X",
-      "p": 0.84,
-      "tipo": "res",
-      "txt": "Leeds United gana o empata"
+      "cod": "-3.5",
+      "p": 0.796,
+      "tipo": "goles",
+      "txt": "Menos de 3,5 goles"
      },
      {
-      "cod": "-11.5",
-      "p": 0.79,
-      "tipo": "corners",
-      "txt": "Menos de 11,5 corners"
+      "cod": "-5.5",
+      "p": 0.818,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
      }
     ]
    }
@@ -3564,9 +3746,261 @@
    1,
    0
   ],
-  "pA": 0.16,
-  "pD": 0.257,
-  "pH": 0.583,
+  "pA": 0.171,
+  "pD": 0.263,
+  "pH": 0.566,
   "v": "Everton"
+ },
+ "187": {
+  "a": 7,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.83,
+    "p": 0.261,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.806,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.557,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.602,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.844,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.2,
+    "p": 0.454,
+    "patas": [
+     {
+      "cod": "1",
+      "p": 0.695,
+      "tipo": "res",
+      "txt": "Gana Liverpool"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.557,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.52,
+    "p": 0.657,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.806,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+1.5",
+      "p": 0.792,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     }
+    ]
+   }
+  },
+  "f": "2027-01-02T15:00:00+00:00",
+  "h": 14,
+  "l": "Liverpool",
+  "marcador": [
+   2,
+   0
+  ],
+  "pA": 0.115,
+  "pD": 0.196,
+  "pH": 0.689,
+  "v": "Coventry City"
+ },
+ "189": {
+  "a": 10,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.64,
+    "p": 0.274,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.741,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "-2.5",
+      "p": 0.579,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "NOBTTS",
+      "p": 0.572,
+      "tipo": "btts",
+      "txt": "No marcan los dos"
+     },
+     {
+      "cod": "-10.5",
+      "p": 0.763,
+      "tipo": "corners",
+      "txt": "Menos de 10,5 corners"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.18,
+    "p": 0.46,
+    "patas": [
+     {
+      "cod": "-2.5",
+      "p": 0.579,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "NOBTTS",
+      "p": 0.572,
+      "tipo": "btts",
+      "txt": "No marcan los dos"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.51,
+    "p": 0.662,
+    "patas": [
+     {
+      "cod": "-3.5",
+      "p": 0.786,
+      "tipo": "goles",
+      "txt": "Menos de 3,5 goles"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.842,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     }
+    ]
+   }
+  },
+  "f": "2027-01-02T15:00:00+00:00",
+  "h": 18,
+  "l": "Nottingham Forest",
+  "marcador": [
+   1,
+   0
+  ],
+  "pA": 0.167,
+  "pD": 0.259,
+  "pH": 0.574,
+  "v": "Fulham"
+ },
+ "190": {
+  "a": 11,
+  "comb": {
+   "arriesgada": {
+    "cuota": 3.74,
+    "p": 0.268,
+    "patas": [
+     {
+      "cod": "12",
+      "p": 0.663,
+      "tipo": "res",
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "-2.5",
+      "p": 0.718,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "NOBTTS",
+      "p": 0.63,
+      "tipo": "btts",
+      "txt": "No marcan los dos"
+     },
+     {
+      "cod": "+7.5",
+      "p": 0.649,
+      "tipo": "corners",
+      "txt": "Más de 7,5 corners"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.17,
+    "p": 0.461,
+    "patas": [
+     {
+      "cod": "-2.5",
+      "p": 0.718,
+      "tipo": "goles",
+      "txt": "Menos de 2,5 goles"
+     },
+     {
+      "cod": "NOBTTS",
+      "p": 0.63,
+      "tipo": "btts",
+      "txt": "No marcan los dos"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.799,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.53,
+    "p": 0.653,
+    "patas": [
+     {
+      "cod": "-11.5",
+      "p": 0.799,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.818,
+      "tipo": "tarjetas",
+      "txt": "Más de 2,5 tarjetas"
+     }
+    ]
+   }
+  },
+  "f": "2027-01-02T15:00:00+00:00",
+  "h": 20,
+  "l": "Sunderland",
+  "marcador": [
+   0,
+   0
+  ],
+  "pA": 0.347,
+  "pD": 0.334,
+  "pH": 0.319,
+  "v": "Hull City"
  }
 }
