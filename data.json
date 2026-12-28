@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T01:24:23.122700+00:00",
+ "actualizado": "2026-12-28T02:59:34.143266+00:00",
  "tabla": [
   {
    "n": "Arsenal",
@@ -224,483 +224,6 @@
  ],
  "partidos": [
   {
-   "id": 169,
-   "f": "2026-12-26T20:00:00+00:00",
-   "fecha": 17,
-   "estado": "final",
-   "l": {
-    "n": "Newcastle",
-    "c": "NEW",
-    "forma": "WLWWL",
-    "loc": [
-     2,
-     3,
-     4
-    ],
-    "vis": [
-     5,
-     1,
-     2
-    ],
-    "ultimo": {
-     "rival": "Manchester City",
-     "gf": 1,
-     "gc": 2,
-     "local": true,
-     "r": "L",
-     "fecha": "2026-12-26T20:00:00+00:00"
-    },
-    "descanso": 7,
-    "gf_pp": 1.53,
-    "gc_pp": 1.35,
-    "xg_pp": 1.25,
-    "xga_pp": 1.58
-   },
-   "v": {
-    "n": "Manchester City",
-    "c": "MCI",
-    "forma": "WDDWW",
-    "loc": [
-     6,
-     2,
-     1
-    ],
-    "vis": [
-     4,
-     2,
-     2
-    ],
-    "ultimo": {
-     "rival": "Newcastle",
-     "gf": 2,
-     "gc": 1,
-     "local": false,
-     "r": "W",
-     "fecha": "2026-12-26T20:00:00+00:00"
-    },
-    "descanso": 7,
-    "gf_pp": 2.0,
-    "gc_pp": 1.29,
-    "xg_pp": 2.02,
-    "xga_pp": 1.24
-   },
-   "pH": 0.269,
-   "pD": 0.243,
-   "pA": 0.487,
-   "modelo": [
-    0.336,
-    0.259,
-    0.405
-   ],
-   "mercado": [
-    0.252,
-    0.238,
-    0.51
-   ],
-   "over": 0.554,
-   "btts": 0.59,
-   "xg": [
-    1.37,
-    1.53
-   ],
-   "marcadores": [
-    [
-     1,
-     1,
-     0.121
-    ],
-    [
-     1,
-     2,
-     0.088
-    ],
-    [
-     2,
-     1,
-     0.079
-    ]
-   ],
-   "confianza": "media",
-   "cautela": 0.02,
-   "claves": [
-    "Newcastle viene rindiendo por encima de lo esperado en sus últimos 3 partidos.",
-    "Dudas en Newcastle: Thiaw (75%)."
-   ],
-   "bajas_l": [
-    {
-     "n": "Thiaw",
-     "pos": "Defensa",
-     "chance": 75,
-     "titular": true,
-     "goles": 1,
-     "asist": 1,
-     "pj_pct": 87,
-     "xgi_pct": 5,
-     "news": "Lesión (cabeza) - 75% de probabilidad de jugar",
-     "hace_h": 17
-    }
-   ],
-   "bajas_v": [],
-   "ultima_hora": [
-    {
-     "equipo": "Newcastle",
-     "n": "Thiaw",
-     "pos": "Defensa",
-     "chance": 75,
-     "titular": true,
-     "goles": 1,
-     "asist": 1,
-     "pj_pct": 87,
-     "xgi_pct": 5,
-     "news": "Lesión (cabeza) - 75% de probabilidad de jugar",
-     "hace_h": 17
-    }
-   ],
-   "noticias": [
-    {
-     "titulo": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-     "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 26
-    },
-    {
-     "titulo": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
-    },
-    {
-     "titulo": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
-    },
-    {
-     "titulo": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-     "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 26
-    },
-    {
-     "titulo": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
-    },
-    {
-     "titulo": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
-    }
-   ],
-   "combinadas": {
-    "arriesgada": {
-     "cuota": 4.0,
-     "p": 0.25,
-     "patas": [
-      {
-       "cod": "X2",
-       "p": 0.663,
-       "tipo": "res",
-       "txt": "Manchester City gana o empata"
-      },
-      {
-       "cod": "+1.5",
-       "p": 0.773,
-       "tipo": "goles",
-       "txt": "Más de 1,5 goles"
-      },
-      {
-       "cod": "BTTS",
-       "p": 0.57,
-       "tipo": "btts",
-       "txt": "Ambos marcan"
-      },
-      {
-       "cod": "+8.5",
-       "p": 0.63,
-       "tipo": "corners",
-       "txt": "Más de 8,5 corners"
-      }
-     ]
-    },
-    "media": {
-     "cuota": 2.12,
-     "p": 0.472,
-     "patas": [
-      {
-       "cod": "+1.5",
-       "p": 0.773,
-       "tipo": "goles",
-       "txt": "Más de 1,5 goles"
-      },
-      {
-       "cod": "BTTS",
-       "p": 0.57,
-       "tipo": "btts",
-       "txt": "Ambos marcan"
-      },
-      {
-       "cod": "+2.5",
-       "p": 0.828,
-       "tipo": "tarjetas",
-       "txt": "Más de 2,5 tarjetas"
-      }
-     ]
-    }
-   },
-   "completo": {
-    "primer_tiempo": {
-     "xg": [
-      0.56,
-      0.59
-     ],
-     "gol": 0.683,
-     "mas15": 0.319,
-     "local_marca": 0.428,
-     "visita_marca": 0.446,
-     "resultado": [
-      0.275,
-      0.431,
-      0.295
-     ],
-     "marcador": [
-      0,
-      0
-     ]
-    },
-    "arqueros": [
-     {
-      "n": "Horníček",
-      "atajadas": 57,
-      "por_partido": 3.4,
-      "vallas": 4,
-      "chance": 100,
-      "esperadas": 3.1
-     },
-     {
-      "n": "Donnarumma",
-      "atajadas": 43,
-      "por_partido": 2.5,
-      "vallas": 4,
-      "chance": 100,
-      "esperadas": 2.7
-     }
-    ],
-    "jugadores_l": [
-     {
-      "n": "Barnes",
-      "pos": "Volante",
-      "remates": 2.8,
-      "al_arco": 1.0,
-      "marca": 0.287,
-      "goles": 8,
-      "xg": 5.2,
-      "chance": 100,
-      "min_pct": 98
-     },
-     {
-      "n": "Wissa",
-      "pos": "Delantero",
-      "remates": 1.9,
-      "al_arco": 0.7,
-      "marca": 0.203,
-      "goles": 1,
-      "xg": 3.5,
-      "chance": 100,
-      "min_pct": 51
-     },
-     {
-      "n": "Willock",
-      "pos": "Volante",
-      "remates": 1.5,
-      "al_arco": 0.5,
-      "marca": 0.169,
-      "goles": 2,
-      "xg": 2.9,
-      "chance": 100,
-      "min_pct": 58
-     },
-     {
-      "n": "Fernandez-Pardo",
-      "pos": "Delantero",
-      "remates": 1.1,
-      "al_arco": 0.4,
-      "marca": 0.126,
-      "goles": 3,
-      "xg": 2.1,
-      "chance": 100,
-      "min_pct": 37
-     },
-     {
-      "n": "Elanga",
-      "pos": "Volante",
-      "remates": 0.7,
-      "al_arco": 0.2,
-      "marca": 0.075,
-      "goles": 2,
-      "xg": 1.2,
-      "chance": 100,
-      "min_pct": 43
-     }
-    ],
-    "jugadores_v": [
-     {
-      "n": "Haaland",
-      "pos": "Delantero",
-      "remates": 5.7,
-      "al_arco": 1.8,
-      "marca": 0.452,
-      "goles": 16,
-      "xg": 13.4,
-      "chance": 100,
-      "min_pct": 99
-     },
-     {
-      "n": "Ndiaye",
-      "pos": "Volante",
-      "remates": 1.5,
-      "al_arco": 0.4,
-      "marca": 0.142,
-      "goles": 1,
-      "xg": 3.4,
-      "chance": 100,
-      "min_pct": 77
-     },
-     {
-      "n": "Enzo",
-      "pos": "Volante",
-      "remates": 1.1,
-      "al_arco": 0.3,
-      "marca": 0.11,
-      "goles": 3,
-      "xg": 2.6,
-      "chance": 100,
-      "min_pct": 70
-     },
-     {
-      "n": "Foden",
-      "pos": "Volante",
-      "remates": 1.1,
-      "al_arco": 0.3,
-      "marca": 0.107,
-      "goles": 1,
-      "xg": 2.5,
-      "chance": 100,
-      "min_pct": 32
-     },
-     {
-      "n": "Cherki",
-      "pos": "Volante",
-      "remates": 1.1,
-      "al_arco": 0.3,
-      "marca": 0.107,
-      "goles": 5,
-      "xg": 2.5,
-      "chance": 100,
-      "min_pct": 45
-     }
-    ],
-    "h2h": [
-     {
-      "fecha": "2026-02-21",
-      "l": "Manchester City",
-      "v": "Newcastle",
-      "g": [
-       2,
-       1
-      ]
-     },
-     {
-      "fecha": "2025-11-22",
-      "l": "Newcastle",
-      "v": "Manchester City",
-      "g": [
-       2,
-       1
-      ]
-     },
-     {
-      "fecha": "2025-02-15",
-      "l": "Manchester City",
-      "v": "Newcastle",
-      "g": [
-       4,
-       0
-      ]
-     },
-     {
-      "fecha": "2024-09-28",
-      "l": "Newcastle",
-      "v": "Manchester City",
-      "g": [
-       1,
-       1
-      ]
-     },
-     {
-      "fecha": "2024-01-13",
-      "l": "Newcastle",
-      "v": "Manchester City",
-      "g": [
-       2,
-       3
-      ]
-     },
-     {
-      "fecha": "2023-08-19",
-      "l": "Manchester City",
-      "v": "Newcastle",
-      "g": [
-       1,
-       0
-      ]
-     }
-    ],
-    "mas15": 0.791,
-    "mas35": 0.33,
-    "valla_l": 0.216,
-    "valla_v": 0.255,
-    "corners": {
-     "l": 5.3,
-     "v": 4.5,
-     "total": 9.8,
-     "lineas": {
-      "7.5": 0.742,
-      "8.5": 0.629,
-      "9.5": 0.509,
-      "10.5": 0.393,
-      "11.5": 0.289
-     }
-    },
-    "remates": {
-     "l": 11.4,
-     "v": 14.6
-    },
-    "al_arco": {
-     "l": 3.9,
-     "v": 4.5
-    },
-    "tarjetas": {
-     "l": 2.7,
-     "v": 2.0,
-     "total": 4.7,
-     "arbitro": null,
-     "arbitro_factor": null,
-     "roja": 0.127,
-     "lineas": {
-      "2.5": 0.831,
-      "3.5": 0.676,
-      "4.5": 0.502,
-      "5.5": 0.34
-     }
-    },
-    "faltas": {
-     "l": 13.9,
-     "v": 11.2
-    }
-   },
-   "score": [
-    1,
-    2
-   ]
-  },
-  {
    "id": 162,
    "f": "2026-12-27T14:00:00+00:00",
    "fecha": 17,
@@ -814,7 +337,7 @@
      "pj_pct": 32,
      "xgi_pct": 10,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 873
+     "hace_h": 874
     },
     {
      "n": "Yirenkyi",
@@ -826,7 +349,7 @@
      "pj_pct": 47,
      "xgi_pct": 1,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 9
+     "hace_h": 11
     }
    ],
    "bajas_v": [
@@ -840,7 +363,7 @@
      "pj_pct": 40,
      "xgi_pct": 12,
      "news": "Lesión (rodilla) - 75% de probabilidad de jugar",
-     "hace_h": 10
+     "hace_h": 11
     },
     {
      "n": "Emegha",
@@ -852,7 +375,7 @@
      "pj_pct": 17,
      "xgi_pct": 8,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 367
+     "hace_h": 369
     },
     {
      "n": "Hato",
@@ -864,7 +387,7 @@
      "pj_pct": 27,
      "xgi_pct": 1,
      "news": "Lesión (espalda) - sin fecha de regreso",
-     "hace_h": 1419
+     "hace_h": 1421
     },
     {
      "n": "James",
@@ -876,7 +399,7 @@
      "pj_pct": 19,
      "xgi_pct": 1,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 1884
+     "hace_h": 1885
     }
    ],
    "ultima_hora": [
@@ -891,7 +414,7 @@
      "pj_pct": 47,
      "xgi_pct": 1,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 9
+     "hace_h": 11
     },
     {
      "equipo": "Chelsea",
@@ -904,24 +427,24 @@
      "pj_pct": 40,
      "xgi_pct": 12,
      "news": "Lesión (rodilla) - 75% de probabilidad de jugar",
-     "hace_h": 10
+     "hace_h": 11
     }
    ],
    "noticias": [
     {
      "titulo": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
      "url": "https://www.bbc.co.uk/sport/football/videos/cmqxxr95g9ggo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 9
+     "hace_h": 10
     }
    ],
    "combinadas": {
@@ -1289,7 +812,7 @@
      "pj_pct": 58,
      "xgi_pct": 8,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 9
+     "hace_h": 10
     },
     {
      "n": "Martinez",
@@ -1301,7 +824,7 @@
      "pj_pct": 52,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 50% de probabilidad de jugar",
-     "hace_h": 490
+     "hace_h": 492
     },
     {
      "n": "Dorgu",
@@ -1313,7 +836,7 @@
      "pj_pct": 35,
      "xgi_pct": 5,
      "news": "Golpe - 75% de probabilidad de jugar",
-     "hace_h": 5
+     "hace_h": 6
     },
     {
      "n": "Yoro",
@@ -1325,7 +848,7 @@
      "pj_pct": 41,
      "xgi_pct": 1,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 536
+     "hace_h": 538
     },
     {
      "n": "De Ligt",
@@ -1337,7 +860,7 @@
      "pj_pct": 17,
      "xgi_pct": 1,
      "news": "Unspecified lesión - 25% de probabilidad de jugar",
-     "hace_h": 342
+     "hace_h": 344
     },
     {
      "n": "Baleba",
@@ -1349,7 +872,7 @@
      "pj_pct": 15,
      "xgi_pct": 0,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 1 feb",
-     "hace_h": 1299
+     "hace_h": 1301
     }
    ],
    "bajas_v": [],
@@ -1365,7 +888,7 @@
      "pj_pct": 58,
      "xgi_pct": 8,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 9
+     "hace_h": 10
     },
     {
      "equipo": "Manchester United",
@@ -1378,39 +901,39 @@
      "pj_pct": 35,
      "xgi_pct": 5,
      "news": "Golpe - 75% de probabilidad de jugar",
-     "hace_h": 5
+     "hace_h": 6
     }
    ],
    "noticias": [
     {
      "titulo": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "titulo": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Rashford scores stunner as Man Utd beat Forest",
      "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     }
    ],
    "combinadas": {
@@ -1839,7 +1362,7 @@
      "pj_pct": 32,
      "xgi_pct": 15,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 177
+     "hace_h": 179
     },
     {
      "n": "Timber",
@@ -1851,7 +1374,7 @@
      "pj_pct": 39,
      "xgi_pct": 3,
      "news": "Lesión (tobillo) - Vuelve aprox. el 2 ene",
-     "hace_h": 226
+     "hace_h": 228
     },
     {
      "n": "Chilwell",
@@ -1863,7 +1386,7 @@
      "pj_pct": 21,
      "xgi_pct": 1,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 177
+     "hace_h": 179
     }
    ],
    "bajas_v": [
@@ -1877,7 +1400,7 @@
      "pj_pct": 39,
      "xgi_pct": 9,
      "news": "Lesión (muslo) - Vuelve aprox. el 30 dic",
-     "hace_h": 1613
+     "hace_h": 1614
     }
    ],
    "ultima_hora": [],
@@ -1885,32 +1408,32 @@
     {
      "titulo": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
      "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "titulo": "Disasi header earns Palace deserved draw against Arsenal",
      "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
      "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 6
     }
    ],
    "combinadas": {
@@ -2350,7 +1873,7 @@
      "pj_pct": 79,
      "xgi_pct": 21,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 316
+     "hace_h": 317
     },
     {
      "n": "Mendy",
@@ -2362,7 +1885,7 @@
      "pj_pct": 73,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - 75% de probabilidad de jugar",
-     "hace_h": 30
+     "hace_h": 32
     },
     {
      "n": "Giles",
@@ -2374,7 +1897,7 @@
      "pj_pct": 61,
      "xgi_pct": 3,
      "news": "Lesión (pantorrilla) - 50% de probabilidad de jugar",
-     "hace_h": 243
+     "hace_h": 245
     },
     {
      "n": "Gourna-Douath",
@@ -2386,7 +1909,7 @@
      "pj_pct": 46,
      "xgi_pct": 3,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 30
+     "hace_h": 31
     },
     {
      "n": "Iroegbunam",
@@ -2398,7 +1921,7 @@
      "pj_pct": 26,
      "xgi_pct": 3,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 850
+     "hace_h": 852
     },
     {
      "n": "Stroud",
@@ -2410,7 +1933,7 @@
      "pj_pct": 46,
      "xgi_pct": 2,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 585
+     "hace_h": 586
     },
     {
      "n": "Norton-Cuffy",
@@ -2422,7 +1945,7 @@
      "pj_pct": 35,
      "xgi_pct": 1,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 31
+     "hace_h": 32
     }
    ],
    "bajas_v": [
@@ -2436,7 +1959,7 @@
      "pj_pct": 52,
      "xgi_pct": 6,
      "news": "Golpe - 50% de probabilidad de jugar",
-     "hace_h": 107
+     "hace_h": 108
     },
     {
      "n": "Gudmundsson",
@@ -2448,7 +1971,7 @@
      "pj_pct": 68,
      "xgi_pct": 2,
      "news": "Lesión (ingle) - 50% de probabilidad de jugar",
-     "hace_h": 107
+     "hace_h": 108
     },
     {
      "n": "Aaronson",
@@ -2460,7 +1983,7 @@
      "pj_pct": 25,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 396
+     "hace_h": 397
     }
    ],
    "ultima_hora": [
@@ -2475,7 +1998,7 @@
      "pj_pct": 73,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - 75% de probabilidad de jugar",
-     "hace_h": 30
+     "hace_h": 32
     },
     {
      "equipo": "Hull City",
@@ -2488,7 +2011,7 @@
      "pj_pct": 46,
      "xgi_pct": 3,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 30
+     "hace_h": 31
     },
     {
      "equipo": "Hull City",
@@ -2501,29 +2024,29 @@
      "pj_pct": 35,
      "xgi_pct": 1,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 31
+     "hace_h": 32
     }
    ],
    "noticias": [
     {
      "titulo": "Contentious Hull equaliser earns draw with Liverpool ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Is the injury time out law flawed?",
      "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 25
+     "hace_h": 27
     },
     {
      "titulo": "Gruev howler condemns Leeds to defeat at Villa",
      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "'Absolute calamity' - where does Gruev rank in list of shocking own goals? ",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 33
+     "hace_h": 35
     }
    ],
    "combinadas": {
@@ -2911,7 +2434,7 @@
      "pj_pct": 23,
      "xgi_pct": 4,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 872
+     "hace_h": 873
     }
    ],
    "bajas_v": [
@@ -2925,7 +2448,7 @@
      "pj_pct": 55,
      "xgi_pct": 0,
      "news": "Lesión (cadera) - sin fecha de regreso",
-     "hace_h": 683
+     "hace_h": 684
     },
     {
      "n": "Yalcouyé",
@@ -2937,7 +2460,7 @@
      "pj_pct": 21,
      "xgi_pct": 4,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 827
+     "hace_h": 828
     }
    ],
    "ultima_hora": [],
@@ -2945,12 +2468,12 @@
     {
      "titulo": "Early Maddison strike gives Spurs narrow win over Bournemouth",
      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Hinshelwood stars as Brighton dominate struggling Fulham ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     }
    ],
    "combinadas": {
@@ -3382,27 +2905,27 @@
     {
      "titulo": "Sunderland win at Everton as pressure mounts on Moyes",
      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 30
+     "hace_h": 32
     },
     {
      "titulo": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 26
+     "hace_h": 27
     },
     {
      "titulo": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 29
     }
    ],
    "combinadas": {
@@ -3827,7 +3350,7 @@
      "pj_pct": 32,
      "xgi_pct": 10,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 873
+     "hace_h": 874
     },
     {
      "n": "Yirenkyi",
@@ -3839,7 +3362,7 @@
      "pj_pct": 47,
      "xgi_pct": 1,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 9
+     "hace_h": 11
     }
    ],
    "bajas_v": [
@@ -3853,7 +3376,7 @@
      "pj_pct": 19,
      "xgi_pct": 1,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 394
+     "hace_h": 396
     },
     {
      "n": "Collins",
@@ -3865,7 +3388,7 @@
      "pj_pct": 16,
      "xgi_pct": 1,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 990
+     "hace_h": 992
     },
     {
      "n": "Hickey",
@@ -3877,7 +3400,7 @@
      "pj_pct": 23,
      "xgi_pct": 0,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 974
+     "hace_h": 976
     }
    ],
    "ultima_hora": [
@@ -3892,14 +3415,14 @@
      "pj_pct": 47,
      "xgi_pct": 1,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 9
+     "hace_h": 11
     }
    ],
    "noticias": [
     {
      "titulo": "Ipswich end four-match losing streak with goalless draw against Brentford",
      "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     }
    ],
    "combinadas": {
@@ -4288,7 +3811,7 @@
      "pj_pct": 32,
      "xgi_pct": 15,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 177
+     "hace_h": 179
     },
     {
      "n": "Timber",
@@ -4300,7 +3823,7 @@
      "pj_pct": 39,
      "xgi_pct": 3,
      "news": "Lesión (tobillo) - Vuelve aprox. el 2 ene",
-     "hace_h": 226
+     "hace_h": 228
     },
     {
      "n": "Chilwell",
@@ -4312,7 +3835,7 @@
      "pj_pct": 21,
      "xgi_pct": 1,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 177
+     "hace_h": 179
     }
    ],
    "bajas_v": [
@@ -4326,7 +3849,7 @@
      "pj_pct": 99,
      "xgi_pct": 4,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 33
+     "hace_h": 34
     }
    ],
    "ultima_hora": [
@@ -4341,29 +3864,29 @@
      "pj_pct": 99,
      "xgi_pct": 4,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 33
+     "hace_h": 34
     }
    ],
    "noticias": [
     {
      "titulo": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
      "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "titulo": "Disasi header earns Palace deserved draw against Arsenal",
      "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Early Maddison strike gives Spurs narrow win over Bournemouth",
      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     }
    ],
    "combinadas": {
@@ -4782,7 +4305,7 @@
      "pj_pct": 69,
      "xgi_pct": 10,
      "news": "Lesión (tobillo) - Vuelve aprox. el 16 ene",
-     "hace_h": 512
+     "hace_h": 514
     },
     {
      "n": "Bobb",
@@ -4794,7 +4317,7 @@
      "pj_pct": 53,
      "xgi_pct": 10,
      "news": "Lesión (ingle) - Vuelve aprox. el 16 ene",
-     "hace_h": 698
+     "hace_h": 700
     },
     {
      "n": "Sessegnon",
@@ -4806,7 +4329,7 @@
      "pj_pct": 26,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 515
+     "hace_h": 516
     }
    ],
    "bajas_v": [],
@@ -4815,22 +4338,22 @@
     {
      "titulo": "Hinshelwood stars as Brighton dominate struggling Fulham ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
      "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 6
     }
    ],
    "combinadas": {
@@ -5268,7 +4791,7 @@
      "pj_pct": 58,
      "xgi_pct": 8,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 9
+     "hace_h": 10
     },
     {
      "n": "Martinez",
@@ -5280,7 +4803,7 @@
      "pj_pct": 52,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 50% de probabilidad de jugar",
-     "hace_h": 490
+     "hace_h": 492
     },
     {
      "n": "Dorgu",
@@ -5292,7 +4815,7 @@
      "pj_pct": 35,
      "xgi_pct": 5,
      "news": "Golpe - 75% de probabilidad de jugar",
-     "hace_h": 5
+     "hace_h": 6
     },
     {
      "n": "Yoro",
@@ -5304,7 +4827,7 @@
      "pj_pct": 41,
      "xgi_pct": 1,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 536
+     "hace_h": 538
     },
     {
      "n": "De Ligt",
@@ -5316,7 +4839,7 @@
      "pj_pct": 17,
      "xgi_pct": 1,
      "news": "Unspecified lesión - 25% de probabilidad de jugar",
-     "hace_h": 342
+     "hace_h": 344
     },
     {
      "n": "Baleba",
@@ -5328,7 +4851,7 @@
      "pj_pct": 15,
      "xgi_pct": 0,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 1 feb",
-     "hace_h": 1299
+     "hace_h": 1301
     }
    ],
    "bajas_v": [
@@ -5342,7 +4865,7 @@
      "pj_pct": 67,
      "xgi_pct": 17,
      "news": "Lesión (rodilla) - 50% de probabilidad de jugar",
-     "hace_h": 680
+     "hace_h": 682
     },
     {
      "n": "Xhaka",
@@ -5354,7 +4877,7 @@
      "pj_pct": 53,
      "xgi_pct": 6,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 1187
+     "hace_h": 1188
     },
     {
      "n": "N.Angulo",
@@ -5366,7 +4889,7 @@
      "pj_pct": 55,
      "xgi_pct": 4,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 33
+     "hace_h": 35
     },
     {
      "n": "Brobbey",
@@ -5378,7 +4901,7 @@
      "pj_pct": 43,
      "xgi_pct": 12,
      "news": "Unspecified lesión - sin fecha de regreso",
-     "hace_h": 180
+     "hace_h": 181
     },
     {
      "n": "Meunier",
@@ -5390,7 +4913,7 @@
      "pj_pct": 47,
      "xgi_pct": 3,
      "news": "Muscular lesión - 25% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     },
     {
      "n": "Talbi",
@@ -5402,7 +4925,7 @@
      "pj_pct": 33,
      "xgi_pct": 3,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 16 ene",
-     "hace_h": 346
+     "hace_h": 348
     },
     {
      "n": "Rigg",
@@ -5414,7 +4937,7 @@
      "pj_pct": 34,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 259
+     "hace_h": 261
     }
    ],
    "ultima_hora": [
@@ -5429,7 +4952,7 @@
      "pj_pct": 58,
      "xgi_pct": 8,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 9
+     "hace_h": 10
     },
     {
      "equipo": "Manchester United",
@@ -5442,7 +4965,7 @@
      "pj_pct": 35,
      "xgi_pct": 5,
      "news": "Golpe - 75% de probabilidad de jugar",
-     "hace_h": 5
+     "hace_h": 6
     },
     {
      "equipo": "Sunderland",
@@ -5455,7 +4978,7 @@
      "pj_pct": 55,
      "xgi_pct": 4,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 33
+     "hace_h": 35
     },
     {
      "equipo": "Sunderland",
@@ -5468,34 +4991,34 @@
      "pj_pct": 47,
      "xgi_pct": 3,
      "news": "Muscular lesión - 25% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     }
    ],
    "noticias": [
     {
      "titulo": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "titulo": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Sunderland win at Everton as pressure mounts on Moyes",
      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 30
+     "hace_h": 32
     }
    ],
    "combinadas": {
@@ -5884,7 +5407,7 @@
      "pj_pct": 87,
      "xgi_pct": 5,
      "news": "Lesión (cabeza) - 75% de probabilidad de jugar",
-     "hace_h": 17
+     "hace_h": 18
     }
    ],
    "bajas_v": [],
@@ -5900,39 +5423,39 @@
      "pj_pct": 87,
      "xgi_pct": 5,
      "news": "Lesión (cabeza) - 75% de probabilidad de jugar",
-     "hace_h": 17
+     "hace_h": 18
     }
    ],
    "noticias": [
     {
      "titulo": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 26
+     "hace_h": 27
     },
     {
      "titulo": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 29
     },
     {
      "titulo": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Rashford scores stunner as Man Utd beat Forest",
      "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     }
    ],
    "combinadas": {
@@ -6371,7 +5894,7 @@
      "pj_pct": 80,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 2 ene",
-     "hace_h": 343
+     "hace_h": 345
     },
     {
      "n": "Alysson",
@@ -6383,7 +5906,7 @@
      "pj_pct": 43,
      "xgi_pct": 7,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 37
+     "hace_h": 39
     },
     {
      "n": "Gomes",
@@ -6395,7 +5918,7 @@
      "pj_pct": 49,
      "xgi_pct": 3,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 148
+     "hace_h": 149
     },
     {
      "n": "Goretzka",
@@ -6407,7 +5930,7 @@
      "pj_pct": 20,
      "xgi_pct": 3,
      "news": "Unspecified lesión - Vuelve aprox. el 16 ene",
-     "hace_h": 344
+     "hace_h": 346
     }
    ],
    "bajas_v": [
@@ -6421,7 +5944,7 @@
      "pj_pct": 59,
      "xgi_pct": 9,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 32
+     "hace_h": 33
     },
     {
      "n": "Gakpo",
@@ -6433,7 +5956,7 @@
      "pj_pct": 51,
      "xgi_pct": 8,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 32
+     "hace_h": 33
     },
     {
      "n": "Kerkez",
@@ -6445,7 +5968,7 @@
      "pj_pct": 90,
      "xgi_pct": 2,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 30
+     "hace_h": 31
     },
     {
      "n": "Virgil",
@@ -6457,7 +5980,7 @@
      "pj_pct": 82,
      "xgi_pct": 2,
      "news": "Lesión (rodilla) - 25% de probabilidad de jugar",
-     "hace_h": 426
+     "hace_h": 428
     },
     {
      "n": "Gravenberch",
@@ -6469,7 +5992,7 @@
      "pj_pct": 22,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 1304
+     "hace_h": 1306
     }
    ],
    "ultima_hora": [
@@ -6484,7 +6007,7 @@
      "pj_pct": 43,
      "xgi_pct": 7,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 37
+     "hace_h": 39
     },
     {
      "equipo": "Liverpool",
@@ -6497,7 +6020,7 @@
      "pj_pct": 59,
      "xgi_pct": 9,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 32
+     "hace_h": 33
     },
     {
      "equipo": "Liverpool",
@@ -6510,7 +6033,7 @@
      "pj_pct": 51,
      "xgi_pct": 8,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 32
+     "hace_h": 33
     },
     {
      "equipo": "Liverpool",
@@ -6523,34 +6046,34 @@
      "pj_pct": 90,
      "xgi_pct": 2,
      "news": "Suspendido hasta el 2 ene",
-     "hace_h": 30
+     "hace_h": 31
     }
    ],
    "noticias": [
     {
      "titulo": "Gruev howler condemns Leeds to defeat at Villa",
      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "'Absolute calamity' - where does Gruev rank in list of shocking own goals? ",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 33
+     "hace_h": 35
     },
     {
      "titulo": "Contentious Hull equaliser earns draw with Liverpool ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 28
+     "hace_h": 30
     },
     {
      "titulo": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 30
+     "hace_h": 31
     }
    ],
    "combinadas": {
@@ -6995,7 +6518,7 @@
      "pj_pct": 61,
      "xgi_pct": 12,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     },
     {
      "n": "Palacios",
@@ -7007,7 +6530,7 @@
      "pj_pct": 57,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 563
+     "hace_h": 564
     }
    ],
    "bajas_v": [
@@ -7021,7 +6544,7 @@
      "pj_pct": 40,
      "xgi_pct": 12,
      "news": "Lesión (rodilla) - 75% de probabilidad de jugar",
-     "hace_h": 10
+     "hace_h": 11
     },
     {
      "n": "Emegha",
@@ -7033,7 +6556,7 @@
      "pj_pct": 17,
      "xgi_pct": 8,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 367
+     "hace_h": 369
     },
     {
      "n": "Hato",
@@ -7045,7 +6568,7 @@
      "pj_pct": 27,
      "xgi_pct": 1,
      "news": "Lesión (espalda) - sin fecha de regreso",
-     "hace_h": 1419
+     "hace_h": 1421
     },
     {
      "n": "James",
@@ -7057,7 +6580,7 @@
      "pj_pct": 19,
      "xgi_pct": 1,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 1884
+     "hace_h": 1885
     }
    ],
    "ultima_hora": [
@@ -7072,7 +6595,7 @@
      "pj_pct": 61,
      "xgi_pct": 12,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     },
     {
      "equipo": "Chelsea",
@@ -7085,29 +6608,29 @@
      "pj_pct": 40,
      "xgi_pct": 12,
      "news": "Lesión (rodilla) - 75% de probabilidad de jugar",
-     "hace_h": 10
+     "hace_h": 11
     }
    ],
    "noticias": [
     {
      "titulo": "Ipswich end four-match losing streak with goalless draw against Brentford",
      "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
      "url": "https://www.bbc.co.uk/sport/football/videos/cmqxxr95g9ggo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 9
+     "hace_h": 10
     }
    ],
    "combinadas": {
@@ -7520,7 +7043,7 @@
      "pj_pct": 52,
      "xgi_pct": 6,
      "news": "Golpe - 50% de probabilidad de jugar",
-     "hace_h": 107
+     "hace_h": 108
     },
     {
      "n": "Gudmundsson",
@@ -7532,7 +7055,7 @@
      "pj_pct": 68,
      "xgi_pct": 2,
      "news": "Lesión (ingle) - 50% de probabilidad de jugar",
-     "hace_h": 107
+     "hace_h": 108
     },
     {
      "n": "Aaronson",
@@ -7544,7 +7067,7 @@
      "pj_pct": 25,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 396
+     "hace_h": 397
     }
    ],
    "bajas_v": [],
@@ -7553,22 +7076,22 @@
     {
      "titulo": "Gruev howler condemns Leeds to defeat at Villa",
      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "'Absolute calamity' - where does Gruev rank in list of shocking own goals? ",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 33
+     "hace_h": 35
     },
     {
      "titulo": "Sunderland win at Everton as pressure mounts on Moyes",
      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 30
+     "hace_h": 32
     }
    ],
    "combinadas": {
@@ -7970,7 +7493,7 @@
      "pj_pct": 55,
      "xgi_pct": 0,
      "news": "Lesión (cadera) - sin fecha de regreso",
-     "hace_h": 683
+     "hace_h": 684
     },
     {
      "n": "Yalcouyé",
@@ -7982,7 +7505,7 @@
      "pj_pct": 21,
      "xgi_pct": 4,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 827
+     "hace_h": 828
     }
    ],
    "bajas_v": [
@@ -7996,7 +7519,7 @@
      "pj_pct": 58,
      "xgi_pct": 8,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 9
+     "hace_h": 10
     },
     {
      "n": "Martinez",
@@ -8008,7 +7531,7 @@
      "pj_pct": 52,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 50% de probabilidad de jugar",
-     "hace_h": 490
+     "hace_h": 492
     },
     {
      "n": "Dorgu",
@@ -8020,7 +7543,7 @@
      "pj_pct": 35,
      "xgi_pct": 5,
      "news": "Golpe - 75% de probabilidad de jugar",
-     "hace_h": 5
+     "hace_h": 6
     },
     {
      "n": "Yoro",
@@ -8032,7 +7555,7 @@
      "pj_pct": 41,
      "xgi_pct": 1,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 536
+     "hace_h": 538
     },
     {
      "n": "De Ligt",
@@ -8044,7 +7567,7 @@
      "pj_pct": 17,
      "xgi_pct": 1,
      "news": "Unspecified lesión - 25% de probabilidad de jugar",
-     "hace_h": 342
+     "hace_h": 344
     },
     {
      "n": "Baleba",
@@ -8056,7 +7579,7 @@
      "pj_pct": 15,
      "xgi_pct": 0,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 1 feb",
-     "hace_h": 1299
+     "hace_h": 1301
     }
    ],
    "ultima_hora": [
@@ -8071,7 +7594,7 @@
      "pj_pct": 58,
      "xgi_pct": 8,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 9
+     "hace_h": 10
     },
     {
      "equipo": "Manchester United",
@@ -8084,29 +7607,29 @@
      "pj_pct": 35,
      "xgi_pct": 5,
      "news": "Golpe - 75% de probabilidad de jugar",
-     "hace_h": 5
+     "hace_h": 6
     }
    ],
    "noticias": [
     {
      "titulo": "Hinshelwood stars as Brighton dominate struggling Fulham ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "titulo": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     }
    ],
    "combinadas": {
@@ -8129,8 +7652,26 @@
      ]
     },
     "media": {
-     "p": 0.462,
-     "cuota": 2.17,
+     "p": 0.48,
+     "cuota": 2.08,
+     "patas": [
+      {
+       "tipo": "goles",
+       "cod": "+2.5",
+       "txt": "Más de 2,5 goles",
+       "p": 0.692
+      },
+      {
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.55
+      }
+     ]
+    },
+    "arriesgada": {
+     "p": 0.252,
+     "cuota": 3.96,
      "patas": [
       {
        "tipo": "res",
@@ -8145,40 +7686,16 @@
        "p": 0.692
       },
       {
-       "tipo": "corners",
-       "cod": "-11.5",
-       "txt": "Menos de 11,5 corners",
-       "p": 0.721
-      }
-     ]
-    },
-    "arriesgada": {
-     "p": 0.251,
-     "cuota": 3.98,
-     "patas": [
-      {
-       "tipo": "res",
-       "cod": "1",
-       "txt": "Gana Brighton",
-       "p": 0.752
-      },
-      {
-       "tipo": "goles",
-       "cod": "+2.5",
-       "txt": "Más de 2,5 goles",
-       "p": 0.692
-      },
-      {
-       "tipo": "corners",
-       "cod": "+7.5",
-       "txt": "Más de 7,5 corners",
-       "p": 0.733
+       "tipo": "btts",
+       "cod": "BTTS",
+       "txt": "Ambos marcan",
+       "p": 0.55
       },
       {
        "tipo": "tarjetas",
-       "cod": "-4.5",
-       "txt": "Menos de 4,5 tarjetas",
-       "p": 0.593
+       "cod": "+3.5",
+       "txt": "Más de 3,5 tarjetas",
+       "p": 0.589
       }
      ]
     }
@@ -8551,7 +8068,7 @@
      "pj_pct": 61,
      "xgi_pct": 12,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     },
     {
      "n": "Palacios",
@@ -8563,7 +8080,7 @@
      "pj_pct": 57,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 563
+     "hace_h": 564
     }
    ],
    "ultima_hora": [
@@ -8578,29 +8095,29 @@
      "pj_pct": 61,
      "xgi_pct": 12,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     }
    ],
    "noticias": [
     {
      "titulo": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
      "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "titulo": "Ipswich end four-match losing streak with goalless draw against Brentford",
      "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     }
    ],
    "combinadas": {
@@ -9007,7 +8524,7 @@
      "pj_pct": 19,
      "xgi_pct": 1,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 394
+     "hace_h": 396
     },
     {
      "n": "Collins",
@@ -9019,7 +8536,7 @@
      "pj_pct": 16,
      "xgi_pct": 1,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 990
+     "hace_h": 992
     },
     {
      "n": "Hickey",
@@ -9031,7 +8548,7 @@
      "pj_pct": 23,
      "xgi_pct": 0,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 974
+     "hace_h": 976
     }
    ],
    "bajas_v": [
@@ -9045,7 +8562,7 @@
      "pj_pct": 32,
      "xgi_pct": 15,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 177
+     "hace_h": 179
     },
     {
      "n": "Chilwell",
@@ -9057,7 +8574,7 @@
      "pj_pct": 21,
      "xgi_pct": 1,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 177
+     "hace_h": 179
     }
    ],
    "ultima_hora": [],
@@ -9065,22 +8582,22 @@
     {
      "titulo": "Ipswich end four-match losing streak with goalless draw against Brentford",
      "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
      "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "titulo": "Disasi header earns Palace deserved draw against Arsenal",
      "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     }
    ],
    "combinadas": {
@@ -9517,7 +9034,7 @@
      "pj_pct": 59,
      "xgi_pct": 9,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 32
+     "hace_h": 33
     },
     {
      "n": "Gakpo",
@@ -9529,7 +9046,7 @@
      "pj_pct": 51,
      "xgi_pct": 8,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 32
+     "hace_h": 33
     },
     {
      "n": "Virgil",
@@ -9541,7 +9058,7 @@
      "pj_pct": 82,
      "xgi_pct": 2,
      "news": "Lesión (rodilla) - 25% de probabilidad de jugar",
-     "hace_h": 426
+     "hace_h": 428
     },
     {
      "n": "Gravenberch",
@@ -9553,7 +9070,7 @@
      "pj_pct": 22,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 1304
+     "hace_h": 1306
     }
    ],
    "bajas_v": [
@@ -9567,7 +9084,7 @@
      "pj_pct": 32,
      "xgi_pct": 10,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 873
+     "hace_h": 874
     }
    ],
    "ultima_hora": [
@@ -9582,7 +9099,7 @@
      "pj_pct": 59,
      "xgi_pct": 9,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 32
+     "hace_h": 33
     },
     {
      "equipo": "Liverpool",
@@ -9595,24 +9112,24 @@
      "pj_pct": 51,
      "xgi_pct": 8,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 32
+     "hace_h": 33
     }
    ],
    "noticias": [
     {
      "titulo": "Contentious Hull equaliser earns draw with Liverpool ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 28
+     "hace_h": 30
     },
     {
      "titulo": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 30
+     "hace_h": 31
     }
    ],
    "combinadas": {
@@ -9995,7 +9512,7 @@
      "pj_pct": 69,
      "xgi_pct": 10,
      "news": "Lesión (tobillo) - Vuelve aprox. el 16 ene",
-     "hace_h": 512
+     "hace_h": 514
     },
     {
      "n": "Bobb",
@@ -10007,7 +9524,7 @@
      "pj_pct": 53,
      "xgi_pct": 10,
      "news": "Lesión (ingle) - Vuelve aprox. el 16 ene",
-     "hace_h": 698
+     "hace_h": 700
     },
     {
      "n": "Sessegnon",
@@ -10019,7 +9536,7 @@
      "pj_pct": 26,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 515
+     "hace_h": 516
     }
    ],
    "ultima_hora": [],
@@ -10027,22 +9544,22 @@
     {
      "titulo": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Rashford scores stunner as Man Utd beat Forest",
      "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Hinshelwood stars as Brighton dominate struggling Fulham ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     }
    ],
    "combinadas": {
@@ -10481,7 +9998,7 @@
      "pj_pct": 67,
      "xgi_pct": 17,
      "news": "Lesión (rodilla) - 50% de probabilidad de jugar",
-     "hace_h": 680
+     "hace_h": 682
     },
     {
      "n": "Xhaka",
@@ -10493,7 +10010,7 @@
      "pj_pct": 53,
      "xgi_pct": 6,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 1187
+     "hace_h": 1188
     },
     {
      "n": "Brobbey",
@@ -10505,7 +10022,7 @@
      "pj_pct": 43,
      "xgi_pct": 12,
      "news": "Unspecified lesión - sin fecha de regreso",
-     "hace_h": 180
+     "hace_h": 181
     },
     {
      "n": "Meunier",
@@ -10517,7 +10034,7 @@
      "pj_pct": 47,
      "xgi_pct": 3,
      "news": "Muscular lesión - 25% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     },
     {
      "n": "Talbi",
@@ -10529,7 +10046,7 @@
      "pj_pct": 33,
      "xgi_pct": 3,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 16 ene",
-     "hace_h": 346
+     "hace_h": 348
     },
     {
      "n": "Rigg",
@@ -10541,7 +10058,7 @@
      "pj_pct": 34,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 259
+     "hace_h": 261
     }
    ],
    "bajas_v": [
@@ -10555,7 +10072,7 @@
      "pj_pct": 79,
      "xgi_pct": 21,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 316
+     "hace_h": 317
     },
     {
      "n": "Mendy",
@@ -10567,7 +10084,7 @@
      "pj_pct": 73,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - 75% de probabilidad de jugar",
-     "hace_h": 30
+     "hace_h": 32
     },
     {
      "n": "Giles",
@@ -10579,7 +10096,7 @@
      "pj_pct": 61,
      "xgi_pct": 3,
      "news": "Lesión (pantorrilla) - 50% de probabilidad de jugar",
-     "hace_h": 243
+     "hace_h": 245
     },
     {
      "n": "Iroegbunam",
@@ -10591,7 +10108,7 @@
      "pj_pct": 26,
      "xgi_pct": 3,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 850
+     "hace_h": 852
     },
     {
      "n": "Stroud",
@@ -10603,7 +10120,7 @@
      "pj_pct": 46,
      "xgi_pct": 2,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 585
+     "hace_h": 586
     }
    ],
    "ultima_hora": [
@@ -10618,7 +10135,7 @@
      "pj_pct": 47,
      "xgi_pct": 3,
      "news": "Muscular lesión - 25% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     },
     {
      "equipo": "Hull City",
@@ -10631,29 +10148,29 @@
      "pj_pct": 73,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - 75% de probabilidad de jugar",
-     "hace_h": 30
+     "hace_h": 32
     }
    ],
    "noticias": [
     {
      "titulo": "Sunderland win at Everton as pressure mounts on Moyes",
      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 30
+     "hace_h": 32
     },
     {
      "titulo": "Contentious Hull equaliser earns draw with Liverpool ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Is the injury time out law flawed?",
      "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 25
+     "hace_h": 27
     }
    ],
    "combinadas": {
@@ -11042,7 +10559,7 @@
      "pj_pct": 43,
      "xgi_pct": 7,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 37
+     "hace_h": 39
     },
     {
      "n": "Goretzka",
@@ -11054,7 +10571,7 @@
      "pj_pct": 20,
      "xgi_pct": 3,
      "news": "Unspecified lesión - Vuelve aprox. el 16 ene",
-     "hace_h": 344
+     "hace_h": 346
     }
    ],
    "ultima_hora": [
@@ -11069,24 +10586,24 @@
      "pj_pct": 43,
      "xgi_pct": 7,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 37
+     "hace_h": 39
     }
    ],
    "noticias": [
     {
      "titulo": "Early Maddison strike gives Spurs narrow win over Bournemouth",
      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Gruev howler condemns Leeds to defeat at Villa",
      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "'Absolute calamity' - where does Gruev rank in list of shocking own goals? ",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 33
+     "hace_h": 35
     }
    ],
    "combinadas": {
@@ -11536,7 +11053,7 @@
      "pj_pct": 40,
      "xgi_pct": 12,
      "news": "Lesión (rodilla) - 75% de probabilidad de jugar",
-     "hace_h": 10
+     "hace_h": 11
     },
     {
      "n": "Emegha",
@@ -11548,7 +11065,7 @@
      "pj_pct": 17,
      "xgi_pct": 8,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 367
+     "hace_h": 369
     },
     {
      "n": "Hato",
@@ -11560,7 +11077,7 @@
      "pj_pct": 27,
      "xgi_pct": 1,
      "news": "Lesión (espalda) - sin fecha de regreso",
-     "hace_h": 1419
+     "hace_h": 1421
     },
     {
      "n": "James",
@@ -11572,7 +11089,7 @@
      "pj_pct": 19,
      "xgi_pct": 1,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 1884
+     "hace_h": 1885
     }
    ],
    "bajas_v": [
@@ -11586,7 +11103,7 @@
      "pj_pct": 87,
      "xgi_pct": 5,
      "news": "Lesión (cabeza) - 75% de probabilidad de jugar",
-     "hace_h": 17
+     "hace_h": 18
     }
    ],
    "ultima_hora": [
@@ -11601,7 +11118,7 @@
      "pj_pct": 40,
      "xgi_pct": 12,
      "news": "Lesión (rodilla) - 75% de probabilidad de jugar",
-     "hace_h": 10
+     "hace_h": 11
     },
     {
      "equipo": "Newcastle",
@@ -11614,39 +11131,39 @@
      "pj_pct": 87,
      "xgi_pct": 5,
      "news": "Lesión (cabeza) - 75% de probabilidad de jugar",
-     "hace_h": 17
+     "hace_h": 18
     }
    ],
    "noticias": [
     {
      "titulo": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
      "url": "https://www.bbc.co.uk/sport/football/videos/cmqxxr95g9ggo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 9
+     "hace_h": 10
     },
     {
      "titulo": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 26
+     "hace_h": 27
     },
     {
      "titulo": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 29
     }
    ],
    "combinadas": {
@@ -12081,7 +11598,7 @@
      "pj_pct": 23,
      "xgi_pct": 4,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 872
+     "hace_h": 873
     }
    ],
    "ultima_hora": [],
@@ -12089,22 +11606,22 @@
     {
      "titulo": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 26
+     "hace_h": 27
     },
     {
      "titulo": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 29
     },
     {
      "titulo": "Early Maddison strike gives Spurs narrow win over Bournemouth",
      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     }
    ],
    "combinadas": {
@@ -12529,7 +12046,7 @@
      "pj_pct": 19,
      "xgi_pct": 1,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 394
+     "hace_h": 396
     },
     {
      "n": "Collins",
@@ -12541,7 +12058,7 @@
      "pj_pct": 16,
      "xgi_pct": 1,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 990
+     "hace_h": 992
     },
     {
      "n": "Hickey",
@@ -12553,7 +12070,7 @@
      "pj_pct": 23,
      "xgi_pct": 0,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 974
+     "hace_h": 976
     }
    ],
    "ultima_hora": [],
@@ -12561,22 +12078,22 @@
     {
      "titulo": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
      "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "titulo": "Ipswich end four-match losing streak with goalless draw against Brentford",
      "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     }
    ],
    "combinadas": {
@@ -13002,7 +12519,7 @@
      "pj_pct": 55,
      "xgi_pct": 0,
      "news": "Lesión (cadera) - sin fecha de regreso",
-     "hace_h": 683
+     "hace_h": 684
     },
     {
      "n": "Yalcouyé",
@@ -13014,7 +12531,7 @@
      "pj_pct": 21,
      "xgi_pct": 4,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 827
+     "hace_h": 828
     }
    ],
    "bajas_v": [],
@@ -13023,12 +12540,12 @@
     {
      "titulo": "Hinshelwood stars as Brighton dominate struggling Fulham ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Early Maddison strike gives Spurs narrow win over Bournemouth",
      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     }
    ],
    "combinadas": {
@@ -13460,7 +12977,7 @@
      "pj_pct": 43,
      "xgi_pct": 7,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 37
+     "hace_h": 39
     },
     {
      "n": "Goretzka",
@@ -13472,7 +12989,7 @@
      "pj_pct": 20,
      "xgi_pct": 3,
      "news": "Unspecified lesión - Vuelve aprox. el 16 ene",
-     "hace_h": 344
+     "hace_h": 346
     }
    ],
    "ultima_hora": [
@@ -13487,29 +13004,29 @@
      "pj_pct": 43,
      "xgi_pct": 7,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 37
+     "hace_h": 39
     }
    ],
    "noticias": [
     {
      "titulo": "Sunderland win at Everton as pressure mounts on Moyes",
      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 30
+     "hace_h": 32
     },
     {
      "titulo": "Gruev howler condemns Leeds to defeat at Villa",
      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "'Absolute calamity' - where does Gruev rank in list of shocking own goals? ",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 33
+     "hace_h": 35
     }
    ],
    "combinadas": {
@@ -13935,7 +13452,7 @@
      "pj_pct": 79,
      "xgi_pct": 21,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 316
+     "hace_h": 317
     },
     {
      "n": "Mendy",
@@ -13947,7 +13464,7 @@
      "pj_pct": 73,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - 75% de probabilidad de jugar",
-     "hace_h": 30
+     "hace_h": 32
     },
     {
      "n": "Giles",
@@ -13959,7 +13476,7 @@
      "pj_pct": 61,
      "xgi_pct": 3,
      "news": "Lesión (pantorrilla) - 50% de probabilidad de jugar",
-     "hace_h": 243
+     "hace_h": 245
     },
     {
      "n": "Iroegbunam",
@@ -13971,7 +13488,7 @@
      "pj_pct": 26,
      "xgi_pct": 3,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 850
+     "hace_h": 852
     },
     {
      "n": "Stroud",
@@ -13983,7 +13500,7 @@
      "pj_pct": 46,
      "xgi_pct": 2,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 585
+     "hace_h": 586
     }
    ],
    "ultima_hora": [
@@ -13998,34 +13515,34 @@
      "pj_pct": 73,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - 75% de probabilidad de jugar",
-     "hace_h": 30
+     "hace_h": 32
     }
    ],
    "noticias": [
     {
      "titulo": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Rashford scores stunner as Man Utd beat Forest",
      "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Contentious Hull equaliser earns draw with Liverpool ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Is the injury time out law flawed?",
      "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 25
+     "hace_h": 27
     }
    ],
    "combinadas": {
@@ -14418,7 +13935,7 @@
      "pj_pct": 67,
      "xgi_pct": 17,
      "news": "Lesión (rodilla) - 50% de probabilidad de jugar",
-     "hace_h": 680
+     "hace_h": 682
     },
     {
      "n": "Xhaka",
@@ -14430,7 +13947,7 @@
      "pj_pct": 53,
      "xgi_pct": 6,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 1187
+     "hace_h": 1188
     },
     {
      "n": "Brobbey",
@@ -14442,7 +13959,7 @@
      "pj_pct": 43,
      "xgi_pct": 12,
      "news": "Unspecified lesión - sin fecha de regreso",
-     "hace_h": 180
+     "hace_h": 181
     },
     {
      "n": "Meunier",
@@ -14454,7 +13971,7 @@
      "pj_pct": 47,
      "xgi_pct": 3,
      "news": "Muscular lesión - 25% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     },
     {
      "n": "Talbi",
@@ -14466,7 +13983,7 @@
      "pj_pct": 33,
      "xgi_pct": 3,
      "news": "Lesión (isquiotibial) - Vuelve aprox. el 16 ene",
-     "hace_h": 346
+     "hace_h": 348
     },
     {
      "n": "Rigg",
@@ -14478,7 +13995,7 @@
      "pj_pct": 34,
      "xgi_pct": 2,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 259
+     "hace_h": 261
     }
    ],
    "bajas_v": [
@@ -14492,7 +14009,7 @@
      "pj_pct": 59,
      "xgi_pct": 9,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 32
+     "hace_h": 33
     },
     {
      "n": "Gakpo",
@@ -14504,7 +14021,7 @@
      "pj_pct": 51,
      "xgi_pct": 8,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 32
+     "hace_h": 33
     },
     {
      "n": "Virgil",
@@ -14516,7 +14033,7 @@
      "pj_pct": 82,
      "xgi_pct": 2,
      "news": "Lesión (rodilla) - 25% de probabilidad de jugar",
-     "hace_h": 426
+     "hace_h": 428
     },
     {
      "n": "Gravenberch",
@@ -14528,7 +14045,7 @@
      "pj_pct": 22,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 1304
+     "hace_h": 1306
     }
    ],
    "ultima_hora": [
@@ -14543,7 +14060,7 @@
      "pj_pct": 47,
      "xgi_pct": 3,
      "news": "Muscular lesión - 25% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     },
     {
      "equipo": "Liverpool",
@@ -14556,7 +14073,7 @@
      "pj_pct": 59,
      "xgi_pct": 9,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 32
+     "hace_h": 33
     },
     {
      "equipo": "Liverpool",
@@ -14569,34 +14086,34 @@
      "pj_pct": 51,
      "xgi_pct": 8,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 32
+     "hace_h": 33
     }
    ],
    "noticias": [
     {
      "titulo": "Sunderland win at Everton as pressure mounts on Moyes",
      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 30
+     "hace_h": 32
     },
     {
      "titulo": "Contentious Hull equaliser earns draw with Liverpool ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 28
+     "hace_h": 30
     },
     {
      "titulo": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 30
+     "hace_h": 31
     }
    ],
    "combinadas": {
@@ -15012,7 +14529,7 @@
      "pj_pct": 32,
      "xgi_pct": 15,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 177
+     "hace_h": 179
     },
     {
      "n": "Chilwell",
@@ -15024,7 +14541,7 @@
      "pj_pct": 21,
      "xgi_pct": 1,
      "news": "Lesión (pantorrilla) - sin fecha de regreso",
-     "hace_h": 177
+     "hace_h": 179
     }
    ],
    "bajas_v": [
@@ -15038,7 +14555,7 @@
      "pj_pct": 40,
      "xgi_pct": 12,
      "news": "Lesión (rodilla) - 75% de probabilidad de jugar",
-     "hace_h": 10
+     "hace_h": 11
     },
     {
      "n": "Emegha",
@@ -15050,7 +14567,7 @@
      "pj_pct": 17,
      "xgi_pct": 8,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 367
+     "hace_h": 369
     },
     {
      "n": "Hato",
@@ -15062,7 +14579,7 @@
      "pj_pct": 27,
      "xgi_pct": 1,
      "news": "Lesión (espalda) - sin fecha de regreso",
-     "hace_h": 1419
+     "hace_h": 1421
     },
     {
      "n": "James",
@@ -15074,7 +14591,7 @@
      "pj_pct": 19,
      "xgi_pct": 1,
      "news": "Lesión (rodilla) - sin fecha de regreso",
-     "hace_h": 1884
+     "hace_h": 1885
     }
    ],
    "ultima_hora": [
@@ -15089,39 +14606,39 @@
      "pj_pct": 40,
      "xgi_pct": 12,
      "news": "Lesión (rodilla) - 75% de probabilidad de jugar",
-     "hace_h": 10
+     "hace_h": 11
     }
    ],
    "noticias": [
     {
      "titulo": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 2
+     "hace_h": 4
     },
     {
      "titulo": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
      "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 6
     },
     {
      "titulo": "Disasi header earns Palace deserved draw against Arsenal",
      "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 4
+     "hace_h": 5
     },
     {
      "titulo": "Xabi Alonso post-match interview - Coventry 1-3 Chelsea",
      "url": "https://www.bbc.co.uk/sport/football/videos/cmqxxr95g9ggo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 9
+     "hace_h": 10
     }
    ],
    "combinadas": {
@@ -15570,7 +15087,7 @@
      "pj_pct": 69,
      "xgi_pct": 10,
      "news": "Lesión (tobillo) - Vuelve aprox. el 16 ene",
-     "hace_h": 512
+     "hace_h": 514
     },
     {
      "n": "Bobb",
@@ -15582,7 +15099,7 @@
      "pj_pct": 53,
      "xgi_pct": 10,
      "news": "Lesión (ingle) - Vuelve aprox. el 16 ene",
-     "hace_h": 698
+     "hace_h": 700
     },
     {
      "n": "Sessegnon",
@@ -15594,7 +15111,7 @@
      "pj_pct": 26,
      "xgi_pct": 3,
      "news": "Lesión (muslo) - sin fecha de regreso",
-     "hace_h": 515
+     "hace_h": 516
     }
    ],
    "bajas_v": [
@@ -15608,7 +15125,7 @@
      "pj_pct": 23,
      "xgi_pct": 4,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 872
+     "hace_h": 873
     }
    ],
    "ultima_hora": [],
@@ -15616,12 +15133,12 @@
     {
      "titulo": "Hinshelwood stars as Brighton dominate struggling Fulham ",
      "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Early Maddison strike gives Spurs narrow win over Bournemouth",
      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     }
    ],
    "combinadas": {
@@ -16066,7 +15583,7 @@
      "pj_pct": 61,
      "xgi_pct": 12,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     },
     {
      "n": "Palacios",
@@ -16078,7 +15595,7 @@
      "pj_pct": 57,
      "xgi_pct": 2,
      "news": "Lesión (isquiotibial) - sin fecha de regreso",
-     "hace_h": 563
+     "hace_h": 564
     }
    ],
    "bajas_v": [
@@ -16092,7 +15609,7 @@
      "pj_pct": 32,
      "xgi_pct": 10,
      "news": "Lesión (tobillo) - sin fecha de regreso",
-     "hace_h": 873
+     "hace_h": 874
     }
    ],
    "ultima_hora": [
@@ -16107,14 +15624,14 @@
      "pj_pct": 61,
      "xgi_pct": 12,
      "news": "Unspecified lesión - 75% de probabilidad de jugar",
-     "hace_h": 29
+     "hace_h": 30
     }
    ],
    "noticias": [
     {
      "titulo": "Ipswich end four-match losing streak with goalless draw against Brentford",
      "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     }
    ],
    "combinadas": {
@@ -16517,7 +16034,7 @@
      "pj_pct": 52,
      "xgi_pct": 6,
      "news": "Golpe - 50% de probabilidad de jugar",
-     "hace_h": 107
+     "hace_h": 108
     },
     {
      "n": "Gudmundsson",
@@ -16529,7 +16046,7 @@
      "pj_pct": 68,
      "xgi_pct": 2,
      "news": "Lesión (ingle) - 50% de probabilidad de jugar",
-     "hace_h": 107
+     "hace_h": 108
     },
     {
      "n": "Aaronson",
@@ -16541,7 +16058,7 @@
      "pj_pct": 25,
      "xgi_pct": 1,
      "news": "Lesión (pie) - sin fecha de regreso",
-     "hace_h": 396
+     "hace_h": 397
     }
    ],
    "bajas_v": [],
@@ -16550,27 +16067,27 @@
     {
      "titulo": "Gruev howler condemns Leeds to defeat at Villa",
      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "'Absolute calamity' - where does Gruev rank in list of shocking own goals? ",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 33
+     "hace_h": 35
     },
     {
      "titulo": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-     "hace_h": 26
+     "hace_h": 27
     },
     {
      "titulo": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 28
     },
     {
      "titulo": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-     "hace_h": 27
+     "hace_h": 29
     }
    ],
    "combinadas": {

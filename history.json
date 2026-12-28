@@ -3704,38 +3704,8 @@
   "a": 16,
   "comb": {
    "arriesgada": {
-    "cuota": 3.98,
-    "p": 0.251,
-    "patas": [
-     {
-      "cod": "1",
-      "p": 0.752,
-      "tipo": "res",
-      "txt": "Gana Brighton"
-     },
-     {
-      "cod": "+2.5",
-      "p": 0.692,
-      "tipo": "goles",
-      "txt": "Más de 2,5 goles"
-     },
-     {
-      "cod": "+7.5",
-      "p": 0.733,
-      "tipo": "corners",
-      "txt": "Más de 7,5 corners"
-     },
-     {
-      "cod": "-4.5",
-      "p": 0.593,
-      "tipo": "tarjetas",
-      "txt": "Menos de 4,5 tarjetas"
-     }
-    ]
-   },
-   "media": {
-    "cuota": 2.17,
-    "p": 0.462,
+    "cuota": 3.96,
+    "p": 0.252,
     "patas": [
      {
       "cod": "12",
@@ -3750,10 +3720,34 @@
       "txt": "Más de 2,5 goles"
      },
      {
-      "cod": "-11.5",
-      "p": 0.721,
-      "tipo": "corners",
-      "txt": "Menos de 11,5 corners"
+      "cod": "BTTS",
+      "p": 0.55,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
+     },
+     {
+      "cod": "+3.5",
+      "p": 0.589,
+      "tipo": "tarjetas",
+      "txt": "Más de 3,5 tarjetas"
+     }
+    ]
+   },
+   "media": {
+    "cuota": 2.08,
+    "p": 0.48,
+    "patas": [
+     {
+      "cod": "+2.5",
+      "p": 0.692,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     },
+     {
+      "cod": "BTTS",
+      "p": 0.55,
+      "tipo": "btts",
+      "txt": "Ambos marcan"
      }
     ]
    },
