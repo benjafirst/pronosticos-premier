@@ -3885,8 +3885,8 @@
   "a": 17,
   "comb": {
    "arriesgada": {
-    "cuota": 4.0,
-    "p": 0.25,
+    "cuota": 3.82,
+    "p": 0.262,
     "patas": [
      {
       "cod": "12",
@@ -3896,37 +3896,43 @@
      },
      {
       "cod": "+2.5",
-      "p": 0.594,
+      "p": 0.593,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.615,
+      "p": 0.614,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
      {
-      "cod": "-10.5",
-      "p": 0.595,
+      "cod": "-11.5",
+      "p": 0.7,
       "tipo": "corners",
-      "txt": "Menos de 10,5 corners"
+      "txt": "Menos de 11,5 corners"
+     },
+     {
+      "cod": "+3.5",
+      "p": 0.891,
+      "tipo": "tarjetas",
+      "txt": "Más de 3,5 tarjetas"
      }
     ]
    },
    "media": {
-    "cuota": 1.99,
-    "p": 0.502,
+    "cuota": 2.0,
+    "p": 0.501,
     "patas": [
      {
       "cod": "+2.5",
-      "p": 0.594,
+      "p": 0.593,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.615,
+      "p": 0.614,
       "tipo": "btts",
       "txt": "Ambos marcan"
      }
@@ -4151,13 +4157,13 @@
     "patas": [
      {
       "cod": "12",
-      "p": 0.719,
+      "p": 0.718,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+1.5",
-      "p": 0.686,
+      "p": 0.689,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
@@ -4176,18 +4182,18 @@
     ]
    },
    "media": {
-    "cuota": 2.16,
-    "p": 0.463,
+    "cuota": 2.19,
+    "p": 0.457,
     "patas": [
      {
       "cod": "1X",
-      "p": 0.767,
+      "p": 0.759,
       "tipo": "res",
       "txt": "Manchester City gana o empata"
      },
      {
       "cod": "-2.5",
-      "p": 0.583,
+      "p": 0.581,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      }
@@ -4201,9 +4207,9 @@
    1,
    1
   ],
-  "pA": 0.211,
+  "pA": 0.212,
   "pD": 0.238,
-  "pH": 0.552,
+  "pH": 0.55,
   "v": "Tottenham"
  },
  "189": {
@@ -4389,8 +4395,8 @@
   "a": 4,
   "comb": {
    "arriesgada": {
-    "cuota": 3.91,
-    "p": 0.256,
+    "cuota": 3.92,
+    "p": 0.255,
     "patas": [
      {
       "cod": "12",
@@ -4400,7 +4406,7 @@
      },
      {
       "cod": "+1.5",
-      "p": 0.772,
+      "p": 0.771,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
@@ -4430,7 +4436,7 @@
      },
      {
       "cod": "+1.5",
-      "p": 0.772,
+      "p": 0.771,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
@@ -4452,55 +4458,73 @@
   ],
   "pA": 0.217,
   "pD": 0.247,
-  "pH": 0.537,
+  "pH": 0.536,
   "v": "Brentford"
  },
  "192": {
   "a": 3,
   "comb": {
    "arriesgada": {
-    "cuota": 3.99,
-    "p": 0.251,
+    "cuota": 3.97,
+    "p": 0.252,
     "patas": [
      {
       "cod": "12",
-      "p": 0.763,
+      "p": 0.773,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
-      "cod": "+1.5",
-      "p": 0.784,
+      "cod": "+2.5",
+      "p": 0.556,
       "tipo": "goles",
-      "txt": "Más de 1,5 goles"
+      "txt": "Más de 2,5 goles"
      },
      {
-      "cod": "-10.5",
-      "p": 0.698,
+      "cod": "+7.5",
+      "p": 0.66,
       "tipo": "corners",
-      "txt": "Menos de 10,5 corners"
+      "txt": "Más de 7,5 corners"
      },
      {
-      "cod": "+3.5",
-      "p": 0.589,
+      "cod": "+2.5",
+      "p": 0.769,
       "tipo": "tarjetas",
-      "txt": "Más de 3,5 tarjetas"
+      "txt": "Más de 2,5 tarjetas"
      }
     ]
    },
    "media": {
-    "cuota": 2.15,
-    "p": 0.465,
+    "cuota": 2.01,
+    "p": 0.496,
     "patas": [
      {
-      "cod": "1",
-      "p": 0.566,
+      "cod": "12",
+      "p": 0.773,
       "tipo": "res",
-      "txt": "Gana Brighton"
+      "txt": "No hay empate"
+     },
+     {
+      "cod": "+2.5",
+      "p": 0.556,
+      "tipo": "goles",
+      "txt": "Más de 2,5 goles"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.51,
+    "p": 0.662,
+    "patas": [
+     {
+      "cod": "1X",
+      "p": 0.822,
+      "tipo": "res",
+      "txt": "Brighton gana o empata"
      },
      {
       "cod": "+1.5",
-      "p": 0.784,
+      "p": 0.792,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      }
@@ -4514,17 +4538,17 @@
    1,
    1
   ],
-  "pA": 0.197,
-  "pD": 0.237,
-  "pH": 0.566,
+  "pA": 0.178,
+  "pD": 0.227,
+  "pH": 0.595,
   "v": "Bournemouth"
  },
  "193": {
   "a": 6,
   "comb": {
    "arriesgada": {
-    "cuota": 3.64,
-    "p": 0.275,
+    "cuota": 3.65,
+    "p": 0.274,
     "patas": [
      {
       "cod": "12",
@@ -4534,7 +4558,7 @@
      },
      {
       "cod": "+2.5",
-      "p": 0.677,
+      "p": 0.676,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
@@ -4560,7 +4584,7 @@
    },
    "media": {
     "cuota": 2.08,
-    "p": 0.481,
+    "p": 0.48,
     "patas": [
      {
       "cod": "12",
@@ -4570,7 +4594,7 @@
      },
      {
       "cod": "+2.5",
-      "p": 0.677,
+      "p": 0.676,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
@@ -4617,24 +4641,24 @@
   "a": 2,
   "comb": {
    "arriesgada": {
-    "cuota": 3.99,
-    "p": 0.25,
+    "cuota": 3.96,
+    "p": 0.252,
     "patas": [
      {
       "cod": "X2",
-      "p": 0.738,
+      "p": 0.74,
       "tipo": "res",
       "txt": "Aston Villa gana o empata"
      },
      {
       "cod": "+1.5",
-      "p": 0.78,
+      "p": 0.784,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.564,
+      "p": 0.567,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
@@ -4653,18 +4677,18 @@
     ]
    },
    "media": {
-    "cuota": 2.11,
-    "p": 0.473,
+    "cuota": 2.1,
+    "p": 0.476,
     "patas": [
      {
       "cod": "+1.5",
-      "p": 0.78,
+      "p": 0.784,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.564,
+      "p": 0.567,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
@@ -4677,12 +4701,12 @@
     ]
    },
    "segura": {
-    "cuota": 1.53,
-    "p": 0.654,
+    "cuota": 1.52,
+    "p": 0.657,
     "patas": [
      {
       "cod": "+1.5",
-      "p": 0.78,
+      "p": 0.784,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
@@ -4702,33 +4726,33 @@
    1,
    1
   ],
-  "pA": 0.478,
-  "pD": 0.255,
-  "pH": 0.267,
+  "pA": 0.482,
+  "pD": 0.253,
+  "pH": 0.265,
   "v": "Aston Villa"
  },
  "195": {
   "a": 19,
   "comb": {
    "arriesgada": {
-    "cuota": 3.74,
-    "p": 0.267,
+    "cuota": 3.76,
+    "p": 0.266,
     "patas": [
      {
       "cod": "12",
-      "p": 0.694,
+      "p": 0.698,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "-2.5",
-      "p": 0.672,
+      "p": 0.666,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.615,
+      "p": 0.612,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
@@ -4746,31 +4770,31 @@
     "patas": [
      {
       "cod": "12",
-      "p": 0.694,
+      "p": 0.698,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "-3.5",
-      "p": 0.854,
+      "p": 0.85,
       "tipo": "goles",
       "txt": "Menos de 3,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.615,
+      "p": 0.612,
       "tipo": "btts",
       "txt": "No marcan los dos"
      }
     ]
    },
    "segura": {
-    "cuota": 1.5,
-    "p": 0.665,
+    "cuota": 1.51,
+    "p": 0.661,
     "patas": [
      {
       "cod": "-3.5",
-      "p": 0.854,
+      "p": 0.85,
       "tipo": "goles",
       "txt": "Menos de 3,5 goles"
      },
@@ -4790,33 +4814,33 @@
    0,
    1
   ],
-  "pA": 0.473,
-  "pD": 0.305,
-  "pH": 0.222,
+  "pA": 0.49,
+  "pD": 0.302,
+  "pH": 0.208,
   "v": "Tottenham"
  },
  "196": {
   "a": 7,
   "comb": {
    "arriesgada": {
-    "cuota": 3.87,
+    "cuota": 3.88,
     "p": 0.258,
     "patas": [
      {
       "cod": "X2",
-      "p": 0.598,
+      "p": 0.599,
       "tipo": "res",
       "txt": "Coventry City gana o empata"
      },
      {
       "cod": "+1.5",
-      "p": 0.761,
+      "p": 0.76,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.557,
+      "p": 0.556,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
@@ -4840,13 +4864,13 @@
     "patas": [
      {
       "cod": "+1.5",
-      "p": 0.761,
+      "p": 0.76,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.557,
+      "p": 0.556,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
@@ -4860,11 +4884,11 @@
    },
    "segura": {
     "cuota": 1.49,
-    "p": 0.67,
+    "p": 0.669,
     "patas": [
      {
       "cod": "+1.5",
-      "p": 0.761,
+      "p": 0.76,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
@@ -4894,7 +4918,7 @@
   "comb": {
    "arriesgada": {
     "cuota": 3.88,
-    "p": 0.257,
+    "p": 0.258,
     "patas": [
      {
       "cod": "X2",
@@ -4904,7 +4928,7 @@
      },
      {
       "cod": "-3.5",
-      "p": 0.757,
+      "p": 0.758,
       "tipo": "goles",
       "txt": "Menos de 3,5 goles"
      },
@@ -4924,7 +4948,7 @@
    },
    "media": {
     "cuota": 2.2,
-    "p": 0.455,
+    "p": 0.454,
     "patas": [
      {
       "cod": "12",
@@ -4981,24 +5005,24 @@
   "a": 17,
   "comb": {
    "arriesgada": {
-    "cuota": 3.98,
+    "cuota": 3.99,
     "p": 0.251,
     "patas": [
      {
       "cod": "12",
-      "p": 0.756,
+      "p": 0.755,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+2.5",
-      "p": 0.621,
+      "p": 0.62,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.643,
+      "p": 0.642,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
@@ -5017,18 +5041,18 @@
     ]
    },
    "media": {
-    "cuota": 2.12,
-    "p": 0.471,
+    "cuota": 2.13,
+    "p": 0.47,
     "patas": [
      {
       "cod": "+2.5",
-      "p": 0.621,
+      "p": 0.62,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
       "cod": "BTTS",
-      "p": 0.643,
+      "p": 0.642,
       "tipo": "btts",
       "txt": "Ambos marcan"
      },
@@ -5075,8 +5099,8 @@
   "a": 11,
   "comb": {
    "arriesgada": {
-    "cuota": 3.9,
-    "p": 0.256,
+    "cuota": 3.89,
+    "p": 0.257,
     "patas": [
      {
       "cod": "12",
@@ -5086,13 +5110,13 @@
      },
      {
       "cod": "-2.5",
-      "p": 0.663,
+      "p": 0.664,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.601,
+      "p": 0.602,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
@@ -5106,17 +5130,17 @@
    },
    "media": {
     "cuota": 1.89,
-    "p": 0.528,
+    "p": 0.529,
     "patas": [
      {
       "cod": "-2.5",
-      "p": 0.663,
+      "p": 0.664,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.601,
+      "p": 0.602,
       "tipo": "btts",
       "txt": "No marcan los dos"
      }
@@ -5132,15 +5156,15 @@
   ],
   "pA": 0.232,
   "pD": 0.305,
-  "pH": 0.463,
+  "pH": 0.462,
   "v": "Hull City"
  },
  "200": {
   "a": 14,
   "comb": {
    "arriesgada": {
-    "cuota": 3.96,
-    "p": 0.253,
+    "cuota": 3.97,
+    "p": 0.252,
     "patas": [
      {
       "cod": "2",
@@ -5150,7 +5174,7 @@
      },
      {
       "cod": "+1.5",
-      "p": 0.706,
+      "p": 0.705,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
@@ -5167,32 +5191,26 @@
     "p": 0.45,
     "patas": [
      {
-      "cod": "X2",
-      "p": 0.819,
-      "tipo": "res",
-      "txt": "Liverpool gana o empata"
+      "cod": "-3.5",
+      "p": 0.771,
+      "tipo": "goles",
+      "txt": "Menos de 3,5 goles"
      },
      {
-      "cod": "-11.5",
-      "p": 0.741,
-      "tipo": "corners",
-      "txt": "Menos de 11,5 corners"
-     },
-     {
-      "cod": "+3.5",
-      "p": 0.742,
+      "cod": "-5.5",
+      "p": 0.584,
       "tipo": "tarjetas",
-      "txt": "Más de 3,5 tarjetas"
+      "txt": "Menos de 5,5 tarjetas"
      }
     ]
    },
    "segura": {
-    "cuota": 1.49,
-    "p": 0.673,
+    "cuota": 1.48,
+    "p": 0.674,
     "patas": [
      {
       "cod": "-3.5",
-      "p": 0.77,
+      "p": 0.771,
       "tipo": "goles",
       "txt": "Menos de 3,5 goles"
      },
@@ -5212,7 +5230,7 @@
    0,
    1
   ],
-  "pA": 0.548,
+  "pA": 0.547,
   "pD": 0.26,
   "pH": 0.193,
   "v": "Liverpool"
