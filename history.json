@@ -3530,74 +3530,74 @@
   "a": 12,
   "comb": {
    "arriesgada": {
-    "cuota": 3.98,
-    "p": 0.252,
-    "patas": [
-     {
-      "cod": "1",
-      "p": 0.753,
-      "tipo": "res",
-      "txt": "Gana Arsenal"
-     },
-     {
-      "cod": "+2.5",
-      "p": 0.604,
-      "tipo": "goles",
-      "txt": "Más de 2,5 goles"
-     },
-     {
-      "cod": "-9.5",
-      "p": 0.6,
-      "tipo": "corners",
-      "txt": "Menos de 9,5 corners"
-     },
-     {
-      "cod": "+2.5",
-      "p": 0.806,
-      "tipo": "tarjetas",
-      "txt": "Más de 2,5 tarjetas"
-     }
-    ]
-   },
-   "media": {
-    "cuota": 2.21,
-    "p": 0.452,
+    "cuota": 4.0,
+    "p": 0.25,
     "patas": [
      {
       "cod": "12",
-      "p": 0.836,
+      "p": 0.83,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "+2.5",
-      "p": 0.604,
+      "p": 0.591,
       "tipo": "goles",
       "txt": "Más de 2,5 goles"
      },
      {
-      "cod": "-11.5",
-      "p": 0.799,
+      "cod": "+7.5",
+      "p": 0.649,
       "tipo": "corners",
-      "txt": "Menos de 11,5 corners"
+      "txt": "Más de 7,5 corners"
+     },
+     {
+      "cod": "-5.5",
+      "p": 0.697,
+      "tipo": "tarjetas",
+      "txt": "Menos de 5,5 tarjetas"
      }
     ]
    },
-   "segura": {
-    "cuota": 1.54,
-    "p": 0.65,
+   "media": {
+    "cuota": 2.22,
+    "p": 0.451,
     "patas": [
      {
-      "cod": "1X",
-      "p": 0.917,
+      "cod": "1",
+      "p": 0.742,
       "tipo": "res",
-      "txt": "Arsenal gana o empata"
+      "txt": "Gana Arsenal"
+     },
+     {
+      "cod": "+1.5",
+      "p": 0.814,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
      },
      {
       "cod": "-10.5",
       "p": 0.709,
       "tipo": "corners",
       "txt": "Menos de 10,5 corners"
+     }
+    ]
+   },
+   "segura": {
+    "cuota": 1.54,
+    "p": 0.651,
+    "patas": [
+     {
+      "cod": "+1.5",
+      "p": 0.814,
+      "tipo": "goles",
+      "txt": "Más de 1,5 goles"
+     },
+     {
+      "cod": "-11.5",
+      "p": 0.799,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
      }
     ]
    }
@@ -3609,9 +3609,9 @@
    2,
    0
   ],
-  "pA": 0.07,
-  "pD": 0.132,
-  "pH": 0.798,
+  "pA": 0.072,
+  "pD": 0.133,
+  "pH": 0.795,
   "v": "Ipswich Town"
  },
  "182": {
@@ -4273,24 +4273,24 @@
   "a": 11,
   "comb": {
    "arriesgada": {
-    "cuota": 3.88,
-    "p": 0.258,
+    "cuota": 3.87,
+    "p": 0.259,
     "patas": [
      {
       "cod": "12",
-      "p": 0.675,
+      "p": 0.674,
       "tipo": "res",
       "txt": "No hay empate"
      },
      {
       "cod": "-2.5",
-      "p": 0.686,
+      "p": 0.688,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.603,
+      "p": 0.604,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
@@ -4303,18 +4303,18 @@
     ]
    },
    "media": {
-    "cuota": 2.19,
-    "p": 0.456,
+    "cuota": 2.18,
+    "p": 0.458,
     "patas": [
      {
       "cod": "-2.5",
-      "p": 0.686,
+      "p": 0.688,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      },
      {
       "cod": "NOBTTS",
-      "p": 0.603,
+      "p": 0.604,
       "tipo": "btts",
       "txt": "No marcan los dos"
      },
@@ -4354,25 +4354,25 @@
   ],
   "pA": 0.258,
   "pD": 0.293,
-  "pH": 0.449,
+  "pH": 0.448,
   "v": "Hull City"
  },
  "191": {
   "a": 4,
   "comb": {
    "arriesgada": {
-    "cuota": 3.96,
-    "p": 0.252,
+    "cuota": 4.0,
+    "p": 0.25,
     "patas": [
      {
       "cod": "1X",
-      "p": 0.769,
+      "p": 0.766,
       "tipo": "res",
       "txt": "Arsenal gana o empata"
      },
      {
       "cod": "+1.5",
-      "p": 0.752,
+      "p": 0.748,
       "tipo": "goles",
       "txt": "Más de 1,5 goles"
      },
@@ -4395,22 +4395,22 @@
     "p": 0.451,
     "patas": [
      {
-      "cod": "1X",
-      "p": 0.769,
+      "cod": "12",
+      "p": 0.741,
       "tipo": "res",
-      "txt": "Arsenal gana o empata"
+      "txt": "No hay empate"
      },
      {
-      "cod": "+1.5",
-      "p": 0.752,
-      "tipo": "goles",
-      "txt": "Más de 1,5 goles"
+      "cod": "-11.5",
+      "p": 0.817,
+      "tipo": "corners",
+      "txt": "Menos de 11,5 corners"
      },
      {
-      "cod": "+2.5",
-      "p": 0.769,
+      "cod": "-5.5",
+      "p": 0.745,
       "tipo": "tarjetas",
-      "txt": "Más de 2,5 tarjetas"
+      "txt": "Menos de 5,5 tarjetas"
      }
     ]
    }
@@ -4422,9 +4422,9 @@
    1,
    1
   ],
-  "pA": 0.231,
-  "pD": 0.257,
-  "pH": 0.512,
+  "pA": 0.235,
+  "pD": 0.26,
+  "pH": 0.505,
   "v": "Brentford"
  },
  "192": {
@@ -5099,20 +5099,20 @@
   "a": 14,
   "comb": {
    "arriesgada": {
-    "cuota": 4.0,
-    "p": 0.25,
+    "cuota": 3.97,
+    "p": 0.252,
     "patas": [
      {
       "cod": "X2",
-      "p": 0.806,
+      "p": 0.809,
       "tipo": "res",
       "txt": "Liverpool gana o empata"
      },
      {
-      "cod": "-2.5",
-      "p": 0.553,
+      "cod": "+1.5",
+      "p": 0.709,
       "tipo": "goles",
-      "txt": "Menos de 2,5 goles"
+      "txt": "Más de 1,5 goles"
      },
      {
       "cod": "-11.5",
@@ -5121,38 +5121,38 @@
       "txt": "Menos de 11,5 corners"
      },
      {
-      "cod": "+3.5",
-      "p": 0.742,
+      "cod": "+4.5",
+      "p": 0.58,
       "tipo": "tarjetas",
-      "txt": "Más de 3,5 tarjetas"
+      "txt": "Más de 4,5 tarjetas"
      }
     ]
    },
    "media": {
-    "cuota": 2.2,
-    "p": 0.455,
+    "cuota": 2.18,
+    "p": 0.458,
     "patas": [
      {
       "cod": "X2",
-      "p": 0.806,
+      "p": 0.809,
       "tipo": "res",
       "txt": "Liverpool gana o empata"
      },
      {
       "cod": "-2.5",
-      "p": 0.553,
+      "p": 0.555,
       "tipo": "goles",
       "txt": "Menos de 2,5 goles"
      }
     ]
    },
    "segura": {
-    "cuota": 1.5,
-    "p": 0.669,
+    "cuota": 1.49,
+    "p": 0.67,
     "patas": [
      {
       "cod": "-3.5",
-      "p": 0.765,
+      "p": 0.767,
       "tipo": "goles",
       "txt": "Menos de 3,5 goles"
      },
@@ -5172,9 +5172,9 @@
    0,
    1
   ],
-  "pA": 0.533,
+  "pA": 0.537,
   "pD": 0.262,
-  "pH": 0.205,
+  "pH": 0.202,
   "v": "Liverpool"
  }
 }
